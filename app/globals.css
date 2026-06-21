@@ -1,0 +1,288 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Reset (ported from the design <style> blocks) ---- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #e7e5df;
+}
+a {
+  color: inherit;
+}
+::selection {
+  background: #ee6c12;
+  color: #fff;
+}
+
+/* ---- Text-reveal hover swap (.ph) ---- */
+.ph {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  cursor: pointer;
+}
+.ph-a {
+  transition: transform 0.38s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.28s ease;
+  transform: translateY(0);
+  opacity: 1;
+  white-space: nowrap;
+}
+.ph-b {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  transition: transform 0.38s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.28s ease;
+  opacity: 0;
+  white-space: nowrap;
+}
+.ph:hover .ph-a {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+.ph:hover .ph-b {
+  transform: translateY(-100%);
+  opacity: 1;
+}
+
+/* Navbar dropdowns are now state-driven with inline styles (see Navbar.tsx),
+   so the old .nav-drop* hover rules were removed. */
+
+/* ---- Form input focus (style-focus from design) ---- */
+.avi-input:focus,
+.avi-textarea:focus {
+  border-color: #15497e;
+  background: #fff;
+}
+
+/* ---- Button hover helpers (style-hover from design) ---- */
+.btn-orange:hover {
+  background: #d85f0a;
+}
+.project-card:hover {
+  box-shadow: 0 18px 40px rgba(21, 35, 58, 0.12);
+  transform: translateY(-3px);
+}
+.build-row-dark:hover {
+  background: #1c2f4a;
+}
+.build-row-light:hover {
+  background: #f6f5f2;
+}
+
+/*
+  ---- Lightweight responsive safety layer ----
+  The design references are desktop hi-fi (fixed px, multi-column grids) with no
+  mobile spec. Below collapses the heavy multi-column grids and trims horizontal
+  padding so the desktop-faithful layout degrades gracefully on tablets/phones,
+  without altering the desktop rendering.
+*/
+@media (max-width: 1100px) {
+  .avi-grid-2,
+  .avi-grid-2-uneven {
+    grid-template-columns: 1fr !important;
+  }
+  .avi-grid-4 {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .avi-grid-5,
+  .avi-process {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 32px !important;
+  }
+  .avi-projects-3,
+  .avi-bento {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  .avi-build-row {
+    grid-template-columns: 40px 1fr !important;
+  }
+  .avi-build-row > p,
+  .avi-build-row > span:last-child {
+    grid-column: 2 !important;
+  }
+}
+.avi-hero-h1 {
+  text-wrap: balance;
+}
+
+/* Prevent stray fixed-width / absolutely-positioned children from creating a
+   horizontal scrollbar on small screens. */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Tablet: the 4-up stats/footer grids are too cramped before the phone
+   breakpoint kicks in — drop them to 2-up here. */
+@media (max-width: 1100px) {
+  .avi-stats {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 28px !important;
+  }
+  .avi-stats > div {
+    border-left: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+/* Swap the inline nav for the hamburger once the full menu + phone + CTA can no
+   longer sit comfortably on one row (well before the 820px content breakpoint). */
+@media (max-width: 1024px) {
+  .avi-nav-links {
+    display: none !important;
+  }
+  .avi-nav-burger {
+    display: flex !important;
+  }
+}
+
+/* Landing hero: below ~960px the box narrows enough that the absolute rating
+   card would overlap the CTAs. Switch the overlay layout (absolute badges +
+   bottom-right rating over flex-end content) to a clean vertical stack. */
+@media (max-width: 960px) {
+  .avi-hero-box {
+    display: block !important;
+    min-height: 0 !important;
+  }
+  .avi-hero-badges {
+    position: static !important;
+    padding: 30px 36px 0 !important;
+  }
+  .avi-hero-content {
+    padding: 34px 36px 32px !important;
+    max-width: none !important;
+  }
+  .avi-hero-h1 {
+    font-size: 60px !important;
+  }
+  .avi-hero-rating {
+    position: static !important;
+    margin: 0 36px 36px !important;
+  }
+  /* hide the dashed photo-placeholder caption once it would sit behind the text */
+  .avi-hero-photolabel {
+    display: none !important;
+  }
+}
+
+@media (max-width: 820px) {
+  .avi-pad {
+    padding-left: 22px !important;
+    padding-right: 22px !important;
+  }
+  .avi-grid-4,
+  .avi-projects-3,
+  .avi-bento {
+    grid-template-columns: 1fr !important;
+  }
+  .avi-hero-split {
+    grid-template-columns: 1fr !important;
+  }
+  /* service hero: shrink the tall striped photo placeholder when it stacks */
+  .avi-hero-photo {
+    min-height: 320px !important;
+  }
+}
+
+/* Phones */
+@media (max-width: 640px) {
+  .avi-pad {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+  .avi-hero-h1 {
+    font-size: 44px !important;
+  }
+  .avi-hero-badges {
+    padding: 26px 22px 0 !important;
+  }
+  .avi-hero-content {
+    padding: 28px 22px 30px !important;
+  }
+  .avi-hero-rating {
+    margin: 0 22px 26px !important;
+  }
+  /* trim oversized section headings so they don't overflow narrow screens */
+  .avi-h2 {
+    font-size: 34px !important;
+  }
+  /* "How it works": stack the process steps in a single column on phones
+     (.avi-process = landing 4-up, .avi-grid-5 = service-page 5-up) */
+  .avi-process,
+  .avi-grid-5 {
+    grid-template-columns: 1fr !important;
+    gap: 38px !important;
+  }
+  .avi-process-step {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  /* reviews: smaller quote so it can't overflow the fixed-height card */
+  .avi-review-quote {
+    font-size: 17px !important;
+  }
+  /* collapse the estimate-form field grids to a single column */
+  .avi-form-2col {
+    grid-template-columns: 1fr !important;
+  }
+  .avi-form-card {
+    padding: 34px 22px !important;
+  }
+  .avi-form-info {
+    padding: 38px 24px !important;
+  }
+  .avi-form-pad {
+    padding: 26px 20px !important;
+  }
+  /* build rows: drop the fixed number gutter, stack title/desc/cta */
+  .avi-build-row {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+    padding: 22px 18px !important;
+  }
+  .avi-build-row > span:first-child,
+  .avi-build-row > div,
+  .avi-build-row > p,
+  .avi-build-row > span:last-child {
+    grid-column: 1 !important;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .avi-nav-phone {
+    display: none !important;
+  }
+  .avi-hero-h1 {
+    font-size: 36px !important;
+  }
+  .avi-hero-badges {
+    gap: 10px !important;
+    padding: 22px 18px 0 !important;
+  }
+  .avi-hero-content {
+    padding: 24px 18px 26px !important;
+  }
+  .avi-hero-rating {
+    margin: 0 18px 22px !important;
+  }
+  /* stack the hero CTAs full-width for comfortable tap targets */
+  .avi-hero-cta {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .avi-hero-cta a {
+    text-align: center !important;
+  }
+  .avi-review-quote {
+    font-size: 16px !important;
+  }
+}

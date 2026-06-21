@@ -1,0 +1,274 @@
+"use client";
+
+import { useState } from "react";
+
+const labelStyle: React.CSSProperties = {
+  fontFamily: "'Barlow Condensed',sans-serif",
+  fontWeight: 600,
+  fontSize: "13px",
+  letterSpacing: "0.08em",
+  textTransform: "uppercase",
+  color: "#5a6473",
+};
+
+const inputStyle: React.CSSProperties = {
+  border: "1px solid #d8d4cb",
+  borderRadius: "5px",
+  padding: "12px 14px",
+  fontFamily: "'Barlow',sans-serif",
+  fontSize: "16px",
+  color: "#15233a",
+  background: "#fbfaf8",
+  outline: "none",
+};
+
+const field: React.CSSProperties = {
+  display: "flex",
+  flexDirection: "column",
+  gap: "6px",
+};
+
+/**
+ * Service-page estimate block: dark section with left info column + right white
+ * form (a <select> for the service-specific project type). The page wraps this
+ * in <section id="estimate">.
+ */
+export default function ServiceEstimateForm({
+  title,
+  subhead = "Tell us a little about your project and we'll schedule a no-pressure on-site visit.",
+  selectLabel,
+  selectOptions,
+  textareaPlaceholder,
+}: {
+  title: string;
+  subhead?: string;
+  selectLabel: string;
+  selectOptions: string[];
+  textareaPlaceholder: string;
+}) {
+  const [sent, setSent] = useState(false);
+
+  function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    // TODO: wire to a real endpoint (Next.js route handler + email/CRM).
+    setSent(true);
+  }
+
+  return (
+    <div
+      className="avi-grid-2-uneven"
+      style={{
+        display: "grid",
+        gridTemplateColumns: "0.8fr 1.2fr",
+        gap: "54px",
+        alignItems: "start",
+      }}
+    >
+      {/* left: info */}
+      <div>
+        <span
+          style={{
+            fontFamily: "'Barlow Condensed',sans-serif",
+            fontWeight: 600,
+            fontSize: "15px",
+            letterSpacing: "0.18em",
+            textTransform: "uppercase",
+            color: "#EE6C12",
+          }}
+        >
+          Free estimate
+        </span>
+        <h2
+          className="avi-h2"
+          style={{
+            fontFamily: "'Barlow Condensed',sans-serif",
+            fontWeight: 700,
+            fontSize: "44px",
+            lineHeight: 1,
+            color: "#fff",
+            marginTop: "8px",
+          }}
+        >
+          {title}
+        </h2>
+        <p
+          style={{
+            fontSize: "17px",
+            color: "#aab4c2",
+            lineHeight: 1.6,
+            marginTop: "14px",
+          }}
+        >
+          {subhead}
+        </p>
+        <div
+          style={{
+            marginTop: "28px",
+            display: "flex",
+            flexDirection: "column",
+            gap: "10px",
+          }}
+        >
+          <a
+            href="tel:2155550142"
+            style={{
+              fontFamily: "'Barlow Condensed',sans-serif",
+              fontWeight: 700,
+              fontSize: "26px",
+              color: "#fff",
+              textDecoration: "none",
+            }}
+          >
+            (215) 555-0142
+          </a>
+          <span style={{ fontSize: "15px", color: "#8ea0b4" }}>
+            hello@aviexteriors.com
+          </span>
+          <span style={{ fontSize: "15px", color: "#8ea0b4" }}>
+            Mon–Sat 7am–7pm
+          </span>
+        </div>
+      </div>
+
+      {/* right: form */}
+      <form
+        onSubmit={handleSubmit}
+        className="avi-form-2col avi-form-pad"
+        style={{
+          background: "#fff",
+          borderRadius: "10px",
+          padding: "32px",
+          display: "grid",
+          gridTemplateColumns: "1fr 1fr",
+          gap: "16px",
+        }}
+      >
+        {sent ? (
+          <div style={{ gridColumn: "1 / -1", padding: "24px 0" }}>
+            <h3
+              style={{
+                fontFamily: "'Barlow Condensed',sans-serif",
+                fontWeight: 700,
+                fontSize: "30px",
+                color: "#15233a",
+              }}
+            >
+              Thanks — request received.
+            </h3>
+            <p
+              style={{
+                fontSize: "16px",
+                color: "#5a6473",
+                lineHeight: 1.6,
+                marginTop: "10px",
+              }}
+            >
+              We&apos;ll reach out within one business day to schedule your free,
+              no-pressure on-site visit.
+            </p>
+          </div>
+        ) : (
+          <>
+            <div style={field}>
+              <label style={labelStyle}>Full name</label>
+              <input
+                className="avi-input"
+                type="text"
+                name="name"
+                required
+                placeholder="Jane Smith"
+                style={inputStyle}
+              />
+            </div>
+            <div style={field}>
+              <label style={labelStyle}>Phone</label>
+              <input
+                className="avi-input"
+                type="tel"
+                name="phone"
+                required
+                placeholder="(215) 000-0000"
+                style={inputStyle}
+              />
+            </div>
+            <div style={field}>
+              <label style={labelStyle}>Email</label>
+              <input
+                className="avi-input"
+                type="email"
+                name="email"
+                required
+                placeholder="jane@email.com"
+                style={inputStyle}
+              />
+            </div>
+            <div style={field}>
+              <label style={labelStyle}>{selectLabel}</label>
+              <select
+                className="avi-input"
+                name="projectType"
+                style={inputStyle}
+              >
+                {selectOptions.map((opt) => (
+                  <option key={opt}>{opt}</option>
+                ))}
+              </select>
+            </div>
+            <div style={{ ...field, gridColumn: "1 / -1" }}>
+              <label style={labelStyle}>Project address</label>
+              <input
+                className="avi-input"
+                type="text"
+                name="address"
+                placeholder="Street, city, ZIP"
+                style={inputStyle}
+              />
+            </div>
+            <div style={{ ...field, gridColumn: "1 / -1" }}>
+              <label style={labelStyle}>Tell us about your project</label>
+              <textarea
+                className="avi-textarea"
+                name="details"
+                rows={3}
+                placeholder={textareaPlaceholder}
+                style={{ ...inputStyle, resize: "vertical" }}
+              />
+            </div>
+            <button
+              type="submit"
+              style={{
+                gridColumn: "1 / -1",
+                background: "#EE6C12",
+                color: "#fff",
+                fontFamily: "'Barlow Condensed',sans-serif",
+                fontWeight: 700,
+                fontSize: "18px",
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                padding: "16px",
+                border: "none",
+                borderRadius: "5px",
+                cursor: "pointer",
+                marginTop: "4px",
+              }}
+              className="btn-orange"
+            >
+              Request My Free Estimate
+            </button>
+            <p
+              style={{
+                gridColumn: "1 / -1",
+                fontSize: "13px",
+                color: "#8a8377",
+                textAlign: "center",
+              }}
+            >
+              No spam, no obligation. We only use your info to prepare your
+              estimate.
+            </p>
+          </>
+        )}
+      </form>
+    </div>
+  );
+}

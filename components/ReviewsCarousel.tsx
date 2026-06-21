@@ -1,0 +1,285 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import type { Testimonial } from "@/lib/types";
+
+/**
+ * Reusable reviews block: left heading + dot-nav, right auto-rotating testimonial
+ * cards. Auto-advances every 6000ms; clicking a dot jumps and resets the timer.
+ * The page wraps this in its own <section> (padding/background differ per page).
+ */
+export default function ReviewsCarousel({
+  badge,
+  heading,
+  subhead,
+  testimonials,
+  cardFontSize = 22,
+  rightMinHeight = 430,
+}: {
+  badge: string;
+  heading: string;
+  subhead: string;
+  testimonials: Testimonial[];
+  cardFontSize?: number;
+  rightMinHeight?: number;
+}) {
+  const [activeIdx, setActiveIdx] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveIdx((a) => (a + 1) % testimonials.length);
+    }, 6000);
+    return () => clearInterval(timer);
+  }, [testimonials.length, activeIdx]);
+
+  return (
+    <div
+      className="avi-grid-2"
+      style={{
+        display: "grid",
+        gridTemplateColumns: "1fr 1fr",
+        gap: "64px",
+        alignItems: "center",
+      }}
+    >
+      {/* left: heading + dot nav */}
+      <div>
+        <div
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "8px",
+            background: "rgba(238,108,18,0.1)",
+            color: "#EE6C12",
+            fontFamily: "'Barlow Condensed',sans-serif",
+            fontWeight: 700,
+            fontSize: "14px",
+            letterSpacing: "0.08em",
+            textTransform: "uppercase",
+            padding: "7px 15px",
+            borderRadius: "100px",
+          }}
+        >
+          <span style={{ fontSize: "13px" }}>★</span>
+          <span>{badge}</span>
+        </div>
+        <h2
+          className="avi-h2"
+          style={{
+            fontFamily: "'Barlow Condensed',sans-serif",
+            fontWeight: 700,
+            fontSize: "50px",
+            lineHeight: 0.98,
+            color: "#15233a",
+            marginTop: "18px",
+            maxWidth: "460px",
+          }}
+        >
+          {heading}
+        </h2>
+        <p
+          style={{
+            fontSize: "18px",
+            color: "#5a6473",
+            lineHeight: 1.55,
+            marginTop: "16px",
+            maxWidth: "440px",
+          }}
+        >
+          {subhead}
+        </p>
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "14px",
+            marginTop: "28px",
+          }}
+        >
+          <span
+            style={{
+              fontFamily: "'Barlow Condensed',sans-serif",
+              fontWeight: 700,
+              fontSize: "34px",
+              color: "#15233a",
+              lineHeight: 1,
+            }}
+          >
+            4.9
+          </span>
+          <div>
+            <div
+              style={{ color: "#EE6C12", fontSize: "15px", letterSpacing: "2px" }}
+            >
+              ★★★★★
+            </div>
+            <div style={{ fontSize: "13px", color: "#5a6473", marginTop: "2px" }}>
+              130+ verified reviews
+            </div>
+          </div>
+        </div>
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "11px",
+            marginTop: "32px",
+          }}
+        >
+          {testimonials.map((_, i) => (
+            <button
+              key={i}
+              onClick={() => setActiveIdx(i)}
+              aria-label="View review"
+              style={{
+                height: "10px",
+                borderRadius: "100px",
+                border: "none",
+                padding: 0,
+                cursor: "pointer",
+                transition: "all .3s ease",
+                width: i === activeIdx ? "42px" : "10px",
+                background: i === activeIdx ? "#EE6C12" : "rgba(21,35,58,0.2)",
+              }}
+            />
+          ))}
+        </div>
+      </div>
+
+      {/* right: rotating cards */}
+      <div style={{ position: "relative", minHeight: `${rightMinHeight}px` }}>
+        <div
+          style={{
+            position: "absolute",
+            bottom: "-22px",
+            left: "-22px",
+            width: "88px",
+            height: "88px",
+            borderRadius: "16px",
+            background: "rgba(238,108,18,0.07)",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            top: "-22px",
+            right: "-22px",
+            width: "88px",
+            height: "88px",
+            borderRadius: "16px",
+            background: "rgba(21,73,126,0.07)",
+          }}
+        />
+        {testimonials.map((t, i) => {
+          const on = i === activeIdx;
+          return (
+            <div
+              key={i}
+              style={{
+                position: "absolute",
+                inset: 0,
+                transition: "opacity .55s ease, transform .55s ease",
+                opacity: on ? 1 : 0,
+                transform: on
+                  ? "translateX(0) scale(1)"
+                  : "translateX(56px) scale(0.94)",
+                zIndex: on ? 10 : 0,
+                pointerEvents: on ? "auto" : "none",
+              }}
+            >
+              <div
+                style={{
+                  background: "#15233a",
+                  border: "1px solid rgba(255,255,255,0.1)",
+                  borderRadius: "14px",
+                  padding: "38px",
+                  height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
+                  boxShadow: "0 18px 44px rgba(21,35,58,0.22)",
+                }}
+              >
+                <div
+                  style={{
+                    color: "#EE6C12",
+                    fontSize: "18px",
+                    letterSpacing: "3px",
+                  }}
+                >
+                  ★★★★★
+                </div>
+                <div style={{ flex: 1, marginTop: "20px" }}>
+                  <p
+                    className="avi-review-quote"
+                    style={{
+                      fontSize: `${cardFontSize}px`,
+                      color: "#dce6f2",
+                      lineHeight: 1.6,
+                      fontWeight: 500,
+                    }}
+                  >
+                    {t.content}
+                  </p>
+                </div>
+                <div
+                  style={{
+                    height: "1px",
+                    background: "rgba(255,255,255,0.12)",
+                    margin: "24px 0",
+                  }}
+                />
+                <div
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "14px",
+                  }}
+                >
+                  <div
+                    style={{
+                      flex: "none",
+                      width: "50px",
+                      height: "50px",
+                      borderRadius: "100px",
+                      background: "#EE6C12",
+                      color: "#fff",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontWeight: 700,
+                      fontSize: "22px",
+                    }}
+                  >
+                    {t.initials}
+                  </div>
+                  <div>
+                    <div
+                      style={{
+                        fontFamily: "'Barlow',sans-serif",
+                        fontWeight: 600,
+                        fontSize: "16px",
+                        color: "#fff",
+                      }}
+                    >
+                      {t.name}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "14px",
+                        color: "#9fb0c4",
+                        marginTop: "2px",
+                      }}
+                    >
+                      {t.tag}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}

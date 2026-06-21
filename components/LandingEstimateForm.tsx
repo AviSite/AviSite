@@ -1,0 +1,398 @@
+"use client";
+
+import { useState } from "react";
+
+const SERVICES = ["Decks", "Fencing", "Siding", "Windows & Doors"];
+
+const labelStyle: React.CSSProperties = {
+  fontFamily: "'Barlow Condensed',sans-serif",
+  fontWeight: 700,
+  fontSize: "14px",
+  letterSpacing: "0.08em",
+  textTransform: "uppercase",
+  color: "#15233a",
+};
+
+const inputStyle: React.CSSProperties = {
+  fontFamily: "'Barlow',sans-serif",
+  fontSize: "16px",
+  color: "#15233a",
+  background: "#fbfaf8",
+  border: "1px solid #d8d4cc",
+  borderRadius: "8px",
+  padding: "13px 15px",
+  outline: "none",
+};
+
+const fieldWrap: React.CSSProperties = {
+  display: "flex",
+  flexDirection: "column",
+  gap: "8px",
+};
+
+function Check() {
+  return (
+    <span
+      style={{
+        width: "30px",
+        height: "30px",
+        borderRadius: "100px",
+        background: "rgba(238,108,18,0.16)",
+        color: "#EE6C12",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        fontFamily: "'Barlow Condensed',sans-serif",
+        fontWeight: 700,
+        fontSize: "16px",
+        flex: "none",
+      }}
+    >
+      ✓
+    </span>
+  );
+}
+
+export default function LandingEstimateForm() {
+  const [service, setService] = useState("Decks");
+  const [sent, setSent] = useState(false);
+
+  function handleSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    // TODO: wire to a real endpoint (Next.js route handler + email/CRM).
+    setSent(true);
+  }
+
+  return (
+    <form
+      onSubmit={handleSubmit}
+      className="avi-grid-2-uneven"
+      style={{
+        display: "grid",
+        gridTemplateColumns: "0.82fr 1.18fr",
+        background: "#ffffff",
+        border: "1px solid #e6e3dd",
+        borderRadius: "16px",
+        overflow: "hidden",
+        boxShadow: "0 30px 70px -40px rgba(21,35,58,0.5)",
+      }}
+    >
+      {/* info panel */}
+      <div
+        className="avi-form-info"
+        style={{
+          position: "relative",
+          background: "#15233a",
+          padding: "52px 46px",
+          display: "flex",
+          flexDirection: "column",
+          justifyContent: "space-between",
+          overflow: "hidden",
+        }}
+      >
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            backgroundImage:
+              "linear-gradient(rgba(125,150,190,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(125,150,190,0.06) 1px,transparent 1px)",
+            backgroundSize: "42px 42px",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: 0,
+            bottom: 0,
+            width: "5px",
+            background: "#EE6C12",
+          }}
+        />
+        <div style={{ position: "relative", zIndex: 2 }}>
+          <div
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "9px",
+              marginBottom: "18px",
+            }}
+          >
+            <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
+            <span
+              style={{
+                fontFamily: "'Space Grotesk',monospace",
+                fontWeight: 500,
+                fontSize: "13px",
+                letterSpacing: "0.16em",
+                textTransform: "uppercase",
+                color: "#EE6C12",
+              }}
+            >
+              Free estimate
+            </span>
+          </div>
+          <h2
+            className="avi-h2"
+            style={{
+              fontFamily: "'Barlow Condensed',sans-serif",
+              fontWeight: 700,
+              fontSize: "46px",
+              lineHeight: 0.98,
+              color: "#fff",
+              maxWidth: "380px",
+            }}
+          >
+            Let&apos;s price out your project.
+          </h2>
+          <p
+            style={{
+              fontSize: "17px",
+              color: "#9fb0c4",
+              lineHeight: 1.6,
+              marginTop: "18px",
+              maxWidth: "380px",
+            }}
+          >
+            Tell us a little about what you need. We&apos;ll reach out within one
+            business day to schedule your free, no-pressure estimate.
+          </p>
+        </div>
+        <div
+          style={{
+            position: "relative",
+            zIndex: 2,
+            display: "flex",
+            flexDirection: "column",
+            gap: "16px",
+            marginTop: "40px",
+          }}
+        >
+          <div style={{ display: "flex", alignItems: "center", gap: "13px" }}>
+            <Check />
+            <span style={{ fontSize: "16px", color: "#cfd8e3" }}>
+              Response within one business day
+            </span>
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: "13px" }}>
+            <Check />
+            <span style={{ fontSize: "16px", color: "#cfd8e3" }}>
+              No obligation, no pressure
+            </span>
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: "13px" }}>
+            <Check />
+            <span style={{ fontSize: "16px", color: "#cfd8e3" }}>
+              Prefer to talk?{" "}
+              <a
+                href="tel:2155550142"
+                style={{
+                  color: "#fff",
+                  textDecoration: "none",
+                  fontWeight: 600,
+                  borderBottom: "1px solid rgba(255,255,255,0.4)",
+                }}
+              >
+                (215) 555-0142
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      {/* form card */}
+      <div className="avi-form-card" style={{ padding: "48px 46px" }}>
+        {sent ? (
+          <div
+            style={{
+              minHeight: "320px",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              justifyContent: "center",
+            }}
+          >
+            <h3
+              style={{
+                fontFamily: "'Barlow Condensed',sans-serif",
+                fontWeight: 700,
+                fontSize: "34px",
+                color: "#15233a",
+              }}
+            >
+              Thanks — we&apos;ll be in touch.
+            </h3>
+            <p
+              style={{
+                fontSize: "16px",
+                color: "#5a6473",
+                lineHeight: 1.6,
+                marginTop: "10px",
+                maxWidth: "420px",
+              }}
+            >
+              Your request is in. We&apos;ll reach out within one business day to
+              schedule your free, no-pressure estimate.
+            </p>
+          </div>
+        ) : (
+          <>
+            <div
+              className="avi-form-2col"
+              style={{
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: "22px 24px",
+              }}
+            >
+              <div style={fieldWrap}>
+                <label style={labelStyle}>Full name</label>
+                <input
+                  className="avi-input"
+                  type="text"
+                  name="name"
+                  required
+                  placeholder="Jane Homeowner"
+                  style={inputStyle}
+                />
+              </div>
+              <div style={fieldWrap}>
+                <label style={labelStyle}>Phone</label>
+                <input
+                  className="avi-input"
+                  type="tel"
+                  name="phone"
+                  required
+                  placeholder="(215) 555-0142"
+                  style={inputStyle}
+                />
+              </div>
+              <div style={fieldWrap}>
+                <label style={labelStyle}>Email</label>
+                <input
+                  className="avi-input"
+                  type="email"
+                  name="email"
+                  required
+                  placeholder="jane@email.com"
+                  style={inputStyle}
+                />
+              </div>
+              <div style={fieldWrap}>
+                <label style={labelStyle}>Address / Zip</label>
+                <input
+                  className="avi-input"
+                  type="text"
+                  name="address"
+                  placeholder="Levittown, PA 19054"
+                  style={inputStyle}
+                />
+              </div>
+            </div>
+
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                gap: "10px",
+                marginTop: "22px",
+              }}
+            >
+              <label style={labelStyle}>Service needed</label>
+              <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+                {SERVICES.map((s) => {
+                  const on = service === s;
+                  return (
+                    <button
+                      key={s}
+                      type="button"
+                      onClick={() => setService(s)}
+                      style={{
+                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontWeight: 700,
+                        fontSize: "16px",
+                        letterSpacing: "0.05em",
+                        textTransform: "uppercase",
+                        cursor: "pointer",
+                        padding: "12px 24px",
+                        borderRadius: "8px",
+                        border: on ? "1px solid #EE6C12" : "1px solid #d8d4cc",
+                        background: on ? "#EE6C12" : "#fbfaf8",
+                        color: on ? "#ffffff" : "#5a6473",
+                        transition:
+                          "background .2s ease, color .2s ease, border-color .2s ease",
+                      }}
+                    >
+                      {s}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                gap: "8px",
+                marginTop: "22px",
+              }}
+            >
+              <label style={labelStyle}>Project details</label>
+              <textarea
+                className="avi-textarea"
+                name="details"
+                rows={3}
+                placeholder="Tell us a bit about the project — size, timeline, anything we should know."
+                style={{ ...inputStyle, resize: "vertical", lineHeight: 1.5 }}
+              />
+            </div>
+
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                gap: "20px",
+                marginTop: "28px",
+                flexWrap: "wrap",
+              }}
+            >
+              <span
+                style={{
+                  fontSize: "13px",
+                  color: "#8a8579",
+                  maxWidth: "320px",
+                  lineHeight: 1.45,
+                }}
+              >
+                By submitting you agree to be contacted about your estimate. We
+                never share your information.
+              </span>
+              <button
+                type="submit"
+                className="btn-orange"
+                style={{
+                  background: "#EE6C12",
+                  color: "#fff",
+                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontWeight: 700,
+                  fontSize: "18px",
+                  letterSpacing: "0.06em",
+                  textTransform: "uppercase",
+                  padding: "16px 34px",
+                  border: "none",
+                  borderRadius: "6px",
+                  cursor: "pointer",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Request My Free Estimate
+              </button>
+            </div>
+          </>
+        )}
+      </div>
+    </form>
+  );
+}

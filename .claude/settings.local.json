@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "PowerShell(npm install 2>&1)",
+      "PowerShell($ErrorActionPreference='SilentlyContinue'; Write-Output \"node: $\\(\\(Get-Command node\\).Source\\)\"; Write-Output \"npm: $\\(\\(Get-Command npm\\).Source\\)\"; Write-Output \"npx: $\\(\\(Get-Command npx\\).Source\\)\"; Write-Output \"pnpm: $\\(\\(Get-Command pnpm\\).Source\\)\"; Write-Output \"yarn: $\\(\\(Get-Command yarn\\).Source\\)\")",
+      "PowerShell(winget install OpenJS.NodeJS.LTS --accept-source-agreements --accept-package-agreements --silent 2>&1)",
+      "PowerShell(Get-ExecutionPolicy -List)",
+      "PowerShell(Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force)",
+      "PowerShell(npm run build)",
+      "PowerShell(npm run build 2>&1)",
+      "PowerShell(if \\(Test-Path .next\\) { try { Remove-Item -Recurse -Force .next -ErrorAction Stop; \"deleted .next\" } catch { \"LOCKED: $\\($_.Exception.Message\\)\" } } else { \"no .next\" })",
+      "PowerShell(npx tsc --noEmit)",
+      "Read(//c/Users/nikit/.claude/projects/c--Users-nikit-Desktop-AVI/memory//**)",
+      "Read(//c/Users/nikit/.claude/projects/c--Users-nikit-Desktop-AVI/memory/**)"
+    ]
+  }
+}
