@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { submitToFormspree } from "@/lib/formspree";
 
 const labelStyle: React.CSSProperties = {
   fontFamily: "'Barlow Condensed',sans-serif",
@@ -18,7 +19,7 @@ const inputStyle: React.CSSProperties = {
   fontFamily: "'Barlow',sans-serif",
   fontSize: "16px",
   color: "#15233a",
-  background: "#fbfaf8",
+  background: "#f8f9fc",
   outline: "none",
 };
 
@@ -47,11 +48,31 @@ export default function ServiceEstimateForm({
   textareaPlaceholder: string;
 }) {
   const [sent, setSent] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // TODO: wire to a real endpoint (Next.js route handler + email/CRM).
-    setSent(true);
+    if (submitting) return;
+    const data = new FormData(e.currentTarget);
+    data.set("source", title);
+    // Stamp the exact page the request came from (hidden, sent to Formspree).
+    data.set("page_path", window.location.pathname);
+    data.set("page_url", window.location.href);
+    data.set(
+      "_subject",
+      `New estimate request — ${title} · ${window.location.pathname}`,
+    );
+    setSubmitting(true);
+    setError(null);
+    try {
+      await submitToFormspree(data);
+      setSent(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Something went wrong.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -122,7 +143,7 @@ export default function ServiceEstimateForm({
             (215) 555-0142
           </a>
           <span style={{ fontSize: "15px", color: "#8ea0b4" }}>
-            hello@aviexteriors.com
+            aviexteriorsllc@gmail.com
           </span>
           <span style={{ fontSize: "15px", color: "#8ea0b4" }}>
             Mon–Sat 7am–7pm
@@ -176,6 +197,9 @@ export default function ServiceEstimateForm({
                 type="text"
                 name="name"
                 required
+                minLength={2}
+                maxLength={80}
+                autoComplete="name"
                 placeholder="Jane Smith"
                 style={inputStyle}
               />
@@ -187,6 +211,11 @@ export default function ServiceEstimateForm({
                 type="tel"
                 name="phone"
                 required
+                inputMode="tel"
+                autoComplete="tel"
+                pattern="[0-9()+\-.\s]{7,}"
+                title="Enter a valid phone number (at least 7 digits)."
+                maxLength={25}
                 placeholder="(215) 000-0000"
                 style={inputStyle}
               />
@@ -198,6 +227,8 @@ export default function ServiceEstimateForm({
                 type="email"
                 name="email"
                 required
+                autoComplete="email"
+                maxLength={120}
                 placeholder="jane@email.com"
                 style={inputStyle}
               />
@@ -207,6 +238,7 @@ export default function ServiceEstimateForm({
               <select
                 className="avi-input"
                 name="projectType"
+                required
                 style={inputStyle}
               >
                 {selectOptions.map((opt) => (
@@ -220,6 +252,8 @@ export default function ServiceEstimateForm({
                 className="avi-input"
                 type="text"
                 name="address"
+                autoComplete="street-address"
+                maxLength={120}
                 placeholder="Street, city, ZIP"
                 style={inputStyle}
               />
@@ -230,12 +264,38 @@ export default function ServiceEstimateForm({
                 className="avi-textarea"
                 name="details"
                 rows={3}
+                maxLength={1500}
                 placeholder={textareaPlaceholder}
                 style={{ ...inputStyle, resize: "vertical" }}
               />
             </div>
+            {/* honeypot — bots fill this, humans never see it */}
+            <input
+              type="text"
+              name="_gotcha"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden
+              style={{ display: "none" }}
+            />
+
+            {error && (
+              <p
+                role="alert"
+                style={{
+                  gridColumn: "1 / -1",
+                  fontSize: "14px",
+                  color: "#c0392b",
+                  lineHeight: 1.5,
+                }}
+              >
+                {error}
+              </p>
+            )}
+
             <button
               type="submit"
+              disabled={submitting}
               style={{
                 gridColumn: "1 / -1",
                 background: "#EE6C12",
@@ -248,23 +308,28 @@ export default function ServiceEstimateForm({
                 padding: "16px",
                 border: "none",
                 borderRadius: "5px",
-                cursor: "pointer",
+                cursor: submitting ? "wait" : "pointer",
+                opacity: submitting ? 0.7 : 1,
                 marginTop: "4px",
               }}
               className="btn-orange"
             >
-              Request My Free Estimate
+              {submitting ? "Sending…" : "Request My Free Estimate"}
             </button>
             <p
               style={{
                 gridColumn: "1 / -1",
                 fontSize: "13px",
-                color: "#8a8377",
+                color: "#868d9a",
                 textAlign: "center",
               }}
             >
               No spam, no obligation. We only use your info to prepare your
-              estimate.
+              estimate. See our{" "}
+              <a href="/privacy" style={{ color: "#EE6C12", textDecoration: "none" }}>
+                Privacy Policy
+              </a>
+              .
             </p>
           </>
         )}

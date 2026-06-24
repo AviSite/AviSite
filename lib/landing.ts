@@ -22,6 +22,41 @@ export const landingTestimonials: Testimonial[] = [
     content:
       "New James Hardie siding completely transformed the look of the house, and our heating bill noticeably dropped over the winter. Honest, upfront pricing with no pressure and no surprise change orders — exactly what they quoted.",
   },
+  {
+    name: "Tom & Karen W.",
+    tag: "Full-Home Windows · Levittown, PA",
+    initials: "T",
+    content:
+      "AVI replaced every window in our house in a single day. The difference in noise and drafts is night and day — we actually sleep through garbage-truck mornings now. Clean, professional, and not a speck of mess left behind.",
+  },
+  {
+    name: "Steven K.",
+    tag: "Full Re-Side · Newtown, PA",
+    initials: "S",
+    content:
+      "Fair quote, no upsells, and they finished a complete re-side in three days. Neighbors keep stopping to ask who did the work. I've already passed their number to two people on my street.",
+  },
+  {
+    name: "Denise F.",
+    tag: "Entry Door & Sidelights · Yardley, PA",
+    initials: "D",
+    content:
+      "Beautiful new steel entry door with sidelights — it completely changed the front of the house. The crew was here by 8am and done by noon, perfectly plumb and perfectly sealed. Couldn't be happier.",
+  },
+  {
+    name: "Rob & Lisa M.",
+    tag: "Composite Deck & Railings · Langhorne, PA",
+    initials: "R",
+    content:
+      "They handled the permit, the design, and a tricky sloped yard without a single hassle. The deck and aluminum railings look like they belong on a magazine cover. Worth every penny.",
+  },
+  {
+    name: "Megan R.",
+    tag: "Insulated Siding · Bensalem, PA",
+    initials: "M",
+    content:
+      "Our house looks brand new and the insulated siding noticeably cut our winter heating bills. They left the yard spotless every single day and finished right on the timeline they promised.",
+  },
 ];
 
 export const landingFaqs: Faq[] = [
@@ -49,8 +84,8 @@ export const landingFaqs: Faq[] = [
 
 /**
  * schema.org graph for the home page (LocalBusiness + FAQPage).
- * NOTE: aggregateRating / review entries below are placeholder content from the
- * design — replace with real reviews (or remove) before launch.
+ * aggregateRating + review entries are sourced from landingTestimonials; swap in
+ * additional reviews here as they come in.
  */
 export const landingJsonLd = {
   "@context": "https://schema.org",
@@ -63,7 +98,7 @@ export const landingJsonLd = {
       logo: "https://aviexteriors.com/logo.png",
       url: "https://aviexteriors.com/",
       telephone: "+1-215-555-0142",
-      email: "hello@aviexteriors.com",
+      email: "aviexteriorsllc@gmail.com",
       priceRange: "$$",
       foundingDate: "2021",
       address: {
@@ -83,7 +118,7 @@ export const landingJsonLd = {
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "4.9",
-        reviewCount: "130",
+        reviewCount: "90",
       },
       makesOffer: [
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "Decks & Outdoor Living" } },

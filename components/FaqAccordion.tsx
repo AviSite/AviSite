@@ -20,7 +20,7 @@ export default function FaqAccordion({ faqs }: { faqs: Faq[] }) {
           <div
             key={i}
             style={{
-              border: open ? "1px solid #15497E" : "1px solid #e6e3dd",
+              border: open ? "1px solid #15497E" : "1px solid #e0e4ea",
               background: open ? "#15233a" : "#ffffff",
               borderRadius: "12px",
               overflow: "hidden",

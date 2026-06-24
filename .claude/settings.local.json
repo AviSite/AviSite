@@ -12,7 +12,27 @@
       "PowerShell(if \\(Test-Path .next\\) { try { Remove-Item -Recurse -Force .next -ErrorAction Stop; \"deleted .next\" } catch { \"LOCKED: $\\($_.Exception.Message\\)\" } } else { \"no .next\" })",
       "PowerShell(npx tsc --noEmit)",
       "Read(//c/Users/nikit/.claude/projects/c--Users-nikit-Desktop-AVI/memory//**)",
-      "Read(//c/Users/nikit/.claude/projects/c--Users-nikit-Desktop-AVI/memory/**)"
+      "Read(//c/Users/nikit/.claude/projects/c--Users-nikit-Desktop-AVI/memory/**)",
+      "Bash(rm -rf \"c:/Users/nikit/Desktop/AVI/app/fencing\" && echo \"deleted\" && ls \"c:/Users/nikit/Desktop/AVI/app\")",
+      "Bash(npx tsc *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/decks/deck-repair-restoration)",
+      "Bash(curl -s http://localhost:3000/decks/deck-repair-restoration)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/decks/deck-repair-restoration)",
+      "Bash(curl -s -o /dev/null -w \"decks %{http_code}\\\\n\" http://localhost:3000/decks)",
+      "Bash(curl -s -o /dev/null -w \"repair %{http_code}\\\\n\" http://localhost:3000/decks/deck-repair-restoration)",
+      "Bash(echo \"tsc-exit:$?\")",
+      "Bash(\"/c/Program Files/Google/Chrome/Application/chrome.exe\" --headless=new --disable-gpu --hide-scrollbars --window-size=1440,2600 --screenshot=\"C:/Users/nikit/Desktop/AVI/.tmp_sub.png\" \"http://localhost:3000/decks/composite-decking\" --virtual-time-budget=4500)",
+      "Bash(echo \"tsc:$?\")",
+      "Bash(\"/c/Program Files/Google/Chrome/Application/chrome.exe\" --headless=new --disable-gpu --hide-scrollbars --window-size=1440,900 --screenshot=\"C:/Users/nikit/Desktop/AVI/.tmp_why.png\" \"http://localhost:3000/decks#projects\" --virtual-time-budget=4000)",
+      "Bash(\"/c/Program Files/Google/Chrome/Application/chrome.exe\" --headless=new --disable-gpu --hide-scrollbars --window-size=1280,1700 --screenshot=\"C:/Users/nikit/Desktop/AVI/.tmp_subwhy.png\" \"http://localhost:3000/decks/composite-decking\" --virtual-time-budget=4000)",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(sed -i '/^[[:space:]]*avatar: \"\\\\/avatars/d' lib/landing.ts)",
+      "Bash(sed -i 's/, avatar: \"\\\\/avatars\\\\/[^\"]*\"//g' lib/services.ts)",
+      "Bash(grep -nA5 '\"paths\"' tsconfig.json)",
+      "Bash(grep -nA12 \"interface Testimonial\" lib/types.ts)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\nikit\\Desktop\\AVI\\app\\fencing"
     ]
   }
 }

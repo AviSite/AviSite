@@ -44,7 +44,7 @@ function serviceJsonLd(d: ServiceData) {
         name: "AVI Exteriors LLC",
         image: "https://aviexteriors.com/logo.png",
         telephone: "+1-215-555-0142",
-        email: "hello@aviexteriors.com",
+        email: "aviexteriorsllc@gmail.com",
         priceRange: "$$",
         address: {
           "@type": "PostalAddress",
@@ -54,7 +54,7 @@ function serviceJsonLd(d: ServiceData) {
           addressCountry: "US",
         },
         areaServed: ["Levittown, PA", "Bucks County, PA", "Philadelphia, PA", "South Jersey"],
-        aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "130" },
+        aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "90" },
       },
       {
         "@type": "Service",
@@ -90,7 +90,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
       <JsonLd data={serviceJsonLd(d)} />
       <div
         style={{
-          background: "#f6f5f2",
+          background: "#ffffff",
           color: "#15233a",
           fontFamily: "'Barlow',sans-serif",
           width: "100%",
@@ -112,6 +112,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         >
           <div
             className="avi-pad"
+            data-reveal-group
             style={{
               padding: "64px 64px 64px 56px",
               display: "flex",
@@ -127,11 +128,11 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 fontFamily: "'Space Grotesk',monospace",
                 fontSize: "13px",
                 letterSpacing: "0.08em",
-                color: "#8a8377",
+                color: "#868d9a",
                 marginBottom: "26px",
               }}
             >
-              <Link href="/" style={{ color: "#8a8377", textDecoration: "none" }}>
+              <Link href="/" style={{ color: "#868d9a", textDecoration: "none" }}>
                 Home
               </Link>
               <span>/</span>
@@ -284,6 +285,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               Free estimates
             </div>
             <div
+              data-reveal
               style={{
                 position: "absolute",
                 left: "32px",
@@ -321,7 +323,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   {d.heroStat.numLabel}
                 </div>
               </div>
-              <div style={{ width: "1px", height: "42px", background: "#e6e3dd" }} />
+              <div style={{ width: "1px", height: "42px", background: "#e0e4ea" }} />
               <div>
                 <div
                   style={{
@@ -346,9 +348,10 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         <section
           id="projects"
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#f6f5f2" }}
+          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
         >
           <div
+            data-reveal
             style={{
               display: "flex",
               alignItems: "flex-end",
@@ -375,6 +378,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           </div>
           <div
             className="avi-projects-3"
+            data-reveal-group
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(3,1fr)",
@@ -389,7 +393,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 style={{
                   textDecoration: "none",
                   display: "block",
-                  border: "1px solid #e6e3dd",
+                  border: "1px solid #e0e4ea",
                   borderRadius: "6px",
                   overflow: "hidden",
                   background: "#fff",
@@ -448,7 +452,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                         style={{
                           fontSize: "12px",
                           color: "#5a6473",
-                          background: "#f0eee8",
+                          background: "#ebedf2",
                           padding: "4px 10px",
                           borderRadius: "100px",
                         }}
@@ -478,8 +482,9 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         </section>
 
         {/* why AVI */}
-        <section className="avi-pad" style={{ padding: "72px 56px", background: "#ffffff" }}>
+        <section className="avi-pad" style={{ padding: "72px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}>
           <div
+            data-reveal
             style={{
               display: "flex",
               alignItems: "flex-end",
@@ -490,8 +495,29 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             }}
           >
             <div>
-              <span style={eyebrow}>{d.whyEyebrow}</span>
-              <h2 className="avi-h2" style={{ ...h2Base, maxWidth: "560px" }}>
+              <div
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "9px",
+                  marginBottom: "14px",
+                }}
+              >
+                <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
+                <span
+                  style={{
+                    fontFamily: "'Space Grotesk',monospace",
+                    fontWeight: 500,
+                    fontSize: "13px",
+                    letterSpacing: "0.16em",
+                    textTransform: "uppercase",
+                    color: "#EE6C12",
+                  }}
+                >
+                  {d.whyEyebrow}
+                </span>
+              </div>
+              <h2 className="avi-h2" style={{ ...h2Base, marginTop: 0, maxWidth: "560px" }}>
                 {d.whyTitle}
               </h2>
             </div>
@@ -510,73 +536,90 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           </div>
           <div
             className="avi-grid-4"
+            data-reveal-group
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(4,1fr)",
               gap: "18px",
             }}
           >
-            {d.whyCards.map((c, i) => (
-              <div
-                key={c.title}
-                style={{
-                  background: "#fff",
-                  border: "1px solid #e6e3dd",
-                  borderRadius: "8px",
-                  padding: "28px 26px",
-                }}
-              >
+            {d.whyCards.map((c, i) => {
+              const last = i === d.whyCards.length - 1;
+              return (
                 <div
+                  key={c.title}
+                  className="why-card"
                   style={{
-                    width: "46px",
-                    height: "46px",
+                    background: "#fff",
+                    border: "1px solid #e0e4ea",
                     borderRadius: "8px",
-                    background: "#EE6C12",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontFamily: "'Barlow Condensed',sans-serif",
-                    fontWeight: 700,
-                    fontSize: "22px",
-                    color: "#fff",
-                    marginBottom: "18px",
+                    padding: "26px 24px",
                   }}
                 >
-                  {String(i + 1).padStart(2, "0")}
+                  <div style={{ display: "flex", alignItems: "center", marginBottom: "20px" }}>
+                    <div
+                      style={{
+                        flex: "none",
+                        width: "50px",
+                        height: "50px",
+                        borderRadius: "50%",
+                        background: last ? "#EE6C12" : "#15233a",
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontWeight: 700,
+                        fontSize: "21px",
+                        color: "#fff",
+                        boxShadow: last ? "0 8px 22px rgba(238,108,18,0.32)" : undefined,
+                      }}
+                    >
+                      {String(i + 1).padStart(2, "0")}
+                    </div>
+                    <div
+                      style={{
+                        flex: 1,
+                        height: "2px",
+                        background:
+                          "linear-gradient(90deg,rgba(238,108,18,0.8),rgba(238,108,18,0.1))",
+                      }}
+                    />
+                  </div>
+                  <h3
+                    style={{
+                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontWeight: 700,
+                      fontSize: "24px",
+                      color: "#15233a",
+                      lineHeight: 1.05,
+                    }}
+                  >
+                    {c.title}
+                  </h3>
+                  <p
+                    style={{
+                      fontSize: "15px",
+                      color: "#5a6473",
+                      lineHeight: 1.55,
+                      marginTop: "9px",
+                    }}
+                  >
+                    {c.body}
+                  </p>
                 </div>
-                <h3
-                  style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
-                    fontWeight: 700,
-                    fontSize: "24px",
-                    color: "#15233a",
-                    lineHeight: 1.05,
-                  }}
-                >
-                  {c.title}
-                </h3>
-                <p
-                  style={{
-                    fontSize: "15px",
-                    color: "#5a6473",
-                    lineHeight: 1.55,
-                    marginTop: "9px",
-                  }}
-                >
-                  {c.body}
-                </p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
         {/* service area map */}
         <section
           className="avi-pad"
-          style={{ padding: "78px 56px", background: "#f6f5f2", borderTop: "1px solid #e6e3dd" }}
+          style={{ padding: "78px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
         >
           <div
             className="avi-grid-2-uneven"
+            data-reveal-group
             style={{
               display: "grid",
               gridTemplateColumns: "0.8fr 1.2fr",
@@ -619,7 +662,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                       gap: "10px",
                       padding: "13px 16px",
                       background: "#fff",
-                      border: "1px solid #e6e3dd",
+                      border: "1px solid #e0e4ea",
                       borderRadius: "6px",
                     }}
                   >
@@ -670,8 +713,9 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         </section>
 
         {/* what we build / install */}
-        <section className="avi-pad" style={{ padding: "78px 56px 60px", background: "#ffffff" }}>
+        <section className="avi-pad" style={{ padding: "78px 56px 60px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}>
           <div
+            data-reveal
             style={{
               display: "flex",
               alignItems: "flex-end",
@@ -689,13 +733,13 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               {d.buildIntro}
             </p>
           </div>
-          <div style={{ borderTop: "2px solid #15233a", marginTop: "8px" }}>
+          <div data-reveal-group style={{ borderTop: "2px solid #15233a", marginTop: "8px" }}>
             {d.buildRows.map((row, i) => {
               const dark = i === 0;
               return (
                 <Link
                   key={row.title}
-                  href="#"
+                  href={row.href ?? "#"}
                   className={`avi-build-row ${dark ? "build-row-dark" : "build-row-light"}`}
                   style={{
                     textDecoration: "none",
@@ -706,7 +750,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                     padding: "30px 24px",
                     borderBottom: dark
                       ? "1px solid rgba(255,255,255,0.08)"
-                      : "1px solid #e6e3dd",
+                      : "1px solid #e0e4ea",
                     background: dark ? "#15233a" : undefined,
                     transition: "background .2s",
                   }}
@@ -807,7 +851,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             padding: "84px 56px",
             background: "#15233a",
             overflow: "hidden",
-            borderTop: "1px solid #e6e3dd",
+            borderTop: "1px solid #e0e4ea",
           }}
         >
           <div
@@ -847,6 +891,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             </div>
             <h2
               className="avi-h2"
+              data-reveal
               style={{
                 fontFamily: "'Barlow Condensed',sans-serif",
                 fontWeight: 700,
@@ -861,6 +906,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             </h2>
             <div
               className="avi-grid-5"
+              data-reveal-group
               style={{ display: "grid", gridTemplateColumns: "repeat(5,1fr)", gap: 0 }}
             >
               {d.processSteps.map((s, i) => {
@@ -969,6 +1015,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           />
           <div
             className="avi-stats"
+            data-reveal-group
             style={{
               position: "relative",
               zIndex: 2,
@@ -1010,10 +1057,11 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         {/* reviews */}
         <section
           className="avi-pad"
+          data-reveal
           style={{
             padding: "72px 56px",
             background: "#ffffff",
-            borderTop: "1px solid #e6e3dd",
+            borderTop: "1px solid #e0e4ea",
             overflow: "hidden",
           }}
         >
@@ -1030,10 +1078,11 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         {/* faq */}
         <section
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#f6f5f2", borderTop: "1px solid #e6e3dd" }}
+          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
         >
           <div
             className="avi-grid-2-uneven"
+            data-reveal-group
             style={{
               display: "grid",
               gridTemplateColumns: "0.8fr 1.2fr",
@@ -1072,6 +1121,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         <section
           id="estimate"
           className="avi-pad"
+          data-reveal
           style={{ padding: "78px 56px", background: "#15233a" }}
         >
           <ServiceEstimateForm

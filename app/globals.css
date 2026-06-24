@@ -9,7 +9,7 @@
   padding: 0;
 }
 body {
-  background: #e7e5df;
+  background: #e5e8ee;
 }
 a {
   color: inherit;
@@ -51,8 +51,150 @@ a {
   opacity: 1;
 }
 
-/* Navbar dropdowns are now state-driven with inline styles (see Navbar.tsx),
-   so the old .nav-drop* hover rules were removed. */
+/* ====================================================================
+   Navbar — links, animated underline, mega-menu, mobile accordion.
+   State (which menu is open) lives in Navbar.tsx; hover/transition
+   styling that inline styles can't express lives here.
+   ==================================================================== */
+.avi-navlink {
+  position: relative;
+  color: rgba(21, 35, 58, 0.6);
+  transition: color 0.18s ease;
+}
+.avi-navlink::after {
+  content: "";
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 16px;
+  height: 2px;
+  background: #ee6c12;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.3s cubic-bezier(0.16, 0.84, 0.44, 1);
+}
+.avi-navlink:hover {
+  color: #15233a;
+}
+.avi-navlink:hover::after,
+.avi-navlink[data-open="true"]::after,
+.avi-navlink[data-active="true"]::after {
+  transform: scaleX(1);
+}
+.avi-navlink[data-active="true"] {
+  color: #ee6c12;
+}
+.avi-nav-caret {
+  transition: transform 0.24s cubic-bezier(0.16, 0.84, 0.44, 1);
+}
+
+/* Mega-menu panel entrance + interior rows */
+.avi-mega {
+  animation: aviMegaIn 0.22s cubic-bezier(0.16, 0.84, 0.44, 1);
+}
+@keyframes aviMegaIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.avi-mega-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  text-decoration: none;
+  color: #15233a;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.avi-mega-item:hover {
+  background: #f1f3f6;
+  color: #ee6c12;
+}
+.avi-mega-dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #cdd5e0;
+  transition: background 0.16s ease, transform 0.16s ease;
+}
+.avi-mega-item:hover .avi-mega-dot {
+  background: #ee6c12;
+  transform: scale(1.4);
+}
+.avi-mega-arrow {
+  margin-left: auto;
+  color: #ee6c12;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+.avi-mega-item:hover .avi-mega-arrow {
+  opacity: 1;
+  transform: none;
+}
+.avi-mega-viewall {
+  transition: gap 0.18s ease, color 0.18s ease;
+}
+.avi-mega-viewall:hover {
+  color: #d85f0a;
+  gap: 12px;
+}
+
+/* Right-side phone + CTA hovers */
+.avi-nav-phone {
+  transition: color 0.18s ease;
+}
+.avi-nav-phone:hover {
+  color: #15233a !important;
+}
+.avi-nav-cta {
+  transition: background 0.18s ease, transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.avi-nav-cta:hover {
+  background: #ee6c12 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(238, 108, 18, 0.32);
+}
+
+/* Mobile accordion: expandable hub section */
+.avi-macc-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #f0ede7;
+  padding: 13px 4px;
+  cursor: pointer;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #15233a;
+}
+.avi-macc-panel {
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.28s cubic-bezier(0.16, 0.84, 0.44, 1);
+}
+.avi-macc-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+.avi-macc-panel > div {
+  min-height: 0;
+}
 
 /* ---- Form input focus (style-focus from design) ---- */
 .avi-input:focus,
@@ -69,11 +211,92 @@ a {
   box-shadow: 0 18px 40px rgba(21, 35, 58, 0.12);
   transform: translateY(-3px);
 }
+.why-card {
+  transition: border-color 0.18s, box-shadow 0.18s, transform 0.18s;
+}
+.why-card:hover {
+  border-color: #cdd5e0;
+  box-shadow: 0 14px 30px rgba(21, 35, 58, 0.08);
+  transform: translateY(-2px);
+}
 .build-row-dark:hover {
   background: #1c2f4a;
 }
 .build-row-light:hover {
-  background: #f6f5f2;
+  background: #f1f3f6;
+}
+
+/* Generic card lift — applied to cards that don't already have a hover rule */
+.avi-hover-lift {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.avi-hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(21, 35, 58, 0.12);
+  border-color: #cdd5e0;
+}
+
+/* =====================================================================
+   Soft entrance animations
+   Reveal-on-scroll is gated behind `html.avi-anim`, which is added by a
+   tiny inline script in <head> BEFORE first paint. So users without JS —
+   or with reduced-motion preferred — never get the hidden state and always
+   see fully-rendered content (no flash, no SEO/content risk).
+   ===================================================================== */
+html.avi-anim [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.16, 0.84, 0.44, 1),
+    transform 0.7s cubic-bezier(0.16, 0.84, 0.44, 1);
+  will-change: opacity, transform;
+}
+html.avi-anim [data-reveal].avi-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Staggered container: direct children rise in sequence as it scrolls in */
+html.avi-anim [data-reveal-group] > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s cubic-bezier(0.16, 0.84, 0.44, 1),
+    transform 0.6s cubic-bezier(0.16, 0.84, 0.44, 1);
+  will-change: opacity, transform;
+}
+html.avi-anim [data-reveal-group].avi-in > * {
+  opacity: 1;
+  transform: none;
+}
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(1) { transition-delay: 0.04s; }
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(2) { transition-delay: 0.12s; }
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(3) { transition-delay: 0.2s; }
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(4) { transition-delay: 0.28s; }
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(5) { transition-delay: 0.36s; }
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(6) { transition-delay: 0.44s; }
+html.avi-anim [data-reveal-group].avi-in > *:nth-child(n + 7) { transition-delay: 0.5s; }
+
+/* Smooth scrolling for the in-page anchor nav (#estimate, #projects, …) */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Respect reduced-motion: disable every entrance + smooth-scroll effect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  html.avi-anim [data-reveal],
+  html.avi-anim [data-reveal-group] > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .avi-mega {
+    animation: none !important;
+  }
+  .avi-macc-panel {
+    transition: none !important;
+  }
 }
 
 /*
@@ -134,8 +357,10 @@ body {
 }
 
 /* Swap the inline nav for the hamburger once the full menu + phone + CTA can no
-   longer sit comfortably on one row (well before the 820px content breakpoint). */
-@media (max-width: 1024px) {
+   longer sit comfortably on one row. Raised from 1024 to 1200 because the nav now
+   carries two full-length service links (Siding & Exteriors, Windows & Doors)
+   instead of a single "Exteriors" dropdown. */
+@media (max-width: 1200px) {
   .avi-nav-links {
     display: none !important;
   }

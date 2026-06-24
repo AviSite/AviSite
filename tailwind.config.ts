@@ -22,9 +22,9 @@ const config: Config = {
         blue: "#15497E",
         body: "#5a6473",
         "muted-dark": "#9fb0c4",
-        "card-offwhite": "#fbfaf8",
-        "page-bg": "#f6f5f2",
-        "page-wrap": "#e7e5df",
+        "card-offwhite": "#f8f9fc",
+        "page-bg": "#f1f3f6",
+        "page-wrap": "#e5e8ee",
       },
       fontFamily: {
         barlow: ["Barlow", "sans-serif"],

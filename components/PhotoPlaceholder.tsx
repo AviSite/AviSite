@@ -33,7 +33,7 @@ export default function PhotoPlaceholder({
           style={{
             fontFamily: "'Space Grotesk',monospace",
             fontSize: "12px",
-            color: "#9a9388",
+            color: "#99a0ac",
             letterSpacing: "0.08em",
             ...labelStyle,
           }}
@@ -55,11 +55,11 @@ export const STRIPES = {
     "repeating-linear-gradient(135deg,#1b2d47 0,#1b2d47 14px,#15233a 14px,#15233a 28px)",
   // Landing service cards
   card:
-    "repeating-linear-gradient(135deg,#eae8e2 0,#eae8e2 14px,#f4f2ed 14px,#f4f2ed 28px)",
+    "repeating-linear-gradient(135deg,#e4e8ef 0,#e4e8ef 14px,#f1f4f8 14px,#f1f4f8 28px)",
   // Landing bento projects
   bento:
-    "repeating-linear-gradient(135deg,#eceae4 0,#eceae4 13px,#f5f3ee 13px,#f5f3ee 26px)",
+    "repeating-linear-gradient(135deg,#e6eaf0 0,#e6eaf0 13px,#f2f4f8 13px,#f2f4f8 26px)",
   // Service-page project cards
   project:
-    "repeating-linear-gradient(135deg,#eceae4 0,#eceae4 12px,#f5f3ee 12px,#f5f3ee 24px)",
+    "repeating-linear-gradient(135deg,#e6eaf0 0,#e6eaf0 12px,#f2f4f8 12px,#f2f4f8 24px)",
 };

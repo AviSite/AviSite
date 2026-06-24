@@ -1,14 +1,48 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
+import { allSubServices } from "@/lib/subservices";
 
 type ActiveNav = "home" | "outdoor" | "exteriors";
+type HubKey = "decks" | "siding" | "windows";
+
+/* Hub triggers (each opens a mega-menu of its sub-services). The sub-service
+   lists themselves are derived from allSubServices, so a new page added in
+   lib/subservices.ts shows up here automatically. */
+const HUBS: { key: HubKey; label: string; href: string; tagline: string }[] = [
+  {
+    key: "decks",
+    label: "Outdoor Living",
+    href: "/decks",
+    tagline: "Decks, railings, pergolas & fencing — built by our own crews.",
+  },
+  {
+    key: "siding",
+    label: "Siding & Exteriors",
+    href: "/siding",
+    tagline: "Siding, trim & seamless gutters that protect and refresh your home.",
+  },
+  {
+    key: "windows",
+    label: "Windows & Doors",
+    href: "/windows",
+    tagline: "Energy-efficient windows and doors, measured and installed right.",
+  },
+];
+
+function subsFor(hub: HubKey) {
+  return Object.values(allSubServices)
+    .filter((s) => s.hub === hub)
+    .map((s) => ({ label: s.breadcrumbName, href: `/${s.hub}/${s.slug}` }));
+}
 
 const linkBase: React.CSSProperties = {
   fontFamily: "'Barlow Condensed',sans-serif",
   fontSize: "15px",
+  fontWeight: 600,
   letterSpacing: "0.14em",
   textTransform: "uppercase",
   textDecoration: "none",
@@ -16,38 +50,81 @@ const linkBase: React.CSSProperties = {
   height: "100%",
   display: "flex",
   alignItems: "center",
+  gap: "7px",
   whiteSpace: "nowrap",
+  background: "none",
+  border: "none",
+  cursor: "pointer",
 };
 
-const inactive: React.CSSProperties = {
-  fontWeight: 600,
-  color: "rgba(21,35,58,0.6)",
-};
-
-const active: React.CSSProperties = {
-  fontWeight: 700,
-  color: "#EE6C12",
-  boxShadow: "inset 0 -3px 0 #EE6C12",
-};
-
-const caret = <span style={{ fontSize: "9px", opacity: 0.75 }}>▾</span>;
-
-type DropItem = { href: string; label: string };
+function Caret({ open }: { open: boolean }) {
+  return (
+    <svg
+      className="avi-nav-caret"
+      width="10"
+      height="10"
+      viewBox="0 0 10 10"
+      fill="none"
+      aria-hidden
+      style={{ transform: open ? "rotate(180deg)" : "none" }}
+    >
+      <path
+        d="M1 3l4 4 4-4"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
 export default function Navbar({
   activeNav,
-  /** "landing" keeps in-page anchors local (#about); "service" points them to the home page (/#about). */
-  variant = "service",
 }: {
-  activeNav: ActiveNav;
+  activeNav?: ActiveNav;
+  /** Accepted for call-site compatibility; nav anchors are page-local. */
   variant?: "landing" | "service";
 }) {
-  const aboutHref = variant === "landing" ? "#about" : "/#about";
   // Every page (landing + service) has its own #estimate section, so Contact /
-  // the CTA stay local anchors; only #about lives on the home page.
+  // the CTA stay local anchors.
   const contactHref = "#estimate";
+  const pathname = usePathname();
+
+  const [openHub, setOpenHub] = useState<HubKey | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [openDrop, setOpenDrop] = useState<"outdoor" | "exteriors" | null>(null);
+  const [mobileHub, setMobileHub] = useState<HubKey | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+
+  const isHubActive = (href: string) =>
+    pathname === href || pathname.startsWith(href + "/");
+  const isHome = pathname === "/" && activeNav === "home";
+
+  // Subtle elevation once the page is scrolled.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Close everything on route change + on Escape.
+  useEffect(() => {
+    setOpenHub(null);
+    setMenuOpen(false);
+    setMobileHub(null);
+  }, [pathname]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpenHub(null);
+        setMenuOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   return (
     <header
@@ -57,7 +134,14 @@ export default function Navbar({
         alignItems: "center",
         justifyContent: "space-between",
         padding: "0 56px",
-        background: "#ffffff",
+        background: scrolled ? "rgba(255,255,255,0.92)" : "#ffffff",
+        backdropFilter: scrolled ? "saturate(180%) blur(10px)" : "none",
+        WebkitBackdropFilter: scrolled ? "saturate(180%) blur(10px)" : "none",
+        borderBottom: "1px solid",
+        borderColor: scrolled ? "#e0e4ea" : "transparent",
+        boxShadow: scrolled ? "0 8px 24px rgba(21,35,58,0.07)" : "none",
+        transition:
+          "background .25s ease, box-shadow .25s ease, border-color .25s ease",
         position: "sticky",
         top: 0,
         zIndex: 50,
@@ -81,41 +165,168 @@ export default function Navbar({
       >
         <Link
           href="/"
-          style={{ ...linkBase, ...(activeNav === "home" ? active : inactive) }}
+          className="avi-navlink"
+          data-active={isHome}
+          style={linkBase}
         >
           Home
         </Link>
 
-        <NavDropdown
-          label="Outdoor Living"
-          href="/decks"
-          isActive={activeNav === "outdoor"}
-          isOpen={openDrop === "outdoor"}
-          onOpen={() => setOpenDrop("outdoor")}
-          onClose={() => setOpenDrop((d) => (d === "outdoor" ? null : d))}
-          items={[
-            { href: "/decks", label: "Decks & Outdoor Living" },
-            { href: "/fencing", label: "Fencing" },
-          ]}
-        />
+        {HUBS.map((hub) => {
+          const open = openHub === hub.key;
+          const subs = subsFor(hub.key);
+          return (
+            <div
+              key={hub.key}
+              style={{ position: "relative", height: "100%" }}
+              onMouseEnter={() => setOpenHub(hub.key)}
+              onMouseLeave={() => setOpenHub((h) => (h === hub.key ? null : h))}
+            >
+              <Link
+                href={hub.href}
+                className="avi-navlink"
+                data-active={isHubActive(hub.href)}
+                data-open={open}
+                aria-expanded={open}
+                style={linkBase}
+                onFocus={() => setOpenHub(hub.key)}
+              >
+                {hub.label}
+                <Caret open={open} />
+              </Link>
 
-        <NavDropdown
-          label="Exteriors"
-          href="/siding"
-          isActive={activeNav === "exteriors"}
-          isOpen={openDrop === "exteriors"}
-          onOpen={() => setOpenDrop("exteriors")}
-          onClose={() => setOpenDrop((d) => (d === "exteriors" ? null : d))}
-          items={[
-            { href: "/siding", label: "Siding & Exteriors" },
-            { href: "/windows", label: "Windows & Doors" },
-          ]}
-        />
+              {open && (
+                <div
+                  className="avi-mega"
+                  style={{
+                    position: "absolute",
+                    top: "100%",
+                    left: 0,
+                    paddingTop: "12px",
+                    zIndex: 60,
+                  }}
+                >
+                  <div
+                    style={{
+                      width: "440px",
+                      background: "#ffffff",
+                      borderRadius: "14px",
+                      border: "1px solid #e0e4ea",
+                      borderTop: "3px solid #ee6c12",
+                      boxShadow: "0 24px 56px rgba(21,35,58,0.18)",
+                      padding: "20px 18px 16px",
+                    }}
+                  >
+                    {/* eyebrow + tagline */}
+                    <div style={{ padding: "0 12px 14px" }}>
+                      <div
+                        style={{
+                          display: "flex",
+                          alignItems: "center",
+                          gap: "9px",
+                          marginBottom: "8px",
+                        }}
+                      >
+                        <span
+                          style={{
+                            width: "22px",
+                            height: "3px",
+                            background: "#ee6c12",
+                            borderRadius: "2px",
+                          }}
+                        />
+                        <span
+                          style={{
+                            fontFamily: "'Space Grotesk',monospace",
+                            fontSize: "11px",
+                            fontWeight: 600,
+                            letterSpacing: "0.18em",
+                            textTransform: "uppercase",
+                            color: "#868d9a",
+                          }}
+                        >
+                          {hub.label}
+                        </span>
+                      </div>
+                      <p
+                        style={{
+                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontSize: "16px",
+                          lineHeight: 1.3,
+                          color: "rgba(21,35,58,0.7)",
+                          maxWidth: "360px",
+                        }}
+                      >
+                        {hub.tagline}
+                      </p>
+                    </div>
 
-        <Link href={aboutHref} style={{ ...linkBase, ...inactive }}>
-          About
-        </Link>
-        <Link href={contactHref} style={{ ...linkBase, ...inactive }}>
+                    {/* sub-service grid */}
+                    <div
+                      style={{
+                        display: "grid",
+                        gridTemplateColumns: "1fr 1fr",
+                        gap: "2px",
+                      }}
+                    >
+                      {subs.map((s) => (
+                        <Link key={s.href} href={s.href} className="avi-mega-item">
+                          <span className="avi-mega-dot" />
+                          <span
+                            style={{
+                              fontFamily: "'Barlow Condensed',sans-serif",
+                              fontSize: "15.5px",
+                              fontWeight: 600,
+                              letterSpacing: "0.01em",
+                              lineHeight: 1.15,
+                            }}
+                          >
+                            {s.label}
+                          </span>
+                          <span className="avi-mega-arrow" aria-hidden>
+                            →
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+
+                    {/* footer: view all */}
+                    <div
+                      style={{
+                        marginTop: "12px",
+                        paddingTop: "13px",
+                        borderTop: "1px solid #ebedf2",
+                      }}
+                    >
+                      <Link
+                        href={hub.href}
+                        className="avi-mega-viewall"
+                        style={{
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "8px",
+                          padding: "0 12px",
+                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontWeight: 700,
+                          fontSize: "13px",
+                          letterSpacing: "0.12em",
+                          textTransform: "uppercase",
+                          color: "#ee6c12",
+                          textDecoration: "none",
+                        }}
+                      >
+                        View all {hub.label}
+                        <span aria-hidden>→</span>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          );
+        })}
+
+        <Link href={contactHref} className="avi-navlink" style={linkBase}>
           Contact
         </Link>
       </nav>
@@ -125,15 +336,31 @@ export default function Navbar({
           href="tel:2155550142"
           className="avi-nav-phone"
           style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "7px",
             fontFamily: "'Barlow Condensed',sans-serif",
             fontWeight: 600,
             fontSize: "16px",
-            color: "rgba(21,35,58,0.45)",
+            color: "rgba(21,35,58,0.55)",
             textDecoration: "none",
             letterSpacing: "0.04em",
             whiteSpace: "nowrap",
           }}
         >
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden
+            style={{ flex: "none" }}
+          >
+            <path
+              d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24c1.1.37 2.3.57 3.5.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.57 3.5a1 1 0 01-.24 1l-2.23 2.3z"
+              fill="#ee6c12"
+            />
+          </svg>
           (215) 555-0142
         </a>
         <a
@@ -171,7 +398,7 @@ export default function Navbar({
             height: "42px",
             padding: "0 9px",
             background: "none",
-            border: "1px solid #e6e3dd",
+            border: "1px solid #e0e4ea",
             borderRadius: "6px",
             cursor: "pointer",
           }}
@@ -220,22 +447,115 @@ export default function Navbar({
             right: 0,
             background: "#ffffff",
             borderTop: "3px solid #EE6C12",
-            borderBottom: "1px solid #e6e3dd",
+            borderBottom: "1px solid #e0e4ea",
             boxShadow: "0 16px 36px rgba(21,35,58,0.16)",
             padding: "10px 22px 18px",
             display: "flex",
             flexDirection: "column",
             zIndex: 60,
+            maxHeight: "calc(100vh - 66px)",
+            overflowY: "auto",
           }}
-          onClick={() => setMenuOpen(false)}
         >
-          <MobileLink href="/" label="Home" />
-          <MobileLink href="/decks" label="Decks & Outdoor Living" />
-          <MobileLink href="/fencing" label="Fencing" />
-          <MobileLink href="/siding" label="Siding & Exteriors" />
-          <MobileLink href="/windows" label="Windows & Doors" />
-          <MobileLink href={aboutHref} label="About" />
-          <MobileLink href={contactHref} label="Contact" />
+          <Link
+            href="/"
+            onClick={() => setMenuOpen(false)}
+            style={{
+              fontFamily: "'Barlow Condensed',sans-serif",
+              fontWeight: 600,
+              fontSize: "16px",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: "#15233a",
+              textDecoration: "none",
+              padding: "13px 4px",
+              borderBottom: "1px solid #f0ede7",
+            }}
+          >
+            Home
+          </Link>
+
+          {HUBS.map((hub) => {
+            const expanded = mobileHub === hub.key;
+            return (
+              <div key={hub.key}>
+                <button
+                  type="button"
+                  className="avi-macc-toggle"
+                  aria-expanded={expanded}
+                  onClick={() =>
+                    setMobileHub((h) => (h === hub.key ? null : hub.key))
+                  }
+                >
+                  {hub.label}
+                  <Caret open={expanded} />
+                </button>
+                <div className="avi-macc-panel" data-open={expanded}>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexDirection: "column",
+                      padding: "4px 0 10px 14px",
+                    }}
+                  >
+                    {subsFor(hub.key).map((s) => (
+                      <Link
+                        key={s.href}
+                        href={s.href}
+                        onClick={() => setMenuOpen(false)}
+                        style={{
+                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontWeight: 500,
+                          fontSize: "15px",
+                          letterSpacing: "0.04em",
+                          color: "rgba(21,35,58,0.72)",
+                          textDecoration: "none",
+                          padding: "9px 0",
+                        }}
+                      >
+                        {s.label}
+                      </Link>
+                    ))}
+                    <Link
+                      href={hub.href}
+                      onClick={() => setMenuOpen(false)}
+                      style={{
+                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontWeight: 700,
+                        fontSize: "13px",
+                        letterSpacing: "0.1em",
+                        textTransform: "uppercase",
+                        color: "#ee6c12",
+                        textDecoration: "none",
+                        padding: "10px 0 4px",
+                      }}
+                    >
+                      View all {hub.label} →
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+
+          <Link
+            href={contactHref}
+            onClick={() => setMenuOpen(false)}
+            style={{
+              fontFamily: "'Barlow Condensed',sans-serif",
+              fontWeight: 600,
+              fontSize: "16px",
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: "#15233a",
+              textDecoration: "none",
+              padding: "13px 4px",
+              borderBottom: "1px solid #f0ede7",
+            }}
+          >
+            Contact
+          </Link>
+
           <a
             href="tel:2155550142"
             style={{
@@ -244,7 +564,7 @@ export default function Navbar({
               fontSize: "20px",
               color: "#15233a",
               textDecoration: "none",
-              padding: "14px 4px 6px",
+              padding: "16px 4px 6px",
             }}
           >
             (215) 555-0142
@@ -252,116 +572,5 @@ export default function Navbar({
         </div>
       )}
     </header>
-  );
-}
-
-/**
- * Desktop nav dropdown. Open/close is driven by React state + inline styles
- * (not a global :hover CSS rule) so the panel is reliably hidden by default
- * regardless of stylesheet load order.
- */
-function NavDropdown({
-  label,
-  href,
-  isActive,
-  isOpen,
-  onOpen,
-  onClose,
-  items,
-}: {
-  label: string;
-  href: string;
-  isActive: boolean;
-  isOpen: boolean;
-  onOpen: () => void;
-  onClose: () => void;
-  items: DropItem[];
-}) {
-  return (
-    <div
-      style={{ position: "relative", height: "100%" }}
-      onMouseEnter={onOpen}
-      onMouseLeave={onClose}
-    >
-      <Link
-        href={href}
-        style={{ ...linkBase, gap: "6px", ...(isActive ? active : inactive) }}
-      >
-        {label} {caret}
-      </Link>
-      <div
-        style={{
-          position: "absolute",
-          top: "100%",
-          left: 0,
-          minWidth: "232px",
-          background: "#fff",
-          border: "1px solid #e6e3dd",
-          borderTop: "3px solid #EE6C12",
-          boxShadow: "0 16px 36px rgba(21,35,58,0.16)",
-          padding: "6px",
-          display: "flex",
-          flexDirection: "column",
-          zIndex: 60,
-          opacity: isOpen ? 1 : 0,
-          visibility: isOpen ? "visible" : "hidden",
-          transform: isOpen ? "translateY(0)" : "translateY(8px)",
-          transition:
-            "opacity .18s ease, transform .18s ease, visibility .18s",
-        }}
-      >
-        {items.map((it) => (
-          <NavDropItem key={it.href} href={it.href} label={it.label} />
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function NavDropItem({ href, label }: DropItem) {
-  const [hover, setHover] = useState(false);
-  return (
-    <Link
-      href={href}
-      onMouseEnter={() => setHover(true)}
-      onMouseLeave={() => setHover(false)}
-      style={{
-        fontFamily: "'Barlow Condensed',sans-serif",
-        fontWeight: 600,
-        fontSize: "14px",
-        letterSpacing: "0.1em",
-        textTransform: "uppercase",
-        color: hover ? "#EE6C12" : "#15233a",
-        textDecoration: "none",
-        padding: "12px 16px",
-        borderRadius: "4px",
-        whiteSpace: "nowrap",
-        background: hover ? "#f5f3ef" : "transparent",
-        transition: "background .15s ease, color .15s ease",
-      }}
-    >
-      {label}
-    </Link>
-  );
-}
-
-function MobileLink({ href, label }: { href: string; label: string }) {
-  return (
-    <Link
-      href={href}
-      style={{
-        fontFamily: "'Barlow Condensed',sans-serif",
-        fontWeight: 600,
-        fontSize: "16px",
-        letterSpacing: "0.1em",
-        textTransform: "uppercase",
-        color: "#15233a",
-        textDecoration: "none",
-        padding: "13px 4px",
-        borderBottom: "1px solid #f0ede7",
-      }}
-    >
-      {label}
-    </Link>
   );
 }

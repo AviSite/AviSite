@@ -47,9 +47,10 @@ function BenefitCard({
 }) {
   return (
     <div
+      className="avi-hover-lift"
       style={{
         background: "#fff",
-        border: "1px solid #e6e3dd",
+        border: "1px solid #e0e4ea",
         borderRadius: "8px",
         padding: "28px 26px",
       }}
@@ -154,7 +155,7 @@ function ServiceCard({
   photoLabel: string;
 }) {
   return (
-    <article style={{ background: "#fbfaf8", display: "flex", flexDirection: "column" }}>
+    <article style={{ background: "#f8f9fc", display: "flex", flexDirection: "column" }}>
       <PhotoPlaceholder
         bg={STRIPES.card}
         label={photoLabel}
@@ -410,7 +411,7 @@ const townPill: React.CSSProperties = {
   fontWeight: 500,
   color: "#15233a",
   background: "#f5f3ef",
-  border: "1px solid #e6e3dd",
+  border: "1px solid #e0e4ea",
   borderRadius: "100px",
   padding: "7px 15px",
 };
@@ -439,7 +440,7 @@ export default function HomePage() {
           fontFamily: "'Barlow',sans-serif",
           width: "100%",
           minHeight: "100vh",
-          background: "#e7e5df",
+          background: "#e5e8ee",
         }}
       >
         <div
@@ -553,6 +554,7 @@ export default function HomePage() {
               {/* hero content */}
               <div
                 className="avi-hero-content"
+                data-reveal-group
                 style={{
                   position: "relative",
                   zIndex: 3,
@@ -636,6 +638,7 @@ export default function HomePage() {
               {/* rating card */}
               <div
                 className="avi-hero-rating"
+                data-reveal
                 style={{
                   position: "absolute",
                   right: "40px",
@@ -673,7 +676,7 @@ export default function HomePage() {
                     ★★★★★
                   </div>
                 </div>
-                <div style={{ width: "1px", height: "46px", background: "#e6e3dd" }} />
+                <div style={{ width: "1px", height: "46px", background: "#e0e4ea" }} />
                 <div>
                   <div
                     style={{
@@ -702,6 +705,7 @@ export default function HomePage() {
           >
             <div
               className="avi-grid-2-uneven"
+              data-reveal-group
               style={{
                 display: "grid",
                 gridTemplateColumns: "0.92fr 1.08fr",
@@ -892,7 +896,7 @@ export default function HomePage() {
             className="avi-pad"
             style={{ padding: "78px 56px 90px", background: "#ffffff" }}
           >
-            <div style={{ marginBottom: "48px" }}>
+            <div data-reveal style={{ marginBottom: "48px" }}>
               <span style={eyebrow}>What we do</span>
               <div
                 style={{
@@ -915,7 +919,7 @@ export default function HomePage() {
                     margin: 0,
                   }}
                 >
-                  Four services. One standard.
+                  Three services. One standard.
                 </h2>
                 <p
                   style={{
@@ -932,18 +936,17 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Outdoor Living cluster */}
-            <ClusterLabel label="Outdoor Living" color="#15497E" />
+            {/* services grid — decks now covers fencing & outdoor living */}
             <div
-              className="avi-grid-2"
+              className="avi-projects-3"
+              data-reveal-group
               style={{
                 display: "grid",
-                gridTemplateColumns: "1fr 1fr",
+                gridTemplateColumns: "repeat(3,1fr)",
                 gap: "3px",
                 borderRadius: "8px",
                 overflow: "hidden",
-                border: "1px solid #e0ddd7",
-                marginBottom: "40px",
+                border: "1px solid #dadee6",
               }}
             >
               <ServiceCard
@@ -951,55 +954,24 @@ export default function HomePage() {
                 badgeColor="#EE6C12"
                 borderTop="#15497E"
                 title="Decks & Outdoor Living"
-                desc="Composite and hardwood decks, pergolas and railings engineered for PA winters and summer cookouts alike."
+                desc="Composite and hardwood decks, pergolas and railings — plus wood, vinyl and aluminum fencing — engineered for PA seasons and built by our own crew."
                 bulletColor="#15497E"
                 bullets={[
-                  "Trex, Azek & composite systems",
-                  "Custom railings & pergolas",
-                  "Permits & engineering handled",
+                  "Trex, Azek & composite decks",
+                  "Wood, vinyl & aluminum fencing",
+                  "Pergolas, railings & gates",
                 ]}
                 href="/decks"
-                linkLabel="Explore decks"
-                photoLabel="deck photo"
+                linkLabel="Explore outdoor living"
+                photoLabel="deck & fence photo"
               />
               <ServiceCard
                 num="02"
                 badgeColor="#15497E"
                 borderTop="#EE6C12"
-                title="Fencing"
-                desc="Wood, vinyl, aluminum and chain-link fencing — posts set plumb, gates hung right, no subcontractors."
-                bulletColor="#EE6C12"
-                bullets={[
-                  "Cedar, vinyl & aluminum styles",
-                  "Custom gates & entry systems",
-                  "Permits & HOA assistance",
-                ]}
-                href="/fencing"
-                linkLabel="Explore fencing"
-                photoLabel="fence photo"
-              />
-            </div>
-
-            {/* Exteriors cluster */}
-            <ClusterLabel label="Exteriors" color="#EE6C12" />
-            <div
-              className="avi-grid-2"
-              style={{
-                display: "grid",
-                gridTemplateColumns: "1fr 1fr",
-                gap: "3px",
-                borderRadius: "8px",
-                overflow: "hidden",
-                border: "1px solid #e0ddd7",
-              }}
-            >
-              <ServiceCard
-                num="03"
-                badgeColor="#EE6C12"
-                borderTop="#15497E"
                 title="Siding & Exteriors"
                 desc="Vinyl, insulated and fiber-cement siding that lifts curb appeal and cuts energy bills — installed clean and square."
-                bulletColor="#15497E"
+                bulletColor="#EE6C12"
                 bullets={[
                   "Vinyl, insulated & fiber-cement",
                   "Soffit, fascia & trim",
@@ -1010,12 +982,12 @@ export default function HomePage() {
                 photoLabel="siding photo"
               />
               <ServiceCard
-                num="04"
-                badgeColor="#15497E"
-                borderTop="#EE6C12"
+                num="03"
+                badgeColor="#EE6C12"
+                borderTop="#15497E"
                 title="Windows & Doors"
                 desc="Energy-efficient vinyl windows and insulated entry doors — properly flashed, sealed and warrantied for decades."
-                bulletColor="#EE6C12"
+                bulletColor="#15497E"
                 bullets={[
                   "Energy Star certified vinyl windows",
                   "Entry, storm & patio doors",
@@ -1060,6 +1032,7 @@ export default function HomePage() {
             />
             <div style={{ position: "relative", zIndex: 2 }}>
               <div
+                data-reveal
                 style={{
                   display: "flex",
                   alignItems: "flex-end",
@@ -1123,6 +1096,7 @@ export default function HomePage() {
 
               <div
                 className="avi-process"
+                data-reveal-group
                 style={{
                   display: "grid",
                   gridTemplateColumns: "repeat(4,1fr)",
@@ -1186,6 +1160,7 @@ export default function HomePage() {
             />
             <div
               className="avi-stats"
+              data-reveal-group
               style={{
                 position: "relative",
                 zIndex: 2,
@@ -1216,10 +1191,11 @@ export default function HomePage() {
             style={{
               padding: "78px 56px",
               background: "#ffffff",
-              borderTop: "1px solid #e6e3dd",
+              borderTop: "1px solid #e0e4ea",
             }}
           >
             <div
+              data-reveal
               style={{
                 display: "flex",
                 alignItems: "flex-end",
@@ -1264,6 +1240,7 @@ export default function HomePage() {
             </div>
             <div
               className="avi-bento"
+              data-reveal-group
               style={{
                 display: "grid",
                 gridTemplateColumns: "repeat(4,1fr)",
@@ -1278,7 +1255,7 @@ export default function HomePage() {
                   gridRow: "span 2",
                   borderRadius: "6px",
                   overflow: "hidden",
-                  border: "1px solid #e6e3dd",
+                  border: "1px solid #e0e4ea",
                 }}
               >
                 <span
@@ -1303,25 +1280,25 @@ export default function HomePage() {
               </PhotoPlaceholder>
               <PhotoPlaceholder
                 bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e6e3dd" }}
+                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
               >
                 <ProjectCaption small title="Trex pergola" place="Yardley, PA" />
               </PhotoPlaceholder>
               <PhotoPlaceholder
                 bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e6e3dd" }}
+                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
               >
                 <ProjectCaption small title="Hardie siding" place="Cherry Hill, NJ" />
               </PhotoPlaceholder>
               <PhotoPlaceholder
                 bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e6e3dd" }}
+                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
               >
                 <ProjectCaption small title="Covered porch" place="Newtown, PA" />
               </PhotoPlaceholder>
               <PhotoPlaceholder
                 bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e6e3dd" }}
+                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
               >
                 <ProjectCaption small title="Cedar deck repair" place="Bensalem, PA" />
               </PhotoPlaceholder>
@@ -1332,6 +1309,7 @@ export default function HomePage() {
           <section
             id="reviews"
             className="avi-pad"
+            data-reveal
             style={{ padding: "84px 56px", background: "#ffffff", overflow: "hidden" }}
           >
             <ReviewsCarousel
@@ -1352,6 +1330,7 @@ export default function HomePage() {
           >
             <div
               className="avi-grid-2-uneven"
+              data-reveal-group
               style={{
                 display: "grid",
                 gridTemplateColumns: "0.78fr 1.22fr",
@@ -1516,6 +1495,7 @@ export default function HomePage() {
           >
             <div
               className="avi-grid-2-uneven"
+              data-reveal-group
               style={{
                 display: "grid",
                 gridTemplateColumns: "0.8fr 1.2fr",
@@ -1580,6 +1560,7 @@ export default function HomePage() {
           <section
             id="estimate"
             className="avi-pad"
+            data-reveal
             style={{ padding: "80px 56px", background: "#ffffff" }}
           >
             <LandingEstimateForm />
@@ -1589,33 +1570,5 @@ export default function HomePage() {
         </div>
       </div>
     </>
-  );
-}
-
-function ClusterLabel({ label, color }: { label: string; color: string }) {
-  return (
-    <div
-      style={{
-        display: "flex",
-        alignItems: "center",
-        gap: "14px",
-        marginBottom: "16px",
-      }}
-    >
-      <span
-        style={{
-          fontFamily: "'Barlow Condensed',sans-serif",
-          fontWeight: 700,
-          fontSize: "13px",
-          letterSpacing: "0.18em",
-          textTransform: "uppercase",
-          color,
-          whiteSpace: "nowrap",
-        }}
-      >
-        {label}
-      </span>
-      <div style={{ flex: 1, height: "1px", background: "#e0ddd7" }} />
-    </div>
   );
 }

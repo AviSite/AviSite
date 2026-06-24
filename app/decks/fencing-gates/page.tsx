@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import ServicePage from "@/components/ServicePage";
-import { fencing } from "@/lib/services";
+import SubServicePage from "@/components/SubServicePage";
+import { fencing } from "@/lib/subservices";
 
 export const metadata: Metadata = {
   title: fencing.seoTitle,
@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 };
 
 export default function FencingPage() {
-  return <ServicePage data={fencing} />;
+  return <SubServicePage data={fencing} />;
 }

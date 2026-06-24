@@ -78,7 +78,7 @@ export default function Footer() {
             </a>
           </div>
           <div style={{ fontSize: "14px", color: "#8ea0b4", marginTop: "4px" }}>
-            hello@aviexteriors.com
+            aviexteriorsllc@gmail.com
           </div>
         </div>
 
@@ -88,10 +88,7 @@ export default function Footer() {
             style={{ display: "flex", flexDirection: "column", gap: "11px" }}
           >
             <Link href="/decks" style={colLink}>
-              Decks &amp; Outdoor Living
-            </Link>
-            <Link href="/fencing" style={colLink}>
-              Fencing
+              Decks, Fencing &amp; Outdoor Living
             </Link>
             <Link href="/siding" style={colLink}>
               Siding &amp; Exteriors
@@ -163,12 +160,9 @@ export default function Footer() {
           © 2026 AVI Exteriors LLC · PA HIC #PA-148820 · Licensed &amp; Insured
         </span>
         <div style={{ display: "flex", gap: "24px" }}>
-          <a href="#" style={legalLink}>
+          <Link href="/privacy" style={legalLink}>
             Privacy Policy
-          </a>
-          <a href="#" style={legalLink}>
-            Terms
-          </a>
+          </Link>
         </div>
       </div>
     </footer>

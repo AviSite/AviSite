@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { submitToFormspree } from "@/lib/formspree";
 
 const SERVICES = ["Decks", "Fencing", "Siding", "Windows & Doors"];
 
@@ -17,8 +18,8 @@ const inputStyle: React.CSSProperties = {
   fontFamily: "'Barlow',sans-serif",
   fontSize: "16px",
   color: "#15233a",
-  background: "#fbfaf8",
-  border: "1px solid #d8d4cc",
+  background: "#f8f9fc",
+  border: "1px solid #d2d7df",
   borderRadius: "8px",
   padding: "13px 15px",
   outline: "none",
@@ -56,11 +57,32 @@ function Check() {
 export default function LandingEstimateForm() {
   const [service, setService] = useState("Decks");
   const [sent, setSent] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // TODO: wire to a real endpoint (Next.js route handler + email/CRM).
-    setSent(true);
+    if (submitting) return;
+    const data = new FormData(e.currentTarget);
+    data.set("service", service);
+    data.set("source", "Landing estimate form");
+    // Stamp the exact page the request came from (hidden, sent to Formspree).
+    data.set("page_path", window.location.pathname);
+    data.set("page_url", window.location.href);
+    data.set(
+      "_subject",
+      `New estimate request — ${service} · ${window.location.pathname}`,
+    );
+    setSubmitting(true);
+    setError(null);
+    try {
+      await submitToFormspree(data);
+      setSent(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Something went wrong.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -71,7 +93,7 @@ export default function LandingEstimateForm() {
         display: "grid",
         gridTemplateColumns: "0.82fr 1.18fr",
         background: "#ffffff",
-        border: "1px solid #e6e3dd",
+        border: "1px solid #e0e4ea",
         borderRadius: "16px",
         overflow: "hidden",
         boxShadow: "0 30px 70px -40px rgba(21,35,58,0.5)",
@@ -252,6 +274,9 @@ export default function LandingEstimateForm() {
                   type="text"
                   name="name"
                   required
+                  minLength={2}
+                  maxLength={80}
+                  autoComplete="name"
                   placeholder="Jane Homeowner"
                   style={inputStyle}
                 />
@@ -263,6 +288,11 @@ export default function LandingEstimateForm() {
                   type="tel"
                   name="phone"
                   required
+                  inputMode="tel"
+                  autoComplete="tel"
+                  pattern="[0-9()+\-.\s]{7,}"
+                  title="Enter a valid phone number (at least 7 digits)."
+                  maxLength={25}
                   placeholder="(215) 555-0142"
                   style={inputStyle}
                 />
@@ -274,6 +304,8 @@ export default function LandingEstimateForm() {
                   type="email"
                   name="email"
                   required
+                  autoComplete="email"
+                  maxLength={120}
                   placeholder="jane@email.com"
                   style={inputStyle}
                 />
@@ -284,6 +316,8 @@ export default function LandingEstimateForm() {
                   className="avi-input"
                   type="text"
                   name="address"
+                  autoComplete="street-address"
+                  maxLength={120}
                   placeholder="Levittown, PA 19054"
                   style={inputStyle}
                 />
@@ -316,8 +350,8 @@ export default function LandingEstimateForm() {
                         cursor: "pointer",
                         padding: "12px 24px",
                         borderRadius: "8px",
-                        border: on ? "1px solid #EE6C12" : "1px solid #d8d4cc",
-                        background: on ? "#EE6C12" : "#fbfaf8",
+                        border: on ? "1px solid #EE6C12" : "1px solid #d2d7df",
+                        background: on ? "#EE6C12" : "#f8f9fc",
                         color: on ? "#ffffff" : "#5a6473",
                         transition:
                           "background .2s ease, color .2s ease, border-color .2s ease",
@@ -343,10 +377,35 @@ export default function LandingEstimateForm() {
                 className="avi-textarea"
                 name="details"
                 rows={3}
+                maxLength={1500}
                 placeholder="Tell us a bit about the project — size, timeline, anything we should know."
                 style={{ ...inputStyle, resize: "vertical", lineHeight: 1.5 }}
               />
             </div>
+
+            {/* honeypot — bots fill this, humans never see it */}
+            <input
+              type="text"
+              name="_gotcha"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden
+              style={{ display: "none" }}
+            />
+
+            {error && (
+              <p
+                role="alert"
+                style={{
+                  marginTop: "18px",
+                  fontSize: "14px",
+                  color: "#c0392b",
+                  lineHeight: 1.5,
+                }}
+              >
+                {error}
+              </p>
+            )}
 
             <div
               style={{
@@ -354,7 +413,7 @@ export default function LandingEstimateForm() {
                 alignItems: "center",
                 justifyContent: "space-between",
                 gap: "20px",
-                marginTop: "28px",
+                marginTop: error ? "14px" : "28px",
                 flexWrap: "wrap",
               }}
             >
@@ -366,12 +425,20 @@ export default function LandingEstimateForm() {
                   lineHeight: 1.45,
                 }}
               >
-                By submitting you agree to be contacted about your estimate. We
-                never share your information.
+                By submitting you agree to be contacted about your estimate and
+                to our{" "}
+                <a
+                  href="/privacy"
+                  style={{ color: "#EE6C12", textDecoration: "none" }}
+                >
+                  Privacy Policy
+                </a>
+                . We never share your information.
               </span>
               <button
                 type="submit"
                 className="btn-orange"
+                disabled={submitting}
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
@@ -383,11 +450,12 @@ export default function LandingEstimateForm() {
                   padding: "16px 34px",
                   border: "none",
                   borderRadius: "6px",
-                  cursor: "pointer",
+                  cursor: submitting ? "wait" : "pointer",
+                  opacity: submitting ? 0.7 : 1,
                   whiteSpace: "nowrap",
                 }}
               >
-                Request My Free Estimate
+                {submitting ? "Sending…" : "Request My Free Estimate"}
               </button>
             </div>
           </>

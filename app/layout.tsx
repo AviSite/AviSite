@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -46,8 +47,20 @@ export default function RootLayout({
         <meta name="geo.placename" content="Levittown, PA" />
         <meta name="geo.position" content="40.1551;-74.8496" />
         <meta name="ICBM" content="40.1551, -74.8496" />
+        {/* Arm the soft-entrance animations pre-paint, but only when the
+            visitor hasn't asked for reduced motion — avoids any flash of
+            hidden content for no-JS / reduced-motion users. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('avi-anim')}}catch(e){}",
+          }}
+        />
       </head>
-      <body style={{ fontFamily: "'Barlow',sans-serif" }}>{children}</body>
+      <body style={{ fontFamily: "'Barlow',sans-serif" }}>
+        {children}
+        <ScrollReveal />
+      </body>
     </html>
   );
 }

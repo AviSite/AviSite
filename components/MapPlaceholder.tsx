@@ -17,7 +17,7 @@ export default function MapPlaceholder({
           borderRadius: "10px",
           overflow: "hidden",
           boxShadow: "0 18px 44px rgba(21,35,58,0.14)",
-          border: "1px solid #e6e3dd",
+          border: "1px solid #e0e4ea",
           height: "460px",
         }}
       >
@@ -47,7 +47,7 @@ export default function MapPlaceholder({
         minHeight: "520px",
         borderRadius: "10px",
         overflow: "hidden",
-        border: "1px solid #d8d4cc",
+        border: "1px solid #d2d7df",
         background: "#eef0f3",
         display: "flex",
         alignItems: "center",

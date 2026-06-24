@@ -29,7 +29,7 @@
 
 ## 1. Реальные бизнес-данные (сейчас заглушки)
 - [ ] Телефон — заменить фейк `(215) 555-0142` / `tel:2155550142` (в `Navbar`, `Footer`, `page.tsx`, `ServicePage`, обеих формах, JSON-LD)
-- [ ] Email — подтвердить/заменить `hello@aviexteriors.com`
+- [ ] Email — подтвердить/заменить `aviexteriorsllc@gmail.com`
 - [ ] Домен — подтвердить `https://aviexteriors.com` (`layout.tsx` metadataBase, `sitemap.ts`, `robots.ts`, canonical, JSON-LD)
 - [ ] Лицензия — проверить `PA HIC #PA-148820`
 - [ ] Адрес/гео — `Levittown, PA 19054`, `geo.position 40.1551;-74.8496`
@@ -39,10 +39,10 @@
 ## 2. Реальный контент вместо мок-данных
 - [ ] Отзывы: `landingTestimonials` (3 шт.) + пер-сервисные в `lib/services.ts` — выдуманы
 - [ ] Статистика лендинга: `5+ years`, `1,200+ projects`, `4.9★`, `12 towns`, hero «4.9 / 5+ years»
-- [ ] Reviews-блок: `4.9`, `130+ verified reviews`
+- [ ] Reviews-блок: `4.9`, `90+ verified reviews`
 - [ ] Service-area карточка: `25+ towns`, `~30mi radius`
 - [ ] Сервис-stats: decks `300+/25-yr`, fences `500+/Lifetime`, siding `700+/30-yr`, windows `1,200+`; везде `4.9★ / 100% in-house`
-- [ ] ⚠️ Фейковый `aggregateRating 4.9 / reviewCount 130` в JSON-LD (в коде помечен как placeholder) — убрать до реальных отзывов (риск Google-санкций)
+- [ ] ⚠️ Фейковый `aggregateRating 4.9 / reviewCount 90` в JSON-LD (в коде помечен как placeholder) — убрать до реальных отзывов (риск Google-санкций)
 - [ ] Проекты: 5 в bento лендинга + 24 на сервис-стр. (выдуманные тайтлы/города/теги)
 
 ## 3. Изображения (все — CSS-заглушки)

@@ -81,7 +81,7 @@ Top-to-bottom sections:
 ### 2–5. Service Hub pages (`Decks`, `Fencing`, `Siding`, `Windows.dc.html`)
 Same navbar + footer. Each has a breadcrumb hero, service-specific content sections, the shared
 **Reviews** carousel, **FAQ** accordion, an estimate **`<form>`**, then footer. Background is
-`#f6f5f2` (vs white on Landing). Read each file for its specific copy and section layout — the
+`#f1f3f6` (vs white on Landing). Read each file for its specific copy and section layout — the
 component vocabulary (cards, eyebrows, dark panels, orange accents) is identical to the Landing page.
 
 ## Interactions & Behavior
@@ -100,8 +100,8 @@ component vocabulary (cards, eyebrows, dark panels, orange accents) is identical
   others off-white. Options: **Decks, Fencing, Siding, Windows & Doors**. Default: Decks.
 - **Text reveal (`.ph` class):** a hover swap animation defined in CSS (translateY) — used for some
   links if present.
-- **Buttons:** primary orange `#EE6C12` → hover `#d85f0a`. Inputs: border `#d8d4cc` →
-  focus border `#15497E`, bg `#fbfaf8` → `#fff`.
+- **Buttons:** primary orange `#EE6C12` → hover `#d85f0a`. Inputs: border `#d2d7df` →
+  focus border `#15497E`, bg `#f8f9fc` → `#fff`.
 
 ## State Management
 Per page (all local UI state, no global store needed):
@@ -124,9 +124,9 @@ Real data fetching is only needed once you wire up **form submission** (POST to 
 | Muted on dark | `#9fb0c4` | paragraph text on navy |
 | Light on dark | `#c5d2e2` / `#cfd8e3` / `#dce6f2` | hero subhead, testimonial text |
 | Footer text | `#aab4c2`; muted `#74859a` / `#8ea0b4` | footer links/legal |
-| Card off-white | `#fbfaf8` | service cards, inputs |
-| Page bg (subpages) | `#f6f5f2`; outer wrap `#e7e5df` | section backgrounds |
-| Borders | `#e6e3dd`, `#e0ddd7`, `#d8d4cc` | card/input borders |
+| Card off-white | `#f8f9fc` | service cards, inputs |
+| Page bg (subpages) | `#f1f3f6`; outer wrap `#e5e8ee` | section backgrounds |
+| Borders | `#e0e4ea`, `#dadee6`, `#d2d7df` | card/input borders |
 | White | `#ffffff` | landing bg, cards |
 | Selection | bg `#EE6C12`, text `#fff` | `::selection` |
 
@@ -166,9 +166,9 @@ Real data fetching is only needed once you wire up **form submission** (POST to 
 - Icons used are plain text/unicode (✓, ★, ▾, +) — swap for an icon set (Lucide, etc.) if desired.
 
 ## ⚠️ Content — replace before launch (all current data is FAKE)
-- Phone `(215) 555-0142` is a reserved fake "555" number. Email `hello@aviexteriors.com`, address
+- Phone `(215) 555-0142` is a reserved fake "555" number. Email `aviexteriorsllc@gmail.com`, address
   (Levittown, PA 19054), and license `#PA-148820` are placeholders.
-- All stats are invented: 4.9★ / 130 reviews, 1,200+ projects, 5+ years, 12 & 25 towns, ~30mi.
+- All stats are invented: 4.9★ / 90+ reviews, 1,200+ projects, 5+ years, 12 & 25 towns, ~30mi.
 - The three testimonials (Dana & Mike R., Karen S., Anthony D.) are fictional **and are also baked
   into the JSON-LD `schema.org` markup** (`AggregateRating` + `Review`) in `<helmet>`. Shipping fake
   reviews in structured data is an SEO/trust risk — replace with real reviews or remove them from
