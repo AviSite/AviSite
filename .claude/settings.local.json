@@ -29,7 +29,9 @@
       "Bash(sed -i '/^[[:space:]]*avatar: \"\\\\/avatars/d' lib/landing.ts)",
       "Bash(sed -i 's/, avatar: \"\\\\/avatars\\\\/[^\"]*\"//g' lib/services.ts)",
       "Bash(grep -nA5 '\"paths\"' tsconfig.json)",
-      "Bash(grep -nA12 \"interface Testimonial\" lib/types.ts)"
+      "Bash(grep -nA12 \"interface Testimonial\" lib/types.ts)",
+      "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 30; \"exit=$LASTEXITCODE\")",
+      "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 20; \"exit=$LASTEXITCODE\")"
     ],
     "additionalDirectories": [
       "c:\\Users\\nikit\\Desktop\\AVI\\app\\fencing"

@@ -9,6 +9,7 @@ import MapPlaceholder from "@/components/MapPlaceholder";
 import PhotoPlaceholder, { STRIPES } from "@/components/PhotoPlaceholder";
 import JsonLd from "@/components/JsonLd";
 import { landingTestimonials, landingFaqs, landingJsonLd } from "@/lib/landing";
+import { SERVICE_AREA_MAP_EMBED_SRC } from "@/lib/services";
 
 export const metadata: Metadata = {
   title:
@@ -418,17 +419,18 @@ const townPill: React.CSSProperties = {
 
 const towns = [
   "Levittown",
-  "Bristol",
-  "Fairless Hills",
-  "Yardley",
-  "Newtown",
-  "Langhorne",
+  "Philadelphia",
+  "Trenton, NJ",
+  "Doylestown",
+  "Norristown",
+  "Chester",
+  "Princeton, NJ",
   "Bensalem",
-  "Morrisville",
-  "NE Philadelphia",
+  "King of Prussia",
   "Cherry Hill, NJ",
-  "Mount Laurel, NJ",
-  "Maple Shade, NJ",
+  "Camden, NJ",
+  "Hamilton, NJ",
+  "Willingboro, NJ",
 ];
 
 export default function HomePage() {
@@ -531,7 +533,7 @@ export default function HomePage() {
                       color: "#cfe0f4",
                     }}
                   >
-                    Levittown · Philadelphia · South Jersey
+                    Levittown · Philadelphia · Trenton
                   </span>
                 </div>
                 <div
@@ -585,8 +587,8 @@ export default function HomePage() {
                   }}
                 >
                   From custom decks and fencing to energy-smart siding, windows and
-                  doors, AVI Exteriors gives Bucks County and South Jersey homeowners
-                  craftsmanship that holds up year after year.
+                  doors, AVI Exteriors gives Greater Philadelphia, Bucks County and
+                  Central NJ homeowners craftsmanship that holds up year after year.
                 </p>
                 <div
                   className="avi-hero-cta"
@@ -1351,7 +1353,7 @@ export default function HomePage() {
                     marginTop: "8px",
                   }}
                 >
-                  Proudly serving Lower Bucks &amp; South Jersey.
+                  Proudly serving Greater Philadelphia, Bucks County &amp; Central NJ.
                 </h2>
                 <p
                   style={{
@@ -1483,7 +1485,10 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <MapPlaceholder variant="landing" />
+              <MapPlaceholder
+                variant="landing"
+                embedSrc={SERVICE_AREA_MAP_EMBED_SRC}
+              />
             </div>
           </section>
 

@@ -87,6 +87,11 @@ export interface ServiceData {
 export const MAP_EMBED_SRC =
   "https://maps.google.com/maps?q=Levittown+PA+19054&t=&z=11&ie=UTF8&iwloc=&output=embed";
 
+// Custom "My Maps" service-area map (marked towns across the Delaware Valley),
+// used on the landing-page service-area section.
+export const SERVICE_AREA_MAP_EMBED_SRC =
+  "https://www.google.com/maps/d/embed?mid=1X8kZ4nVUu05SREnzbX_8yu8tbK8G-u0&ehbc=2E312F&ll=40.155,-74.829&z=10";
+
 const COMMON_PROJECT_INTRO =
   "Each project below gets its own page with photos, materials and the full story — tap any to read it.";
 

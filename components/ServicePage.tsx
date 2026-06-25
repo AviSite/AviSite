@@ -7,7 +7,7 @@ import ServiceEstimateForm from "@/components/ServiceEstimateForm";
 import MapPlaceholder from "@/components/MapPlaceholder";
 import PhotoPlaceholder, { STRIPES } from "@/components/PhotoPlaceholder";
 import JsonLd from "@/components/JsonLd";
-import { MAP_EMBED_SRC, type ServiceData } from "@/lib/services";
+import { SERVICE_AREA_MAP_EMBED_SRC, type ServiceData } from "@/lib/services";
 
 const eyebrow: React.CSSProperties = {
   fontFamily: "'Barlow Condensed',sans-serif",
@@ -53,14 +53,28 @@ function serviceJsonLd(d: ServiceData) {
           postalCode: "19054",
           addressCountry: "US",
         },
-        areaServed: ["Levittown, PA", "Bucks County, PA", "Philadelphia, PA", "South Jersey"],
+        areaServed: [
+          "Levittown, PA",
+          "Philadelphia, PA",
+          "Trenton, NJ",
+          "Doylestown, PA",
+          "Norristown, PA",
+          "Chester, PA",
+          "Princeton, NJ",
+          "Bensalem, PA",
+          "King of Prussia, PA",
+          "Cherry Hill, NJ",
+          "Camden, NJ",
+          "Hamilton, NJ",
+          "Willingboro, NJ",
+        ],
         aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "90" },
       },
       {
         "@type": "Service",
         serviceType: d.serviceType,
         provider: { "@id": "https://aviexteriors.com/#business" },
-        areaServed: "Lower Bucks County & South Jersey",
+        areaServed: "Greater Philadelphia, Bucks County & Central NJ",
         description: d.serviceDescription,
       },
       {
@@ -77,11 +91,11 @@ function serviceJsonLd(d: ServiceData) {
 
 const AREA_PILLS = [
   "Levittown, PA",
-  "Bucks County",
-  "NE Philadelphia",
-  "South Jersey",
-  "Yardley & Newtown",
-  "Doylestown & Bristol",
+  "Philadelphia",
+  "Trenton, NJ",
+  "Doylestown, PA",
+  "Norristown, PA",
+  "Princeton, NJ",
 ];
 
 export default function ServicePage({ data: d }: { data: ServiceData }) {
@@ -630,7 +644,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             <div>
               <span style={eyebrow}>Where we work</span>
               <h2 className="avi-h2" style={h2Base}>
-                Lower Bucks County &amp; South Jersey.
+                Greater Philadelphia, Bucks County &amp; Central NJ.
               </h2>
               <p
                 style={{
@@ -708,7 +722,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 Schedule a Free Visit
               </a>
             </div>
-            <MapPlaceholder variant="service" embedSrc={MAP_EMBED_SRC} />
+            <MapPlaceholder variant="service" embedSrc={SERVICE_AREA_MAP_EMBED_SRC} />
           </div>
         </section>
 
@@ -1121,16 +1135,17 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         <section
           id="estimate"
           className="avi-pad"
-          data-reveal
           style={{ padding: "78px 56px", background: "#15233a" }}
         >
-          <ServiceEstimateForm
-            title={d.formTitle}
-            subhead={d.formSubhead}
-            selectLabel={d.formSelectLabel}
-            selectOptions={d.formSelectOptions}
-            textareaPlaceholder={d.formTextareaPlaceholder}
-          />
+          <div data-reveal>
+            <ServiceEstimateForm
+              title={d.formTitle}
+              subhead={d.formSubhead}
+              selectLabel={d.formSelectLabel}
+              selectOptions={d.formSelectOptions}
+              textareaPlaceholder={d.formTextareaPlaceholder}
+            />
+          </div>
         </section>
 
         <Footer />

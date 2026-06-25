@@ -60,8 +60,8 @@ export default function Footer() {
               maxWidth: "300px",
             }}
           >
-            Locally owned exterior contractor serving Lower Bucks County,
-            Philadelphia and South Jersey since 2021.
+            Locally owned exterior contractor serving Greater Philadelphia,
+            Bucks County and Central NJ since 2021.
           </p>
           <div style={{ marginTop: "18px" }}>
             <a
@@ -111,13 +111,13 @@ export default function Footer() {
               Levittown, PA
             </Link>
             <Link href="/#service-area" style={colLink}>
-              Bucks County
+              Philadelphia, PA
             </Link>
             <Link href="/#service-area" style={colLink}>
-              Northeast Philadelphia
+              Trenton, NJ
             </Link>
             <Link href="/#service-area" style={colLink}>
-              South Jersey
+              Doylestown, PA
             </Link>
           </div>
         </div>

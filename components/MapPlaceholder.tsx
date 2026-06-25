@@ -14,24 +14,37 @@ export default function MapPlaceholder({
     return (
       <div
         style={{
+          position: "relative",
           borderRadius: "10px",
           overflow: "hidden",
           boxShadow: "0 18px 44px rgba(21,35,58,0.14)",
           border: "1px solid #e0e4ea",
-          height: "460px",
+          height: "600px",
         }}
       >
         {embedSrc ? (
-          <iframe
-            src={embedSrc}
-            width="100%"
-            height="100%"
-            style={{ border: 0, display: "block" }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="AVI Exteriors service area map"
-          />
+          <>
+            <iframe
+              src={embedSrc}
+              style={{
+                border: 0,
+                display: "block",
+                position: "absolute",
+                top: "-69px",
+                left: "-61px",
+                width: "calc(100% + 122px)",
+                height: "calc(100% + 138px)",
+              }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="AVI Exteriors service area map"
+            />
+            <div
+              aria-hidden="true"
+              style={{ position: "absolute", inset: 0, zIndex: 1 }}
+            />
+          </>
         ) : (
           <Stub />
         )}
@@ -44,7 +57,7 @@ export default function MapPlaceholder({
     <div
       style={{
         position: "relative",
-        minHeight: "520px",
+        minHeight: "600px",
         borderRadius: "10px",
         overflow: "hidden",
         border: "1px solid #d2d7df",
@@ -52,19 +65,50 @@ export default function MapPlaceholder({
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
+        boxShadow: "0 18px 44px rgba(21,35,58,0.14)",
       }}
     >
-      <span
-        style={{
-          fontFamily: "'Space Grotesk',monospace",
-          fontSize: "13px",
-          letterSpacing: "0.08em",
-          color: "#9a9fa8",
-          textTransform: "uppercase",
-        }}
-      >
-        embedded map
-      </span>
+      {embedSrc ? (
+        // The iframe is blown up larger than the container and centred so the
+        // My Maps chrome (top title bar, edge legends/labels) falls outside the
+        // clipped area — only the map canvas itself stays visible.
+        <>
+          <iframe
+            src={embedSrc}
+            style={{
+              border: 0,
+              display: "block",
+              position: "absolute",
+              top: "-69px",
+              left: "-61px",
+              width: "calc(100% + 122px)",
+              height: "calc(100% + 138px)",
+            }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="AVI Exteriors service area map"
+          />
+          {/* Transparent overlay swallows clicks/scroll/drag so the map is
+              display-only and can't be panned or zoomed. */}
+          <div
+            aria-hidden="true"
+            style={{ position: "absolute", inset: 0, zIndex: 1 }}
+          />
+        </>
+      ) : (
+        <span
+          style={{
+            fontFamily: "'Space Grotesk',monospace",
+            fontSize: "13px",
+            letterSpacing: "0.08em",
+            color: "#9a9fa8",
+            textTransform: "uppercase",
+          }}
+        >
+          embedded map
+        </span>
+      )}
     </div>
   );
 }

@@ -46,7 +46,7 @@ const SECTIONS: { heading: string; blocks: (string | string[])[] }[] = [
   {
     heading: "Who we are",
     blocks: [
-      `${COMPANY} ("we," "us," or "our") is a licensed exterior contractor serving Levittown, Bucks County, Northeast Philadelphia, and South Jersey. This Privacy Policy explains what information we collect through this website, how we use it, and the choices you have. It applies only to this website and not to any third-party sites we may link to.`,
+      `${COMPANY} ("we," "us," or "our") is a licensed exterior contractor serving Greater Philadelphia, Bucks County, and Central NJ. This Privacy Policy explains what information we collect through this website, how we use it, and the choices you have. It applies only to this website and not to any third-party sites we may link to.`,
     ],
   },
   {
