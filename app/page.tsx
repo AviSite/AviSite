@@ -1260,24 +1260,6 @@ export default function HomePage() {
                   border: "1px solid #e0e4ea",
                 }}
               >
-                <span
-                  style={{
-                    position: "absolute",
-                    top: "14px",
-                    left: "14px",
-                    background: "#EE6C12",
-                    color: "#fff",
-                    fontFamily: "'Barlow Condensed',sans-serif",
-                    fontWeight: 700,
-                    fontSize: "12px",
-                    letterSpacing: "0.08em",
-                    textTransform: "uppercase",
-                    padding: "5px 11px",
-                    borderRadius: "3px",
-                  }}
-                >
-                  Before / After
-                </span>
                 <ProjectCaption title="Composite deck & railing" place="Levittown, PA" />
               </PhotoPlaceholder>
               <PhotoPlaceholder

@@ -335,6 +335,45 @@ html {
   text-wrap: balance;
 }
 
+/* Project gallery (carousel used in place of a hero on project pages). */
+.avi-project-gallery-frame {
+  height: 520px;
+}
+.avi-gallery-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.94);
+  color: #15233a;
+  font-size: 30px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+  transition: background 0.18s, transform 0.18s;
+  z-index: 2;
+}
+.avi-gallery-arrow:hover {
+  background: #fff;
+  transform: translateY(-50%) scale(1.06);
+}
+@media (max-width: 820px) {
+  .avi-project-gallery-frame {
+    height: 320px;
+  }
+  .avi-gallery-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+  }
+}
+
 /* Prevent stray fixed-width / absolutely-positioned children from creating a
    horizontal scrollbar on small screens. */
 html,

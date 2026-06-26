@@ -4,6 +4,8 @@ export interface ServiceProject {
   location: string;
   title: string;
   tags: [string, string];
+  /** When set, the hub card links to /<hub>/projects/<slug> (a case-study page). */
+  slug?: string;
 }
 
 export interface BuildRow {
@@ -248,7 +250,7 @@ export const siding: ServiceData = {
   projectsIntro:
     "Each project below gets its own page with before/after photos, materials and the full story — tap any to read it.",
   projects: [
-    { location: "Levittown, PA", title: "Full-Home Vinyl Re-Side", tags: ["Vinyl", "Full home"] },
+    { location: "Levittown, PA", title: "Full-Home Vinyl Re-Side", tags: ["Vinyl", "Full home"], slug: "full-home-vinyl-re-side" },
     { location: "Yardley, PA", title: "James Hardie Fiber-Cement Refresh", tags: ["Fiber-cement", "James Hardie"] },
     { location: "Newtown, PA", title: "Insulated Siding & Trim", tags: ["Insulated", "Trim"] },
     { location: "Langhorne, PA", title: "Two-Tone Siding & Stone", tags: ["Two-tone", "Stone accent"] },

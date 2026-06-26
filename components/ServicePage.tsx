@@ -402,7 +402,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             {d.projects.map((p, i) => (
               <Link
                 key={p.title}
-                href="#"
+                href={p.slug ? `/${d.slug}/projects/${p.slug}` : "#projects"}
                 className="project-card"
                 style={{
                   textDecoration: "none",

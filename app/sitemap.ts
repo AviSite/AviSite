@@ -24,9 +24,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/windows/patio-sliding-doors",
     "/windows/storm-doors",
   ];
+  const projects = ["/siding/projects/full-home-vinyl-re-side"];
   const legal = ["/privacy"];
   const now = new Date();
-  return [...hubs, ...subServices, ...legal].map((path) => ({
+  return [...hubs, ...subServices, ...projects, ...legal].map((path) => ({
     url: `${BASE}${path}`,
     lastModified: now,
     changeFrequency:
