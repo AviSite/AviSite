@@ -31,7 +31,7 @@ export default function PhotoPlaceholder({
       {label && (
         <span
           style={{
-            fontFamily: "'Space Grotesk',monospace",
+            fontFamily: "var(--font-space-grotesk),monospace",
             fontSize: "12px",
             color: "#99a0ac",
             letterSpacing: "0.08em",

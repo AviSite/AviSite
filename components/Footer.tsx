@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 const heading: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "15px",
   letterSpacing: "0.12em",
@@ -47,7 +47,7 @@ export default function Footer() {
           <Image
             src="/logo-light.png"
             alt="AVI Exteriors LLC"
-            width={160}
+            width={63}
             height={48}
             style={{ height: "48px", width: "auto", display: "block" }}
           />
@@ -67,7 +67,7 @@ export default function Footer() {
             <a
               href="tel:2155550142"
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "22px",
                 color: "#fff",

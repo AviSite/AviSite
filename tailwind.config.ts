@@ -27,9 +27,9 @@ const config: Config = {
         "page-wrap": "#e5e8ee",
       },
       fontFamily: {
-        barlow: ["Barlow", "sans-serif"],
-        "barlow-condensed": ["'Barlow Condensed'", "sans-serif"],
-        grotesk: ["'Space Grotesk'", "monospace"],
+        barlow: ["var(--font-barlow)", "sans-serif"],
+        "barlow-condensed": ["var(--font-barlow-condensed)", "sans-serif"],
+        grotesk: ["var(--font-space-grotesk)", "monospace"],
       },
       borderRadius: {
         pill: "100px",

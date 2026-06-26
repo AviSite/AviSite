@@ -10,7 +10,7 @@ import JsonLd from "@/components/JsonLd";
 import { SERVICE_AREA_MAP_EMBED_SRC, type ServiceData } from "@/lib/services";
 
 const eyebrow: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "15px",
   letterSpacing: "0.18em",
@@ -19,7 +19,7 @@ const eyebrow: React.CSSProperties = {
 };
 
 const h2Base: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "46px",
   lineHeight: 1,
@@ -106,7 +106,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         style={{
           background: "#ffffff",
           color: "#15233a",
-          fontFamily: "'Barlow',sans-serif",
+          fontFamily: "var(--font-barlow),sans-serif",
           width: "100%",
           minHeight: "100vh",
         }}
@@ -139,7 +139,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 display: "flex",
                 alignItems: "center",
                 gap: "9px",
-                fontFamily: "'Space Grotesk',monospace",
+                fontFamily: "var(--font-space-grotesk),monospace",
                 fontSize: "13px",
                 letterSpacing: "0.08em",
                 color: "#868d9a",
@@ -163,7 +163,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
               <span
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 600,
                   fontSize: "15px",
                   letterSpacing: "0.18em",
@@ -177,7 +177,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             <h1
               className="avi-hero-h1"
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "70px",
                 lineHeight: 0.98,
@@ -212,7 +212,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -229,7 +229,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 style={{
                   border: "2px solid #15497E",
                   color: "#15497E",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -268,7 +268,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           >
             <span
               style={{
-                fontFamily: "'Space Grotesk',monospace",
+                fontFamily: "var(--font-space-grotesk),monospace",
                 fontSize: "13px",
                 letterSpacing: "0.1em",
                 color: "rgba(255,255,255,0.5)",
@@ -287,7 +287,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 right: "28px",
                 background: "#EE6C12",
                 color: "#fff",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "14px",
                 letterSpacing: "0.07em",
@@ -316,7 +316,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <div style={{ textAlign: "center" }}>
                 <div
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "34px",
                     color: "#15233a",
@@ -341,7 +341,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <div>
                 <div
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "20px",
                     color: "#15233a",
@@ -429,7 +429,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                       left: "12px",
                       background: "#15233a",
                       color: "#fff",
-                      fontFamily: "'Space Grotesk',monospace",
+                      fontFamily: "var(--font-space-grotesk),monospace",
                       fontSize: "11px",
                       letterSpacing: "0.08em",
                       textTransform: "uppercase",
@@ -443,7 +443,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 <div style={{ padding: "22px" }}>
                   <h3
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "23px",
                       color: "#15233a",
@@ -479,7 +479,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                     style={{
                       display: "inline-block",
                       marginTop: "16px",
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "15px",
                       letterSpacing: "0.05em",
@@ -515,7 +515,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <span style={{ flex: "none", width: "28px", height: "3px", background: "#EE6C12" }} />
               <p
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "26px",
                   color: "#15233a",
@@ -532,7 +532,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 flex: "none",
                 background: "#EE6C12",
                 color: "#fff",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "17px",
                 letterSpacing: "0.06em",
@@ -573,7 +573,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
                 <span
                   style={{
-                    fontFamily: "'Space Grotesk',monospace",
+                    fontFamily: "var(--font-space-grotesk),monospace",
                     fontWeight: 500,
                     fontSize: "13px",
                     letterSpacing: "0.16em",
@@ -634,7 +634,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "21px",
                         color: "#fff",
@@ -654,7 +654,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   </div>
                   <h3
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "24px",
                       color: "#15233a",
@@ -744,7 +744,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                     />
                     <span
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 600,
                         fontSize: "17px",
                         color: "#15233a",
@@ -762,7 +762,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   marginTop: "30px",
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -772,7 +772,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   textDecoration: "none",
                 }}
               >
-                Schedule a Free Visit
+                {d.heroCtaPrimary}
               </a>
             </div>
             <MapPlaceholder variant="service" embedSrc={SERVICE_AREA_MAP_EMBED_SRC} />
@@ -824,7 +824,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 >
                   <span
                     style={{
-                      fontFamily: "'Space Grotesk',monospace",
+                      fontFamily: "var(--font-space-grotesk),monospace",
                       fontSize: "13px",
                       color: "#EE6C12",
                       letterSpacing: "0.08em",
@@ -844,7 +844,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                     >
                       <h3
                         style={{
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 700,
                           fontSize: "32px",
                           color: "#fff",
@@ -855,7 +855,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                       </h3>
                       <span
                         style={{
-                          fontFamily: "'Space Grotesk',monospace",
+                          fontFamily: "var(--font-space-grotesk),monospace",
                           fontSize: "11px",
                           letterSpacing: "0.12em",
                           textTransform: "uppercase",
@@ -872,7 +872,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   ) : (
                     <h3
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "28px",
                         color: "#15233a",
@@ -893,7 +893,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   </p>
                   <span
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "14px",
                       letterSpacing: "0.06em",
@@ -945,7 +945,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
               <span
                 style={{
-                  fontFamily: "'Space Grotesk',monospace",
+                  fontFamily: "var(--font-space-grotesk),monospace",
                   fontWeight: 500,
                   fontSize: "13px",
                   letterSpacing: "0.16em",
@@ -960,7 +960,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               className="avi-h2"
               data-reveal
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "50px",
                 lineHeight: 1,
@@ -996,7 +996,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 700,
                           fontSize: "24px",
                           color: "#fff",
@@ -1016,7 +1016,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                       {last && (
                         <span
                           style={{
-                            fontFamily: "'Barlow Condensed',sans-serif",
+                            fontFamily: "var(--font-barlow-condensed),sans-serif",
                             fontWeight: 700,
                             fontSize: "14px",
                             letterSpacing: "0.08em",
@@ -1032,7 +1032,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                     </div>
                     <h3
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "22px",
                         color: "#fff",
@@ -1104,7 +1104,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               >
                 <span
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "46px",
                     color: "#EE6C12",
@@ -1141,7 +1141,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <h2
                 className="avi-h2"
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "30px",
                   lineHeight: 1.05,
@@ -1164,7 +1164,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               <a
                 href="tel:2155550142"
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "20px",
                   color: "#fff",
@@ -1179,7 +1179,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "17px",
                   letterSpacing: "0.06em",
@@ -1214,6 +1214,8 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             testimonials={d.testimonials}
             cardFontSize={20}
             rightMinHeight={400}
+            ctaHref="#estimate"
+            ctaLabel={d.heroCtaPrimary}
           />
         </section>
 
@@ -1243,17 +1245,33 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   color: "#5a6473",
                   lineHeight: 1.55,
                   marginTop: "14px",
+                  maxWidth: "340px",
                 }}
               >
-                {d.faqIntroPrefix} Call us at{" "}
-                <a
-                  href="tel:2155550142"
-                  style={{ color: "#15497E", fontWeight: 600, textDecoration: "none" }}
-                >
-                  (215) 555-0142
-                </a>{" "}
-                — happy to talk it through.
+                {d.faqIntroPrefix} Talk to a real person — no call center, no
+                pressure.
               </p>
+              <a
+                href="tel:2155550142"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "9px",
+                  marginTop: "22px",
+                  background: "#15497E",
+                  color: "#fff",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
+                  fontWeight: 700,
+                  fontSize: "17px",
+                  letterSpacing: "0.05em",
+                  textTransform: "uppercase",
+                  padding: "14px 24px",
+                  borderRadius: "4px",
+                  textDecoration: "none",
+                }}
+              >
+                Call (215) 555-0142
+              </a>
             </div>
             <FaqAccordion faqs={d.faqs} />
           </div>

@@ -1,6 +1,28 @@
 import type { Metadata, Viewport } from "next";
+import { Barlow, Barlow_Condensed, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import ScrollReveal from "@/components/ScrollReveal";
+
+// Self-hosted via next/font — no render-blocking <link>, no layout shift.
+// Each exposes a CSS variable consumed by inline styles / globals.css.
+const barlow = Barlow({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-barlow",
+  display: "swap",
+});
+const barlowCondensed = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-barlow-condensed",
+  display: "swap",
+});
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-space-grotesk",
+  display: "swap",
+});
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -30,18 +52,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className={`${barlow.variable} ${barlowCondensed.variable} ${spaceGrotesk.variable}`}
+    >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin=""
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap"
-          rel="stylesheet"
-        />
         {/* US local-business geo signals (from the design helmet) */}
         <meta name="geo.region" content="US-PA" />
         <meta name="geo.placename" content="Levittown, PA" />
@@ -57,7 +72,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body style={{ fontFamily: "'Barlow',sans-serif" }}>
+      <body style={{ fontFamily: "var(--font-barlow),sans-serif" }}>
         {children}
         <ScrollReveal />
       </body>

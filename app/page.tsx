@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 };
 
 const eyebrow: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "15px",
   letterSpacing: "0.18em",
@@ -65,7 +65,7 @@ function BenefitCard({
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          fontFamily: "'Barlow Condensed',sans-serif",
+          fontFamily: "var(--font-barlow-condensed),sans-serif",
           fontWeight: 700,
           fontSize: "22px",
           color: "#fff",
@@ -76,7 +76,7 @@ function BenefitCard({
       </div>
       <h3
         style={{
-          fontFamily: "'Barlow Condensed',sans-serif",
+          fontFamily: "var(--font-barlow-condensed),sans-serif",
           fontWeight: 700,
           fontSize: "24px",
           color: "#15233a",
@@ -169,7 +169,7 @@ function ServiceCard({
             left: 0,
             background: badgeColor,
             color: "#fff",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "19px",
             width: "44px",
@@ -193,7 +193,7 @@ function ServiceCard({
       >
         <h3
           style={{
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "28px",
             color: "#15233a",
@@ -236,7 +236,7 @@ function ServiceCard({
             display: "inline-flex",
             alignItems: "center",
             gap: "7px",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "15px",
             letterSpacing: "0.06em",
@@ -280,7 +280,7 @@ function ProcessStep({
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "28px",
             color: "#fff",
@@ -300,7 +300,7 @@ function ProcessStep({
         {highlight && (
           <span
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "15px",
               letterSpacing: "0.08em",
@@ -316,7 +316,7 @@ function ProcessStep({
       </div>
       <h3
         style={{
-          fontFamily: "'Barlow Condensed',sans-serif",
+          fontFamily: "var(--font-barlow-condensed),sans-serif",
           fontWeight: 700,
           fontSize: "25px",
           color: "#fff",
@@ -342,7 +342,7 @@ function Stat({ value, label }: { value: string; label: string }) {
   return (
     <span
       style={{
-        fontFamily: "'Barlow Condensed',sans-serif",
+        fontFamily: "var(--font-barlow-condensed),sans-serif",
         fontWeight: 700,
         fontSize: "46px",
         color: "#EE6C12",
@@ -385,7 +385,7 @@ function ProjectCaption({
         padding: small ? "12px 14px" : "18px 20px",
         background: "linear-gradient(transparent,rgba(21,35,58,0.82))",
         color: "#fff",
-        fontFamily: "'Barlow Condensed',sans-serif",
+        fontFamily: "var(--font-barlow-condensed),sans-serif",
         fontWeight: 700,
         fontSize: small ? "16px" : "22px",
       }}
@@ -396,7 +396,7 @@ function ProjectCaption({
           display: "block",
           fontWeight: 400,
           fontSize: small ? "12px" : "14px",
-          fontFamily: "'Barlow',sans-serif",
+          fontFamily: "var(--font-barlow),sans-serif",
           color: "#cfd6df",
           marginTop: small ? undefined : "2px",
         }}
@@ -439,7 +439,7 @@ export default function HomePage() {
       <JsonLd data={landingJsonLd} />
       <div
         style={{
-          fontFamily: "'Barlow',sans-serif",
+          fontFamily: "var(--font-barlow),sans-serif",
           width: "100%",
           minHeight: "100vh",
           background: "#e5e8ee",
@@ -449,7 +449,7 @@ export default function HomePage() {
           style={{
             background: "#ffffff",
             color: "#15233a",
-            fontFamily: "'Barlow',sans-serif",
+            fontFamily: "var(--font-barlow),sans-serif",
           }}
         >
           <Navbar activeNav="home" variant="landing" />
@@ -483,7 +483,7 @@ export default function HomePage() {
                   top: "50%",
                   left: "50%",
                   transform: "translate(-50%,-50%)",
-                  fontFamily: "'Space Grotesk',monospace",
+                  fontFamily: "var(--font-space-grotesk),monospace",
                   fontSize: "13px",
                   letterSpacing: "0.12em",
                   color: "rgba(255,255,255,0.4)",
@@ -525,7 +525,7 @@ export default function HomePage() {
                   <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
                   <span
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 600,
                       fontSize: "15px",
                       letterSpacing: "0.18em",
@@ -540,7 +540,7 @@ export default function HomePage() {
                   style={{
                     background: "#EE6C12",
                     color: "#fff",
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "14px",
                     letterSpacing: "0.07em",
@@ -567,7 +567,7 @@ export default function HomePage() {
                 <h1
                   className="avi-hero-h1"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "88px",
                     lineHeight: 0.92,
@@ -605,7 +605,7 @@ export default function HomePage() {
                     style={{
                       background: "#EE6C12",
                       color: "#fff",
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "18px",
                       letterSpacing: "0.06em",
@@ -622,7 +622,7 @@ export default function HomePage() {
                     style={{
                       border: "2px solid rgba(255,255,255,0.55)",
                       color: "#fff",
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "18px",
                       letterSpacing: "0.06em",
@@ -658,7 +658,7 @@ export default function HomePage() {
                 <div style={{ textAlign: "center" }}>
                   <div
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "38px",
                       color: "#15233a",
@@ -682,7 +682,7 @@ export default function HomePage() {
                 <div>
                   <div
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "22px",
                       color: "#15233a",
@@ -760,7 +760,7 @@ export default function HomePage() {
                     <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
                     <span
                       style={{
-                        fontFamily: "'Space Grotesk',monospace",
+                        fontFamily: "var(--font-space-grotesk),monospace",
                         fontWeight: 500,
                         fontSize: "13px",
                         letterSpacing: "0.16em",
@@ -774,7 +774,7 @@ export default function HomePage() {
                   <h2
                     className="avi-h2"
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "46px",
                       lineHeight: 0.98,
@@ -818,7 +818,7 @@ export default function HomePage() {
                   >
                     <div
                       style={{
-                        fontFamily: "'Space Grotesk',monospace",
+                        fontFamily: "var(--font-space-grotesk),monospace",
                         fontSize: "12px",
                         letterSpacing: "0.1em",
                         textTransform: "uppercase",
@@ -829,7 +829,7 @@ export default function HomePage() {
                     </div>
                     <div
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "20px",
                         color: "#fff",
@@ -844,7 +844,7 @@ export default function HomePage() {
                     style={{
                       background: "#EE6C12",
                       color: "#fff",
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "17px",
                       letterSpacing: "0.06em",
@@ -913,7 +913,7 @@ export default function HomePage() {
                 <h2
                   className="avi-h2"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "52px",
                     lineHeight: 1,
@@ -1056,7 +1056,7 @@ export default function HomePage() {
                     <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
                     <span
                       style={{
-                        fontFamily: "'Space Grotesk',monospace",
+                        fontFamily: "var(--font-space-grotesk),monospace",
                         fontWeight: 500,
                         fontSize: "13px",
                         letterSpacing: "0.16em",
@@ -1070,7 +1070,7 @@ export default function HomePage() {
                   <h2
                     className="avi-h2"
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "52px",
                       lineHeight: 0.98,
@@ -1213,7 +1213,7 @@ export default function HomePage() {
                 <h2
                   className="avi-h2"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "30px",
                     lineHeight: 1.05,
@@ -1236,7 +1236,7 @@ export default function HomePage() {
                 <a
                   href="tel:2155550142"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "20px",
                     color: "#fff",
@@ -1251,7 +1251,7 @@ export default function HomePage() {
                   style={{
                     background: "#EE6C12",
                     color: "#fff",
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "17px",
                     letterSpacing: "0.06em",
@@ -1294,7 +1294,7 @@ export default function HomePage() {
                 <h2
                   className="avi-h2"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "46px",
                     lineHeight: 1,
@@ -1308,7 +1308,7 @@ export default function HomePage() {
               <a
                 href="#projects"
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "16px",
                   letterSpacing: "0.05em",
@@ -1386,7 +1386,7 @@ export default function HomePage() {
               cardFontSize={22}
               rightMinHeight={430}
               ctaHref="#estimate"
-              ctaLabel="Get Your Free Estimate"
+              ctaLabel="Get a Free Estimate"
             />
           </section>
 
@@ -1411,7 +1411,7 @@ export default function HomePage() {
                 <h2
                   className="avi-h2"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "44px",
                     lineHeight: 1.02,
@@ -1455,7 +1455,7 @@ export default function HomePage() {
                     />
                     <span
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "14px",
                         letterSpacing: "0.12em",
@@ -1468,7 +1468,7 @@ export default function HomePage() {
                   </div>
                   <div
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "28px",
                       lineHeight: 1.05,
@@ -1481,7 +1481,7 @@ export default function HomePage() {
                     href="tel:2155550142"
                     style={{
                       display: "inline-block",
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "22px",
                       color: "#fff",
@@ -1503,7 +1503,7 @@ export default function HomePage() {
                     <div>
                       <div
                         style={{
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 700,
                           fontSize: "30px",
                           lineHeight: 1,
@@ -1519,7 +1519,7 @@ export default function HomePage() {
                     <div>
                       <div
                         style={{
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 700,
                           fontSize: "30px",
                           lineHeight: 1,
@@ -1579,7 +1579,7 @@ export default function HomePage() {
                 <h2
                   className="avi-h2"
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "44px",
                     lineHeight: 1.02,
@@ -1610,7 +1610,7 @@ export default function HomePage() {
                     marginTop: "22px",
                     background: "#15497E",
                     color: "#fff",
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "17px",
                     letterSpacing: "0.05em",

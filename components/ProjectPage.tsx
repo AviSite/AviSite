@@ -6,7 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import type { ProjectData } from "@/lib/projects";
 
 const eyebrow: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "15px",
   letterSpacing: "0.18em",
@@ -15,7 +15,7 @@ const eyebrow: React.CSSProperties = {
 };
 
 const h2Base: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "46px",
   lineHeight: 1,
@@ -24,7 +24,7 @@ const h2Base: React.CSSProperties = {
 };
 
 const proseTitle: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "24px",
   color: "#15233a",
@@ -95,7 +95,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
         style={{
           background: "#ffffff",
           color: "#15233a",
-          fontFamily: "'Barlow',sans-serif",
+          fontFamily: "var(--font-barlow),sans-serif",
           width: "100%",
           minHeight: "100vh",
         }}
@@ -113,7 +113,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
               display: "flex",
               alignItems: "center",
               gap: "9px",
-              fontFamily: "'Space Grotesk',monospace",
+              fontFamily: "var(--font-space-grotesk),monospace",
               fontSize: "13px",
               letterSpacing: "0.08em",
               color: "#868d9a",
@@ -162,7 +162,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
             <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
             <span
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 600,
                 fontSize: "15px",
                 letterSpacing: "0.18em",
@@ -176,7 +176,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
           <h1
             className="avi-hero-h1"
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "52px",
               lineHeight: 1,
@@ -230,7 +230,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
               style={{
                 background: "#EE6C12",
                 color: "#fff",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "18px",
                 letterSpacing: "0.06em",
@@ -247,7 +247,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
               style={{
                 border: "2px solid #15497E",
                 color: "#15497E",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "18px",
                 letterSpacing: "0.06em",
@@ -263,7 +263,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
               <div>
                 <div
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "28px",
                     color: "#15233a",
@@ -279,7 +279,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
               <div>
                 <div
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "28px",
                     color: "#15233a",
@@ -347,7 +347,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
             >
               <h3
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "21px",
                   color: "#15233a",
@@ -370,7 +370,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                   >
                     <dt
                       style={{
-                        fontFamily: "'Space Grotesk',monospace",
+                        fontFamily: "var(--font-space-grotesk),monospace",
                         fontSize: "12px",
                         letterSpacing: "0.05em",
                         textTransform: "uppercase",
@@ -403,7 +403,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                   marginTop: "22px",
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "16px",
                   letterSpacing: "0.06em",
@@ -440,7 +440,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                 <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
                 <span
                   style={{
-                    fontFamily: "'Space Grotesk',monospace",
+                    fontFamily: "var(--font-space-grotesk),monospace",
                     fontWeight: 500,
                     fontSize: "13px",
                     letterSpacing: "0.16em",
@@ -488,7 +488,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "21px",
                         color: "#fff",
@@ -583,7 +583,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "20px",
                     color: "#fff",
@@ -595,7 +595,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                   <span
                     style={{
                       display: "block",
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "18px",
                     }}
@@ -634,7 +634,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                   border: "1px solid #e0e4ea",
                   borderRadius: "100px",
                   background: "#f1f3f6",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 600,
                   fontSize: "17px",
                   color: "#15233a",
@@ -681,7 +681,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
             <h2
               className="avi-h2"
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "46px",
                 lineHeight: 1.02,
@@ -709,7 +709,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -726,7 +726,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                 style={{
                   border: "2px solid rgba(255,255,255,0.5)",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",

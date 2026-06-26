@@ -43,12 +43,12 @@ export default function FaqAccordion({ faqs }: { faqs: Faq[] }) {
                 cursor: "pointer",
                 textAlign: "left",
                 padding: "20px 22px",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
               }}
             >
               <span
                 style={{
-                  fontFamily: "'Space Grotesk',monospace",
+                  fontFamily: "var(--font-space-grotesk),monospace",
                   fontSize: "13px",
                   fontWeight: 600,
                   letterSpacing: "0.06em",
@@ -61,7 +61,7 @@ export default function FaqAccordion({ faqs }: { faqs: Faq[] }) {
               </span>
               <h3
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "22px",
                   margin: 0,

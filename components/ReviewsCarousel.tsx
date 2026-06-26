@@ -70,7 +70,7 @@ export default function ReviewsCarousel({
             gap: "8px",
             background: "rgba(238,108,18,0.1)",
             color: "#EE6C12",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "14px",
             letterSpacing: "0.08em",
@@ -85,7 +85,7 @@ export default function ReviewsCarousel({
         <h2
           className="avi-h2"
           style={{
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "50px",
             lineHeight: 0.98,
@@ -117,7 +117,7 @@ export default function ReviewsCarousel({
         >
           <span
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "34px",
               color: "#15233a",
@@ -173,7 +173,7 @@ export default function ReviewsCarousel({
               marginTop: "34px",
               background: "#EE6C12",
               color: "#fff",
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "17px",
               letterSpacing: "0.06em",
@@ -305,7 +305,7 @@ export default function ReviewsCarousel({
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "19px",
                         letterSpacing: "0.5px",
@@ -347,7 +347,7 @@ export default function ReviewsCarousel({
                   <div>
                     <div
                       style={{
-                        fontFamily: "'Barlow',sans-serif",
+                        fontFamily: "var(--font-barlow),sans-serif",
                         fontWeight: 600,
                         fontSize: "16px",
                         color: "#fff",

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 const eyebrow: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "15px",
   letterSpacing: "0.18em",
@@ -19,7 +19,7 @@ const eyebrow: React.CSSProperties = {
 };
 
 const hubLink: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "15px",
   letterSpacing: "0.04em",
@@ -93,7 +93,7 @@ export default function NotFound() {
         <h1
           className="avi-hero-h1"
           style={{
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "112px",
             lineHeight: 0.95,
@@ -126,7 +126,7 @@ export default function NotFound() {
             gap: "9px",
             background: "#EE6C12",
             color: "#ffffff",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "16px",
             letterSpacing: "0.1em",
@@ -155,7 +155,7 @@ export default function NotFound() {
         >
           <span
             style={{
-              fontFamily: "'Space Grotesk',monospace",
+              fontFamily: "var(--font-space-grotesk),monospace",
               fontSize: "11px",
               fontWeight: 600,
               letterSpacing: "0.18em",

@@ -6,7 +6,7 @@ import { submitToFormspree } from "@/lib/formspree";
 const SERVICES = ["Decks", "Fencing", "Siding", "Windows & Doors"];
 
 const labelStyle: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "14px",
   letterSpacing: "0.08em",
@@ -15,7 +15,7 @@ const labelStyle: React.CSSProperties = {
 };
 
 const inputStyle: React.CSSProperties = {
-  fontFamily: "'Barlow',sans-serif",
+  fontFamily: "var(--font-barlow),sans-serif",
   fontSize: "16px",
   color: "#15233a",
   background: "#f8f9fc",
@@ -43,7 +43,7 @@ function Check() {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        fontFamily: "'Barlow Condensed',sans-serif",
+        fontFamily: "var(--font-barlow-condensed),sans-serif",
         fontWeight: 700,
         fontSize: "16px",
         flex: "none",
@@ -143,7 +143,7 @@ export default function LandingEstimateForm() {
             <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
             <span
               style={{
-                fontFamily: "'Space Grotesk',monospace",
+                fontFamily: "var(--font-space-grotesk),monospace",
                 fontWeight: 500,
                 fontSize: "13px",
                 letterSpacing: "0.16em",
@@ -157,7 +157,7 @@ export default function LandingEstimateForm() {
           <h2
             className="avi-h2"
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "46px",
               lineHeight: 0.98,
@@ -236,7 +236,7 @@ export default function LandingEstimateForm() {
           >
             <h3
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "34px",
                 color: "#15233a",
@@ -342,7 +342,7 @@ export default function LandingEstimateForm() {
                       type="button"
                       onClick={() => setService(s)}
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "16px",
                         letterSpacing: "0.05em",
@@ -442,7 +442,7 @@ export default function LandingEstimateForm() {
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",

@@ -4,7 +4,7 @@ import { useState } from "react";
 import { submitToFormspree } from "@/lib/formspree";
 
 const labelStyle: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "13px",
   letterSpacing: "0.08em",
@@ -16,7 +16,7 @@ const inputStyle: React.CSSProperties = {
   border: "1px solid #d8d4cb",
   borderRadius: "5px",
   padding: "12px 14px",
-  fontFamily: "'Barlow',sans-serif",
+  fontFamily: "var(--font-barlow),sans-serif",
   fontSize: "16px",
   color: "#15233a",
   background: "#f8f9fc",
@@ -89,7 +89,7 @@ export default function ServiceEstimateForm({
       <div>
         <span
           style={{
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 600,
             fontSize: "15px",
             letterSpacing: "0.18em",
@@ -102,7 +102,7 @@ export default function ServiceEstimateForm({
         <h2
           className="avi-h2"
           style={{
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "44px",
             lineHeight: 1,
@@ -133,7 +133,7 @@ export default function ServiceEstimateForm({
           <a
             href="tel:2155550142"
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "26px",
               color: "#fff",
@@ -168,7 +168,7 @@ export default function ServiceEstimateForm({
           <div style={{ gridColumn: "1 / -1", padding: "24px 0" }}>
             <h3
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "30px",
                 color: "#15233a",
@@ -300,7 +300,7 @@ export default function ServiceEstimateForm({
                 gridColumn: "1 / -1",
                 background: "#EE6C12",
                 color: "#fff",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "18px",
                 letterSpacing: "0.06em",

@@ -99,7 +99,7 @@ export default function MapPlaceholder({
       ) : (
         <span
           style={{
-            fontFamily: "'Space Grotesk',monospace",
+            fontFamily: "var(--font-space-grotesk),monospace",
             fontSize: "13px",
             letterSpacing: "0.08em",
             color: "#9a9fa8",
@@ -127,7 +127,7 @@ function Stub() {
     >
       <span
         style={{
-          fontFamily: "'Space Grotesk',monospace",
+          fontFamily: "var(--font-space-grotesk),monospace",
           fontSize: "13px",
           letterSpacing: "0.08em",
           color: "#9a9fa8",

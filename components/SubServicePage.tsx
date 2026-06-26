@@ -7,7 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import type { SubService } from "@/lib/subservices";
 
 const eyebrow: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 600,
   fontSize: "15px",
   letterSpacing: "0.18em",
@@ -16,7 +16,7 @@ const eyebrow: React.CSSProperties = {
 };
 
 const h2Base: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "46px",
   lineHeight: 1,
@@ -94,7 +94,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
         style={{
           background: "#ffffff",
           color: "#15233a",
-          fontFamily: "'Barlow',sans-serif",
+          fontFamily: "var(--font-barlow),sans-serif",
           width: "100%",
           minHeight: "100vh",
         }}
@@ -127,7 +127,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 display: "flex",
                 alignItems: "center",
                 gap: "9px",
-                fontFamily: "'Space Grotesk',monospace",
+                fontFamily: "var(--font-space-grotesk),monospace",
                 fontSize: "13px",
                 letterSpacing: "0.08em",
                 color: "#868d9a",
@@ -156,7 +156,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
               <span
                 style={{
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 600,
                   fontSize: "15px",
                   letterSpacing: "0.18em",
@@ -170,7 +170,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
             <h1
               className="avi-hero-h1"
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "64px",
                 lineHeight: 0.98,
@@ -206,7 +206,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -223,7 +223,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 style={{
                   border: "2px solid #15497E",
                   color: "#15497E",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -263,7 +263,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
             <span
               className="avi-hero-photolabel"
               style={{
-                fontFamily: "'Space Grotesk',monospace",
+                fontFamily: "var(--font-space-grotesk),monospace",
                 fontSize: "13px",
                 letterSpacing: "0.1em",
                 color: "rgba(255,255,255,0.5)",
@@ -282,7 +282,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 right: "28px",
                 background: "#EE6C12",
                 color: "#fff",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "14px",
                 letterSpacing: "0.07em",
@@ -311,7 +311,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               <div style={{ textAlign: "center" }}>
                 <div
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "34px",
                     color: "#15233a",
@@ -336,7 +336,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               <div>
                 <div
                   style={{
-                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
                     fontWeight: 700,
                     fontSize: "20px",
                     color: "#15233a",
@@ -416,7 +416,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
                 <span
                   style={{
-                    fontFamily: "'Space Grotesk',monospace",
+                    fontFamily: "var(--font-space-grotesk),monospace",
                     fontWeight: 500,
                     fontSize: "13px",
                     letterSpacing: "0.16em",
@@ -468,7 +468,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "21px",
                         color: "#fff",
@@ -488,7 +488,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                   </div>
                   <h3
                     style={{
-                      fontFamily: "'Barlow Condensed',sans-serif",
+                      fontFamily: "var(--font-barlow-condensed),sans-serif",
                       fontWeight: 700,
                       fontSize: "24px",
                       color: "#15233a",
@@ -518,7 +518,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 display: "inline-block",
                 background: "#EE6C12",
                 color: "#fff",
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "18px",
                 letterSpacing: "0.06em",
@@ -568,7 +568,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
               <span
                 style={{
-                  fontFamily: "'Space Grotesk',monospace",
+                  fontFamily: "var(--font-space-grotesk),monospace",
                   fontWeight: 500,
                   fontSize: "13px",
                   letterSpacing: "0.16em",
@@ -583,7 +583,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               className="avi-h2"
               data-reveal
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "50px",
                 lineHeight: 1,
@@ -619,7 +619,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 700,
                           fontSize: "24px",
                           color: "#fff",
@@ -639,7 +639,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                       {last && (
                         <span
                           style={{
-                            fontFamily: "'Barlow Condensed',sans-serif",
+                            fontFamily: "var(--font-barlow-condensed),sans-serif",
                             fontWeight: 700,
                             fontSize: "14px",
                             letterSpacing: "0.08em",
@@ -655,7 +655,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                     </div>
                     <h3
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "22px",
                         color: "#fff",
@@ -744,7 +744,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                   border: "1px solid #e0e4ea",
                   borderRadius: "100px",
                   background: "#f1f3f6",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 600,
                   fontSize: "17px",
                   color: "#15233a",
@@ -792,7 +792,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
             <h2
               className="avi-h2"
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "46px",
                 lineHeight: 1.02,
@@ -828,7 +828,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",
@@ -845,7 +845,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 style={{
                   border: "2px solid rgba(255,255,255,0.5)",
                   color: "#fff",
-                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
                   fontSize: "18px",
                   letterSpacing: "0.06em",

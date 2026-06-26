@@ -18,7 +18,7 @@ const PHONE_HREF = "2155550142";
 const ADDRESS = "Levittown, PA 19054";
 
 const h2: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontWeight: 700,
   fontSize: "26px",
   letterSpacing: "0.01em",
@@ -174,7 +174,7 @@ export default function PrivacyPolicyPage() {
               />
               <span
                 style={{
-                  fontFamily: "'Space Grotesk',monospace",
+                  fontFamily: "var(--font-space-grotesk),monospace",
                   fontWeight: 500,
                   fontSize: "13px",
                   letterSpacing: "0.16em",
@@ -187,7 +187,7 @@ export default function PrivacyPolicyPage() {
             </div>
             <h1
               style={{
-                fontFamily: "'Barlow Condensed',sans-serif",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
                 fontSize: "52px",
                 lineHeight: 1,

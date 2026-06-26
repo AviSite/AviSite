@@ -40,7 +40,7 @@ function subsFor(hub: HubKey) {
 }
 
 const linkBase: React.CSSProperties = {
-  fontFamily: "'Barlow Condensed',sans-serif",
+  fontFamily: "var(--font-barlow-condensed),sans-serif",
   fontSize: "15px",
   fontWeight: 600,
   letterSpacing: "0.14em",
@@ -152,7 +152,7 @@ export default function Navbar({
         <Image
           src="/logo.png"
           alt="AVI Exteriors LLC"
-          width={150}
+          width={47}
           height={36}
           priority
           style={{ height: "36px", width: "auto", display: "block" }}
@@ -237,7 +237,7 @@ export default function Navbar({
                         />
                         <span
                           style={{
-                            fontFamily: "'Space Grotesk',monospace",
+                            fontFamily: "var(--font-space-grotesk),monospace",
                             fontSize: "11px",
                             fontWeight: 600,
                             letterSpacing: "0.18em",
@@ -250,7 +250,7 @@ export default function Navbar({
                       </div>
                       <p
                         style={{
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontSize: "16px",
                           lineHeight: 1.3,
                           color: "rgba(21,35,58,0.7)",
@@ -274,7 +274,7 @@ export default function Navbar({
                           <span className="avi-mega-dot" />
                           <span
                             style={{
-                              fontFamily: "'Barlow Condensed',sans-serif",
+                              fontFamily: "var(--font-barlow-condensed),sans-serif",
                               fontSize: "15.5px",
                               fontWeight: 600,
                               letterSpacing: "0.01em",
@@ -306,7 +306,7 @@ export default function Navbar({
                           alignItems: "center",
                           gap: "8px",
                           padding: "0 12px",
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 700,
                           fontSize: "13px",
                           letterSpacing: "0.12em",
@@ -339,7 +339,7 @@ export default function Navbar({
             display: "flex",
             alignItems: "center",
             gap: "7px",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 600,
             fontSize: "16px",
             color: "rgba(21,35,58,0.55)",
@@ -369,7 +369,7 @@ export default function Navbar({
           style={{
             background: "#15233a",
             color: "#fff",
-            fontFamily: "'Barlow Condensed',sans-serif",
+            fontFamily: "var(--font-barlow-condensed),sans-serif",
             fontWeight: 700,
             fontSize: "14px",
             letterSpacing: "0.1em",
@@ -461,7 +461,7 @@ export default function Navbar({
             href="/"
             onClick={() => setMenuOpen(false)}
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 600,
               fontSize: "16px",
               letterSpacing: "0.1em",
@@ -504,7 +504,7 @@ export default function Navbar({
                         href={s.href}
                         onClick={() => setMenuOpen(false)}
                         style={{
-                          fontFamily: "'Barlow Condensed',sans-serif",
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
                           fontWeight: 500,
                           fontSize: "15px",
                           letterSpacing: "0.04em",
@@ -520,7 +520,7 @@ export default function Navbar({
                       href={hub.href}
                       onClick={() => setMenuOpen(false)}
                       style={{
-                        fontFamily: "'Barlow Condensed',sans-serif",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
                         fontWeight: 700,
                         fontSize: "13px",
                         letterSpacing: "0.1em",
@@ -542,7 +542,7 @@ export default function Navbar({
             href={contactHref}
             onClick={() => setMenuOpen(false)}
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 600,
               fontSize: "16px",
               letterSpacing: "0.1em",
@@ -559,7 +559,7 @@ export default function Navbar({
           <a
             href="tel:2155550142"
             style={{
-              fontFamily: "'Barlow Condensed',sans-serif",
+              fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
               fontSize: "20px",
               color: "#15233a",
