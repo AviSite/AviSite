@@ -31,7 +31,23 @@
       "Bash(grep -nA5 '\"paths\"' tsconfig.json)",
       "Bash(grep -nA12 \"interface Testimonial\" lib/types.ts)",
       "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 30; \"exit=$LASTEXITCODE\")",
-      "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 20; \"exit=$LASTEXITCODE\")"
+      "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 20; \"exit=$LASTEXITCODE\")",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(ls node_modules/.bin/ 2>/dev/null | grep -i playwright; echo \"---deps---\"; grep -iE 'playwright|puppeteer' package.json package-lock.json 2>/dev/null | head; echo \"---chrome win---\"; ls \"/c/Program Files/Google/Chrome/Application/chrome.exe\" \"/c/Program Files \\(x86\\)/Microsoft/Edge/Application/msedge.exe\" 2>/dev/null)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Bash(node -e \"try{require.resolve\\('@playwright/test'\\);console.log\\('playwright OK'\\)}catch\\(e\\){console.log\\('playwright MISSING'\\)}\")",
+      "Bash(npm i *)",
+      "Bash(node -e \"try{require.resolve\\('playwright'\\);console.log\\('OK'\\)}catch\\(e\\){console.log\\('MISSING',e.message\\)}\")",
+      "Bash(kill 525)",
+      "Bash(echo \"=== tsc exit: $? ===\")",
+      "Bash(npx next *)",
+      "Bash(node -e ' *)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1 OwningProcess; Get-Process -Id \\(Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue\\).OwningProcess -ErrorAction SilentlyContinue | Select-Object Id, ProcessName, StartTime)",
+      "PowerShell($pid3000 = \\(Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue\\).OwningProcess; if \\($pid3000\\) { Stop-Process -Id $pid3000 -Force -ErrorAction SilentlyContinue; \"stopped $pid3000\" } else { \"nothing on 3000\" })",
+      "PowerShell(git -C C:\\\\main\\\\Projects\\\\avi stash list)",
+      "PowerShell(git -C C:\\\\main\\\\Projects\\\\avi diff --stat HEAD -- components/ReviewsCarousel.tsx components/ServicePage.tsx)",
+      "PowerShell($p = \\(Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue\\).OwningProcess; if \\($p\\) { \"3000 busy by $p\" } else { \"3000 free\" })"
     ],
     "additionalDirectories": [
       "c:\\Users\\nikit\\Desktop\\AVI\\app\\fencing"

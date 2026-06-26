@@ -46,6 +46,7 @@ export interface ServiceData {
   projectsEyebrow: string;
   projectsTitle: string;
   projectsIntro: string;
+  galleryCtaText: string;
   projects: ServiceProject[];
 
   // why
@@ -129,13 +130,14 @@ export const decks: ServiceData = {
   projectsEyebrow: "Recent deck projects",
   projectsTitle: "Decks we've built across Bucks County & South Jersey.",
   projectsIntro: COMMON_PROJECT_INTRO,
+  galleryCtaText: "Picture your backyard like one of these?",
   projects: [
-    { location: "Levittown, PA", title: "Trex Composite Deck & Pergola", tags: ["Composite", "Pergola"] },
-    { location: "Yardley, PA", title: "Two-Tier Backyard Deck", tags: ["Multi-level", "Cable rail"] },
-    { location: "Newtown, PA", title: "Cedar Deck & Café Lighting", tags: ["Hardwood", "Lighting"] },
-    { location: "Langhorne, PA", title: "Poolside Deck Resurface", tags: ["Resurface", "Composite"] },
-    { location: "Bristol, PA", title: "Covered Porch & Deck Combo", tags: ["Pavilion", "Composite"] },
-    { location: "Doylestown, PA", title: "Wraparound Hillside Deck", tags: ["Multi-level", "Custom"] },
+    { location: "Levittown, PA", title: "Trex Composite Deck & Pergola", tags: ["Composite", "Pergola"], slug: "trex-composite-deck-pergola" },
+    { location: "Yardley, PA", title: "Two-Tier Backyard Deck", tags: ["Multi-level", "Cable rail"], slug: "two-tier-backyard-deck" },
+    { location: "Newtown, PA", title: "Cedar Deck & Café Lighting", tags: ["Hardwood", "Lighting"], slug: "cedar-deck-cafe-lighting" },
+    { location: "Langhorne, PA", title: "Poolside Deck Resurface", tags: ["Resurface", "Composite"], slug: "poolside-deck-resurface" },
+    { location: "Bristol, PA", title: "Covered Porch & Deck Combo", tags: ["Pavilion", "Composite"], slug: "covered-porch-deck-combo" },
+    { location: "Doylestown, PA", title: "Wraparound Hillside Deck", tags: ["Multi-level", "Custom"], slug: "wraparound-hillside-deck" },
   ],
 
   whyEyebrow: "Why AVI for your deck",
@@ -249,13 +251,14 @@ export const siding: ServiceData = {
   projectsTitle: "Homes we've re-sided across Bucks County & South Jersey.",
   projectsIntro:
     "Each project below gets its own page with before/after photos, materials and the full story — tap any to read it.",
+  galleryCtaText: "Want this kind of curb appeal on your home?",
   projects: [
     { location: "Levittown, PA", title: "Full-Home Vinyl Re-Side", tags: ["Vinyl", "Full home"], slug: "full-home-vinyl-re-side" },
-    { location: "Yardley, PA", title: "James Hardie Fiber-Cement Refresh", tags: ["Fiber-cement", "James Hardie"] },
-    { location: "Newtown, PA", title: "Insulated Siding & Trim", tags: ["Insulated", "Trim"] },
-    { location: "Langhorne, PA", title: "Two-Tone Siding & Stone", tags: ["Two-tone", "Stone accent"] },
-    { location: "Bristol, PA", title: "Siding + Seamless Gutters", tags: ["Vinyl", "Gutters"] },
-    { location: "Doylestown, PA", title: "Storm-Damage Siding Replacement", tags: ["Repair", "Storm"] },
+    { location: "Yardley, PA", title: "James Hardie Fiber-Cement Refresh", tags: ["Fiber-cement", "James Hardie"], slug: "james-hardie-fiber-cement-refresh" },
+    { location: "Newtown, PA", title: "Insulated Siding & Trim", tags: ["Insulated", "Trim"], slug: "insulated-siding-trim" },
+    { location: "Langhorne, PA", title: "Two-Tone Siding & Stone", tags: ["Two-tone", "Stone accent"], slug: "two-tone-siding-stone" },
+    { location: "Bristol, PA", title: "Siding + Seamless Gutters", tags: ["Vinyl", "Gutters"], slug: "siding-seamless-gutters" },
+    { location: "Doylestown, PA", title: "Storm-Damage Siding Replacement", tags: ["Repair", "Storm"], slug: "storm-damage-siding-replacement" },
   ],
 
   whyEyebrow: "Why AVI for your siding",
@@ -365,13 +368,14 @@ export const windows: ServiceData = {
   projectsEyebrow: "Recent projects",
   projectsTitle: "Windows & doors we've installed across Bucks County & South Jersey.",
   projectsIntro: COMMON_PROJECT_INTRO,
+  galleryCtaText: "Ready for windows & doors like these?",
   projects: [
-    { location: "Levittown, PA", title: "Full-Home Window Replacement", tags: ["Vinyl", "Double-hung"] },
-    { location: "Yardley, PA", title: "Bay Window & Casement Install", tags: ["Bay", "Casement"] },
-    { location: "Newtown, PA", title: "Steel Entry Door & Sidelights", tags: ["Entry door", "Steel"] },
-    { location: "Langhorne, PA", title: "Sliding Patio Door Replacement", tags: ["Sliding", "Patio"] },
-    { location: "Bristol, PA", title: "Casement Windows Renovation", tags: ["Casement", "Energy Star"] },
-    { location: "Doylestown, PA", title: "Storm Door Addition", tags: ["Storm door", "Screen"] },
+    { location: "Levittown, PA", title: "Full-Home Window Replacement", tags: ["Vinyl", "Double-hung"], slug: "full-home-window-replacement" },
+    { location: "Yardley, PA", title: "Bay Window & Casement Install", tags: ["Bay", "Casement"], slug: "bay-window-casement-install" },
+    { location: "Newtown, PA", title: "Steel Entry Door & Sidelights", tags: ["Entry door", "Steel"], slug: "steel-entry-door-sidelights" },
+    { location: "Langhorne, PA", title: "Sliding Patio Door Replacement", tags: ["Sliding", "Patio"], slug: "sliding-patio-door-replacement" },
+    { location: "Bristol, PA", title: "Casement Windows Renovation", tags: ["Casement", "Energy Star"], slug: "casement-windows-renovation" },
+    { location: "Doylestown, PA", title: "Storm Door Addition", tags: ["Storm door", "Screen"], slug: "storm-door-addition" },
   ],
 
   whyEyebrow: "Why AVI for your windows",

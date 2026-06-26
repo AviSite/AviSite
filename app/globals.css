@@ -319,7 +319,6 @@ html {
     grid-template-columns: 1fr 1fr !important;
     gap: 32px !important;
   }
-  .avi-projects-3,
   .avi-bento {
     grid-template-columns: 1fr 1fr !important;
   }
@@ -333,6 +332,14 @@ html {
 }
 .avi-hero-h1 {
   text-wrap: balance;
+}
+
+/* 404 page: hub quick-links brighten on hover. */
+.avi-404-link {
+  transition: color 0.18s ease;
+}
+.avi-404-link:hover {
+  color: #ffffff !important;
 }
 
 /* Project gallery (carousel used in place of a hero on project pages). */
@@ -492,6 +499,24 @@ body {
   /* reviews: smaller quote so it can't overflow the fixed-height card */
   .avi-review-quote {
     font-size: 17px !important;
+  }
+  /* stats cta: stack the call-to-action above the numbers, full-width button */
+  .avi-stats-cta {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+  .avi-stats-cta-actions {
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+  /* gallery cta: stack heading above button, button full-width */
+  .avi-gallery-cta {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+  .avi-gallery-cta a {
+    width: 100% !important;
+    text-align: center !important;
   }
   /* collapse the estimate-form field grids to a single column */
   .avi-form-2col {

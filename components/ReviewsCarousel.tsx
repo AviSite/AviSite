@@ -29,6 +29,8 @@ export default function ReviewsCarousel({
   testimonials,
   cardFontSize = 22,
   rightMinHeight = 430,
+  ctaHref,
+  ctaLabel,
 }: {
   badge: string;
   heading: string;
@@ -36,6 +38,9 @@ export default function ReviewsCarousel({
   testimonials: Testimonial[];
   cardFontSize?: number;
   rightMinHeight?: number;
+  /** Optional CTA shown under the dot-nav (landing only — service pages omit it). */
+  ctaHref?: string;
+  ctaLabel?: string;
 }) {
   const [activeIdx, setActiveIdx] = useState(0);
 
@@ -158,10 +163,42 @@ export default function ReviewsCarousel({
             />
           ))}
         </div>
+        {ctaHref && ctaLabel && (
+          <a
+            href={ctaHref}
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "10px",
+              marginTop: "34px",
+              background: "#EE6C12",
+              color: "#fff",
+              fontFamily: "'Barlow Condensed',sans-serif",
+              fontWeight: 700,
+              fontSize: "17px",
+              letterSpacing: "0.06em",
+              textTransform: "uppercase",
+              padding: "15px 28px",
+              borderRadius: "4px",
+              textDecoration: "none",
+            }}
+          >
+            {ctaLabel}
+            <span style={{ fontSize: "16px" }}>→</span>
+          </a>
+        )}
       </div>
 
-      {/* right: rotating cards */}
-      <div style={{ position: "relative", minHeight: `${rightMinHeight}px` }}>
+      {/* right: rotating cards — clip horizontally so the off-screen (next)
+          card and decorative corners can't bleed past the column edge */}
+      <div
+        style={{
+          position: "relative",
+          minHeight: `${rightMinHeight}px`,
+          overflowX: "clip",
+          overflowClipMargin: "26px",
+        }}
+      >
         <div
           style={{
             position: "absolute",

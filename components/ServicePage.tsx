@@ -493,6 +493,59 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               </Link>
             ))}
           </div>
+
+          {/* gallery cta */}
+          <div
+            data-reveal
+            className="avi-gallery-cta"
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              flexWrap: "wrap",
+              gap: "20px",
+              marginTop: "40px",
+              padding: "28px 32px",
+              background: "#f5f7fa",
+              border: "1px solid #e0e4ea",
+              borderRadius: "8px",
+            }}
+          >
+            <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+              <span style={{ flex: "none", width: "28px", height: "3px", background: "#EE6C12" }} />
+              <p
+                style={{
+                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontWeight: 700,
+                  fontSize: "26px",
+                  color: "#15233a",
+                  lineHeight: 1.1,
+                  margin: 0,
+                }}
+              >
+                {d.galleryCtaText}
+              </p>
+            </div>
+            <a
+              href="#estimate"
+              style={{
+                flex: "none",
+                background: "#EE6C12",
+                color: "#fff",
+                fontFamily: "'Barlow Condensed',sans-serif",
+                fontWeight: 700,
+                fontSize: "17px",
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                padding: "15px 28px",
+                borderRadius: "4px",
+                textDecoration: "none",
+                whiteSpace: "nowrap",
+              }}
+            >
+              {d.heroCtaPrimary}
+            </a>
+          </div>
         </section>
 
         {/* why AVI */}
@@ -1065,6 +1118,81 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 </span>
               </div>
             ))}
+          </div>
+
+          <div
+            className="avi-stats-cta"
+            data-reveal
+            style={{
+              position: "relative",
+              zIndex: 2,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              flexWrap: "wrap",
+              gap: "20px",
+              marginTop: "40px",
+              paddingTop: "34px",
+              borderTop: "1px solid rgba(255,255,255,0.12)",
+            }}
+          >
+            <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+              <span style={{ flex: "none", width: "28px", height: "3px", background: "#EE6C12" }} />
+              <h2
+                className="avi-h2"
+                style={{
+                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontWeight: 700,
+                  fontSize: "30px",
+                  lineHeight: 1.05,
+                  color: "#fff",
+                  margin: 0,
+                }}
+              >
+                Ready to start your project?
+              </h2>
+            </div>
+            <div
+              className="avi-stats-cta-actions"
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "22px",
+                flexWrap: "wrap",
+              }}
+            >
+              <a
+                href="tel:2155550142"
+                style={{
+                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontWeight: 700,
+                  fontSize: "20px",
+                  color: "#fff",
+                  textDecoration: "none",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                (215) 555-0142
+              </a>
+              <a
+                href="#estimate"
+                style={{
+                  background: "#EE6C12",
+                  color: "#fff",
+                  fontFamily: "'Barlow Condensed',sans-serif",
+                  fontWeight: 700,
+                  fontSize: "17px",
+                  letterSpacing: "0.06em",
+                  textTransform: "uppercase",
+                  padding: "14px 26px",
+                  borderRadius: "4px",
+                  textDecoration: "none",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                {d.heroCtaPrimary}
+              </a>
+            </div>
           </div>
         </section>
 

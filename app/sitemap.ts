@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { allProjects } from "@/lib/projects";
 
 const BASE = "https://aviexteriors.com";
 
@@ -24,7 +25,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/windows/patio-sliding-doors",
     "/windows/storm-doors",
   ];
-  const projects = ["/siding/projects/full-home-vinyl-re-side"];
+  const projects = Object.values(allProjects).map(
+    (p) => `/${p.hub}/projects/${p.slug}`,
+  );
   const legal = ["/privacy"];
   const now = new Date();
   return [...hubs, ...subServices, ...projects, ...legal].map((path) => ({

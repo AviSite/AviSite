@@ -1184,6 +1184,88 @@ export default function HomePage() {
                 <Stat value="12" label="Towns served" />
               </div>
             </div>
+
+            <div
+              className="avi-stats-cta"
+              data-reveal
+              style={{
+                position: "relative",
+                zIndex: 2,
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                flexWrap: "wrap",
+                gap: "20px",
+                marginTop: "40px",
+                paddingTop: "34px",
+                borderTop: "1px solid rgba(255,255,255,0.12)",
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+                <span
+                  style={{
+                    flex: "none",
+                    width: "28px",
+                    height: "3px",
+                    background: "#EE6C12",
+                  }}
+                />
+                <h2
+                  className="avi-h2"
+                  style={{
+                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontWeight: 700,
+                    fontSize: "30px",
+                    lineHeight: 1.05,
+                    color: "#fff",
+                    margin: 0,
+                  }}
+                >
+                  Ready to start your project?
+                </h2>
+              </div>
+              <div
+                className="avi-stats-cta-actions"
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "22px",
+                  flexWrap: "wrap",
+                }}
+              >
+                <a
+                  href="tel:2155550142"
+                  style={{
+                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontWeight: 700,
+                    fontSize: "20px",
+                    color: "#fff",
+                    textDecoration: "none",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  (215) 555-0142
+                </a>
+                <a
+                  href="#estimate"
+                  style={{
+                    background: "#EE6C12",
+                    color: "#fff",
+                    fontFamily: "'Barlow Condensed',sans-serif",
+                    fontWeight: 700,
+                    fontSize: "17px",
+                    letterSpacing: "0.06em",
+                    textTransform: "uppercase",
+                    padding: "14px 26px",
+                    borderRadius: "4px",
+                    textDecoration: "none",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  Get a Free Estimate
+                </a>
+              </div>
+            </div>
           </section>
 
           {/* projects */}
@@ -1303,6 +1385,8 @@ export default function HomePage() {
               testimonials={landingTestimonials}
               cardFontSize={22}
               rightMinHeight={430}
+              ctaHref="#estimate"
+              ctaLabel="Get Your Free Estimate"
             />
           </section>
 
