@@ -63,7 +63,7 @@ export interface ProjectData {
   galleryEyebrow: string;
   galleryTitle: string;
   galleryIntro: string;
-  gallery: { label: string; tag: string; caption: string }[];
+  gallery: { label: string; tag: string; caption: string; src?: string }[];
 
   // materials & scope
   materialsEyebrow: string;
@@ -148,12 +148,10 @@ export const fullHomeVinylReSide: ProjectData = {
   galleryIntro:
     "Tear-off, house wrap, new vinyl and finished trim — the same Levittown home through each stage of the re-side.",
   gallery: [
-    { label: "before — faded original siding", tag: "Before", caption: "Original siding — chalked, cracked and pulling loose after 30 years." },
-    { label: "during — tear-off & house wrap", tag: "During", caption: "Stripped to the sheathing, soft plywood replaced, fresh house wrap taped." },
-    { label: "after — front elevation", tag: "After", caption: "New CertainTeed double-4 vinyl in Granite Gray with crisp white trim." },
-    { label: "detail — window trim & wrap", tag: "Detail", caption: "Custom-bent aluminum trim wrapped tight around every window." },
-    { label: "detail — seamless gutters", tag: "Detail", caption: "Color-matched seamless K-style gutters and downspouts." },
-    { label: "after — side elevation", tag: "After", caption: "Clean, square lines down every run — no waves, no gaps." },
+    { src: "/siding/1 siding/1.png", label: "after — full-home vinyl re-side", tag: "After", caption: "New CertainTeed double-4 vinyl in Granite Gray with crisp white trim." },
+    { src: "/siding/1 siding/2.jpg", label: "after — front elevation", tag: "After", caption: "Clean, square lines down every run — no waves, no gaps." },
+    { src: "/siding/1 siding/3.jpg", label: "detail — window trim & wrap", tag: "Detail", caption: "Custom-bent aluminum trim wrapped tight around every window." },
+    { src: "/siding/1 siding/4.jpg", label: "detail — seamless gutters", tag: "Detail", caption: "Color-matched seamless K-style gutters and downspouts." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -256,12 +254,9 @@ export const jamesHardieFiberCementRefresh: ProjectData = {
   galleryIntro:
     "Tear-off, dry-in, new HardiePlank and finished trim — the same Yardley colonial through each stage of the refresh.",
   gallery: [
-    { label: "before — peeling painted siding", tag: "Before", caption: "Original painted wood siding — chipped and chalking after years of repainting." },
-    { label: "during — tear-off & dry-in", tag: "During", caption: "Old siding stripped, sheathing inspected and wrapped with fresh weather barrier." },
-    { label: "after — front elevation", tag: "After", caption: "James Hardie HardiePlank in Arctic White with crisp charcoal trim accents." },
-    { label: "detail — corner & trim", tag: "Detail", caption: "Custom-bent aluminum trim wrapping every corner and window clean." },
-    { label: "detail — Cedarmill texture", tag: "Detail", caption: "Color-through Cedarmill boards — the warmth of wood with none of the upkeep." },
-    { label: "after — side elevation", tag: "After", caption: "Consistent reveal down every course — straight, square and built to last." },
+    { src: "/siding/2 siding/1.png", label: "after — James Hardie fiber-cement refresh", tag: "After", caption: "James Hardie HardiePlank in Arctic White with crisp charcoal trim accents." },
+    { src: "/siding/2 siding/2.jpg", label: "after — side elevation", tag: "After", caption: "Consistent reveal down every course — straight, square and built to last." },
+    { src: "/siding/2 siding/3.jpg", label: "detail — Cedarmill texture & trim", tag: "Detail", caption: "Color-through Cedarmill boards with crisp custom trim — the warmth of wood with none of the upkeep." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -363,12 +358,10 @@ export const insulatedSidingTrim: ProjectData = {
   galleryIntro:
     "Tear-off, house wrap, insulated panels and new trim — the same Newtown two-story through each stage of the re-side.",
   gallery: [
-    { label: "before — thin, wavy vinyl", tag: "Before", caption: "Original builder-grade vinyl — thin, rippled and offering no insulation." },
-    { label: "during — tear-off & house wrap", tag: "During", caption: "Stripped to the sheathing and wrapped in fresh weather barrier." },
-    { label: "during — foam-backed panels", tag: "During", caption: "Contoured foam backing going up — roughly R-4 of continuous insulation." },
-    { label: "after — front elevation", tag: "After", caption: "Insulated double-4 vinyl in Sandstone with crisp white trim." },
-    { label: "detail — flat, dent-resistant face", tag: "Detail", caption: "Foam support lays the face flat and helps it shrug off impacts." },
-    { label: "after — side elevation", tag: "After", caption: "Straight, even courses down every run — no waves, no gaps." },
+    { src: "/siding/7 siding/1.png", label: "after — insulated siding & trim", tag: "After", caption: "Insulated double-4 vinyl with crisp white trim — flat, dent-resistant courses down every run." },
+    { src: "/siding/7 siding/2.jpg", label: "after — side elevation", tag: "After", caption: "Straight, even courses wrapping the home — no waves, no gaps." },
+    { src: "/siding/7 siding/3.jpg", label: "detail — trim & corners", tag: "Detail", caption: "Custom-bent trim wrapping every window and corner clean." },
+    { src: "/siding/7 siding/4.jpg", label: "after — full elevation", tag: "After", caption: "A warmer, quieter, low-maintenance exterior front to back." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -470,12 +463,8 @@ export const twoToneSidingStone: ProjectData = {
   galleryIntro:
     "One flat color to a two-tone body with a stone accent — the same Langhorne ranch through each stage.",
   gallery: [
-    { label: "before — flat single-color siding", tag: "Before", caption: "Original siding — one faded color, no contrast and a flat, plain entry." },
-    { label: "during — house wrap & layout", tag: "During", caption: "Stripped and wrapped, with the two-tone and stone layout set out." },
-    { label: "during — stone wainscot", tag: "During", caption: "Manufactured stone veneer going up over lath and a drainage detail." },
-    { label: "after — front elevation", tag: "After", caption: "Pewter body, Linen gables and a gray stone wainscot at the entry." },
-    { label: "detail — stone & trim", tag: "Detail", caption: "Stone meeting crisp custom trim — clean lines, proper flashing." },
-    { label: "after — entry close-up", tag: "After", caption: "A stronger, more welcoming entry that anchors the whole front." },
+    { src: "/siding/4 siding/1.png", label: "after — two-tone siding & stone accent", tag: "After", caption: "Pewter body, Linen gables and a gray stone wainscot anchoring the entry." },
+    { src: "/siding/4 siding/2.jpg", label: "detail — stone & trim", tag: "Detail", caption: "Stone meeting crisp custom trim — clean lines, proper flashing, a stronger entry." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -577,12 +566,8 @@ export const sidingSeamlessGutters: ProjectData = {
   galleryIntro:
     "New vinyl and on-site-formed seamless gutters — the same Bristol home through each stage.",
   gallery: [
-    { label: "before — faded siding, leaky gutters", tag: "Before", caption: "Tired siding and sectional gutters leaking at every joint." },
-    { label: "during — tear-off & house wrap", tag: "During", caption: "Stripped to the sheathing and wrapped in fresh weather barrier." },
-    { label: "during — forming seamless gutters", tag: "During", caption: "Seamless K-style gutters formed on-site — one continuous run per side." },
-    { label: "after — front elevation", tag: "After", caption: "New Clay double-4 vinyl with color-matched seamless gutters." },
-    { label: "detail — gutter & downspout", tag: "Detail", caption: "Proper slope and downspouts routed cleanly away from the foundation." },
-    { label: "after — eave line", tag: "After", caption: "A clean, capped eave line with no joints and no sag." },
+    { src: "/siding/6 siding/1.jpg", label: "after — siding & seamless gutters", tag: "After", caption: "New double-4 vinyl with color-matched seamless gutters and crisp trim." },
+    { src: "/siding/6 siding/2.jpg", label: "after — finished elevation", tag: "After", caption: "Clean, square courses with a capped eave line — no joints, no sag." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -685,12 +670,8 @@ export const stormDamageSidingReplacement: ProjectData = {
   galleryIntro:
     "Storm damage, same-day securing and a color-matched repair — the same Doylestown home through each stage.",
   gallery: [
-    { label: "before — wind-torn siding", tag: "Before", caption: "Panels ripped off the windward wall, house wrap exposed to the weather." },
-    { label: "during — same-day tarp & secure", tag: "During", caption: "Wall tarped and secured the same day to stop further water intrusion." },
-    { label: "during — documenting the damage", tag: "During", caption: "Full damage photographed and documented for the insurance claim." },
-    { label: "during — re-flash & repair wrap", tag: "During", caption: "House wrap repaired and windows re-flashed before new panels go up." },
-    { label: "after — color-matched repair", tag: "After", caption: "New double-4 vinyl matched to the existing color and profile." },
-    { label: "after — blended elevation", tag: "After", caption: "Repaired courses blended into the old — one continuous, weather-tight wall." },
+    { src: "/siding/10 siding/1.png", label: "after — storm-damage siding replacement", tag: "After", caption: "New double-4 vinyl matched to the existing color and profile — repaired courses blended into one continuous, weather-tight wall." },
+    { src: "/siding/10 siding/2.jpg", label: "after — finished elevation", tag: "After", caption: "Clean, square courses down every run — back to weather-tight with no visible patch." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1440,12 +1421,8 @@ export const fullHomeWindowReplacement: ProjectData = {
   galleryIntro:
     "Old units out, new windows set, flashed and trimmed — the same Levittown home through each stage of the replacement.",
   gallery: [
-    { label: "before — drafty single-pane", tag: "Before", caption: "Original single-pane windows — drafty, painted shut and inefficient." },
-    { label: "during — old window removed", tag: "During", caption: "Clean removal of the old unit with the opening prepped square." },
-    { label: "during — new unit set & flashed", tag: "During", caption: "New window set plumb, insulated around the perimeter and flashed." },
-    { label: "after — interior trim & finish", tag: "After", caption: "Clean interior trim and caulk for a tidy, finished look." },
-    { label: "detail — Low-E double-pane", tag: "Detail", caption: "Low-E, argon-filled dual-pane glass for warmth and quiet." },
-    { label: "after — exterior elevation", tag: "After", caption: "Crisp new double-hung windows across the whole elevation." },
+    { src: "/windows/1 window/1.jpg", label: "after — full-home window replacement", tag: "After", caption: "Crisp new double-hung windows across the whole elevation." },
+    { src: "/windows/1 window/2.jpg", label: "after — exterior elevation", tag: "After", caption: "Low-E, argon-filled dual-pane units set plumb and clean throughout." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1548,12 +1525,8 @@ export const bayWindowCasementInstall: ProjectData = {
   galleryIntro:
     "Old window out, bay framed and supported, casements set and finished — the same Yardley living room through each stage.",
   gallery: [
-    { label: "before — flat picture window", tag: "Before", caption: "A single flat window — light but no air, no depth, no character." },
-    { label: "during — bay framing & support", tag: "During", caption: "Projecting bay framed with head board, cable support and seat board." },
-    { label: "during — casements set", tag: "During", caption: "Flanking crank-out casements set, insulated and flashed." },
-    { label: "after — bay window & seat", tag: "After", caption: "A projecting bay with a built-in seat flooding the room with light." },
-    { label: "detail — built-in seat board", tag: "Detail", caption: "An insulated seat board creating a cozy nook with storage below." },
-    { label: "after — exterior projection", tag: "After", caption: "The bay reading clean and intentional from the curb." },
+    { src: "/windows/2 window/1.jpg", label: "after — bay window & casement install", tag: "After", caption: "A projecting bay flanked by crank-out casements, flooding the room with light." },
+    { src: "/windows/2 window/2.jpg", label: "after — exterior projection", tag: "After", caption: "The bay reading clean and intentional from the curb." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1656,12 +1629,7 @@ export const steelEntryDoorSidelights: ProjectData = {
   galleryIntro:
     "Old door out, new frame and sill, steel door and sidelights set — the same Newtown entry through each stage.",
   gallery: [
-    { label: "before — warped wood door", tag: "Before", caption: "A drafty, warped wood door with a tired lock and dark foyer." },
-    { label: "during — old frame removed", tag: "During", caption: "Old door and frame removed, opening prepped square with a new sill." },
-    { label: "during — steel door & sidelights set", tag: "During", caption: "Insulated steel door hung true with sidelights set and flashed." },
-    { label: "after — finished entry", tag: "After", caption: "A secure steel entry flanked by light-filled glass sidelights." },
-    { label: "detail — multi-point lockset", tag: "Detail", caption: "A secure multi-point lockset and deadbolt for real protection." },
-    { label: "after — curb appeal", tag: "After", caption: "A brighter, more welcoming front lifting the whole facade." },
+    { src: "/windows/3 window/3.jpg", label: "after — steel entry door & sidelights", tag: "After", caption: "A secure insulated steel entry flanked by light-filled glass sidelights — a brighter, more welcoming front." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1764,12 +1732,8 @@ export const slidingPatioDoorReplacement: ProjectData = {
   galleryIntro:
     "Old slider out, opening prepped, new insulated door set and trimmed — the same Langhorne back wall through each stage.",
   gallery: [
-    { label: "before — sticking aluminum slider", tag: "Before", caption: "A worn aluminum door that stuck, fogged and leaked drafts." },
-    { label: "during — old door removed", tag: "During", caption: "Failing slider removed and the opening squared and prepped." },
-    { label: "during — new door set & flashed", tag: "During", caption: "Insulated sliding door set on a fresh track, insulated and flashed." },
-    { label: "after — smooth sliding door", tag: "After", caption: "A smooth-gliding insulated patio door, sealed and secure." },
-    { label: "detail — Low-E tempered glass", tag: "Detail", caption: "Low-E, argon-filled tempered glass for comfort and safety." },
-    { label: "after — brighter family room", tag: "After", caption: "A clean, bright back wall opening onto the yard." },
+    { src: "/windows/4 window/1.jpg", label: "after — sliding patio door replacement", tag: "After", caption: "A smooth-gliding insulated patio door — Low-E tempered glass, sealed and secure." },
+    { src: "/windows/4 window/2.jpg", label: "after — brighter family room", tag: "After", caption: "A clean, bright back wall opening onto the yard." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1872,12 +1836,8 @@ export const casementWindowsRenovation: ProjectData = {
   galleryIntro:
     "Old sashes out, casements set, flashed and trimmed — the same Bristol home through each stage of the renovation.",
   gallery: [
-    { label: "before — stiff, leaky windows", tag: "Before", caption: "Older sashes — stiff to open, drafty and chopping up the view." },
-    { label: "during — old unit removed", tag: "During", caption: "Tired window removed and the opening prepped square." },
-    { label: "during — casement set & flashed", tag: "During", caption: "New casement set plumb, insulated and flashed at the perimeter." },
-    { label: "after — crank-out casement", tag: "After", caption: "A casement cranked fully open for maximum airflow." },
-    { label: "detail — compression seal", tag: "Detail", caption: "The sash compressing tight to the frame for a draft-free close." },
-    { label: "after — clear, slim-frame view", tag: "After", caption: "Slim frames and Low-E glass for a clean, efficient view." },
+    { src: "/windows/5 window/1.jpg", label: "after — casement windows renovation", tag: "After", caption: "Crank-out casements with slim frames and Low-E glass — full airflow, a clean view." },
+    { src: "/windows/5 window/2.jpg", label: "after — clear, slim-frame view", tag: "After", caption: "Sashes compressing tight to the frame for a draft-free, efficient close." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1979,12 +1939,7 @@ export const stormDoorAddition: ProjectData = {
   galleryIntro:
     "Measured, fitted and hung with closer and lock set — the same Doylestown entry through each stage of the addition.",
   gallery: [
-    { label: "before — exposed entry door", tag: "Before", caption: "An entry door fully exposed to weather with no screen option." },
-    { label: "during — door fitted & hung", tag: "During", caption: "Full-view storm door sized, set square and weatherstripped." },
-    { label: "during — closer & lock set", tag: "During", caption: "Adjustable closer and secure handle lock fitted and dialed in." },
-    { label: "after — full-view glass", tag: "After", caption: "Full glass showing off the entry door behind the storm door." },
-    { label: "detail — interchangeable screen", tag: "Detail", caption: "A screen panel that swaps in for airflow in warmer months." },
-    { label: "after — finished entry", tag: "After", caption: "A protected, flexible entry that still looks intentional." },
+    { src: "/windows/6 window/1.jpg", label: "after — storm door addition", tag: "After", caption: "A full-view storm door with an interchangeable screen — a protected, flexible entry that still looks intentional." },
   ],
 
   materialsEyebrow: "Materials & scope",

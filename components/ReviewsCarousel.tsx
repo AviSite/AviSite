@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Testimonial } from "@/lib/types";
 
 /**
@@ -43,6 +43,7 @@ export default function ReviewsCarousel({
   ctaLabel?: string;
 }) {
   const [activeIdx, setActiveIdx] = useState(0);
+  const touchStartX = useRef<number | null>(null);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -50,6 +51,19 @@ export default function ReviewsCarousel({
     }, 6000);
     return () => clearInterval(timer);
   }, [testimonials.length, activeIdx]);
+
+  const go = (next: number) =>
+    setActiveIdx(((next % testimonials.length) + testimonials.length) % testimonials.length);
+
+  function onTouchStart(e: React.TouchEvent) {
+    touchStartX.current = e.touches[0].clientX;
+  }
+  function onTouchEnd(e: React.TouchEvent) {
+    if (touchStartX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX.current;
+    if (Math.abs(dx) > 40) go(activeIdx + (dx < 0 ? 1 : -1));
+    touchStartX.current = null;
+  }
 
   return (
     <div
@@ -190,13 +204,17 @@ export default function ReviewsCarousel({
       </div>
 
       {/* right: rotating cards — clip horizontally so the off-screen (next)
-          card and decorative corners can't bleed past the column edge */}
+          card and decorative corners can't bleed past the column edge.
+          Touch-swipe enabled for phone / tablet. */}
       <div
+        onTouchStart={onTouchStart}
+        onTouchEnd={onTouchEnd}
         style={{
           position: "relative",
           minHeight: `${rightMinHeight}px`,
           overflowX: "clip",
           overflowClipMargin: "26px",
+          touchAction: "pan-y",
         }}
       >
         <div

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ReviewsCarousel from "@/components/ReviewsCarousel";
@@ -113,201 +114,199 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
       >
         <Navbar activeNav={d.activeNav} variant="service" />
 
-        {/* hero */}
+        {/* hero (landing-style boxed hero with a background photo) */}
         <section
-          className="avi-hero-split"
-          style={{
-            display: "grid",
-            gridTemplateColumns: "1.05fr 1fr",
-            gap: 0,
-            alignItems: "stretch",
-            minHeight: "560px",
-          }}
+          className="avi-pad"
+          style={{ position: "relative", padding: "32px 56px 0", background: "#ffffff" }}
         >
           <div
-            className="avi-pad"
-            data-reveal-group
+            className="avi-hero-box"
             style={{
-              padding: "64px 64px 64px 56px",
+              position: "relative",
+              borderRadius: "16px",
+              overflow: "hidden",
+              minHeight: "520px",
               display: "flex",
-              flexDirection: "column",
-              justifyContent: "center",
+              alignItems: "flex-end",
+              background: "#15233a",
             }}
           >
+            {/* background photo (or striped placeholder) */}
+            {d.heroImage ? (
+              <Image
+                src={d.heroImage}
+                alt={d.heroPhotoLabel}
+                fill
+                priority
+                quality={88}
+                sizes="100vw"
+                style={{ objectFit: "cover" }}
+              />
+            ) : (
+              <div style={{ position: "absolute", inset: 0, backgroundImage: STRIPES.dark }} />
+            )}
+
+            {/* darkening gradient so the text stays readable */}
             <div
               style={{
+                position: "absolute",
+                inset: 0,
+                background:
+                  "linear-gradient(90deg,rgba(11,18,30,0.92) 0%,rgba(11,18,30,0.78) 38%,rgba(11,18,30,0.20) 72%,rgba(11,18,30,0.04) 100%)",
+              }}
+            />
+
+            {/* top badges */}
+            <div
+              className="avi-hero-badges"
+              style={{
+                position: "absolute",
+                top: "32px",
+                left: "40px",
+                right: "40px",
                 display: "flex",
+                justifyContent: "space-between",
                 alignItems: "center",
-                gap: "9px",
-                fontFamily: "var(--font-space-grotesk),monospace",
-                fontSize: "13px",
-                letterSpacing: "0.08em",
-                color: "#868d9a",
-                marginBottom: "26px",
-              }}
-            >
-              <Link href="/" style={{ color: "#868d9a", textDecoration: "none" }}>
-                Home
-              </Link>
-              <span>/</span>
-              <span style={{ color: "#15497E" }}>{d.breadcrumbLabel}</span>
-            </div>
-            <div
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "9px",
-                marginBottom: "20px",
-              }}
-            >
-              <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
-              <span
-                style={{
-                  fontFamily: "var(--font-barlow-condensed),sans-serif",
-                  fontWeight: 600,
-                  fontSize: "15px",
-                  letterSpacing: "0.18em",
-                  textTransform: "uppercase",
-                  color: "#15497E",
-                }}
-              >
-                {d.serviceEyebrow}
-              </span>
-            </div>
-            <h1
-              className="avi-hero-h1"
-              style={{
-                fontFamily: "var(--font-barlow-condensed),sans-serif",
-                fontWeight: 700,
-                fontSize: "70px",
-                lineHeight: 0.98,
-                letterSpacing: "-0.01em",
-                color: "#15233a",
-              }}
-            >
-              {d.heroTitle}
-            </h1>
-            <p
-              style={{
-                fontSize: "20px",
-                lineHeight: 1.55,
-                color: "#4a5566",
-                marginTop: "22px",
-                maxWidth: "500px",
-              }}
-            >
-              {d.heroSubhead}
-            </p>
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "16px",
-                marginTop: "34px",
                 flexWrap: "wrap",
+                gap: "12px",
+                zIndex: 3,
               }}
             >
-              <a
-                href="#estimate"
+              <div style={{ display: "inline-flex", alignItems: "center", gap: "9px" }}>
+                <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
+                <span
+                  style={{
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
+                    fontWeight: 600,
+                    fontSize: "15px",
+                    letterSpacing: "0.18em",
+                    textTransform: "uppercase",
+                    color: "#cfe0f4",
+                  }}
+                >
+                  {d.serviceEyebrow}
+                </span>
+              </div>
+              <div
                 style={{
                   background: "#EE6C12",
                   color: "#fff",
                   fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
-                  fontSize: "18px",
-                  letterSpacing: "0.06em",
+                  fontSize: "14px",
+                  letterSpacing: "0.07em",
                   textTransform: "uppercase",
-                  padding: "16px 30px",
+                  padding: "9px 15px",
                   borderRadius: "4px",
-                  textDecoration: "none",
                 }}
               >
-                {d.heroCtaPrimary}
-              </a>
-              <a
-                href="#projects"
+                Free estimates
+              </div>
+            </div>
+
+            {/* hero content */}
+            <div
+              className="avi-hero-content"
+              data-reveal-group
+              style={{
+                position: "relative",
+                zIndex: 3,
+                padding: "56px 40px 40px",
+                maxWidth: "720px",
+              }}
+            >
+              <h1
+                className="avi-hero-h1"
                 style={{
-                  border: "2px solid #15497E",
-                  color: "#15497E",
                   fontFamily: "var(--font-barlow-condensed),sans-serif",
                   fontWeight: 700,
-                  fontSize: "18px",
-                  letterSpacing: "0.06em",
-                  textTransform: "uppercase",
-                  padding: "14px 28px",
-                  borderRadius: "4px",
-                  textDecoration: "none",
+                  fontSize: "72px",
+                  lineHeight: 0.96,
+                  letterSpacing: "-0.015em",
+                  color: "#fff",
                 }}
               >
-                {d.heroCtaSecondary}
-              </a>
+                {d.heroTitle}
+              </h1>
+              <p
+                style={{
+                  fontSize: "20px",
+                  lineHeight: 1.55,
+                  color: "#c5d2e2",
+                  marginTop: "24px",
+                  maxWidth: "520px",
+                }}
+              >
+                {d.heroSubhead}
+              </p>
+              <div
+                className="avi-hero-cta"
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "16px",
+                  marginTop: "34px",
+                  flexWrap: "wrap",
+                }}
+              >
+                <a
+                  href="#estimate"
+                  style={{
+                    background: "#EE6C12",
+                    color: "#fff",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
+                    fontWeight: 700,
+                    fontSize: "18px",
+                    letterSpacing: "0.06em",
+                    textTransform: "uppercase",
+                    padding: "16px 30px",
+                    borderRadius: "4px",
+                    textDecoration: "none",
+                  }}
+                >
+                  {d.heroCtaPrimary}
+                </a>
+                <a
+                  href="#projects"
+                  style={{
+                    border: "2px solid rgba(255,255,255,0.55)",
+                    color: "#fff",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
+                    fontWeight: 700,
+                    fontSize: "18px",
+                    letterSpacing: "0.06em",
+                    textTransform: "uppercase",
+                    padding: "14px 28px",
+                    borderRadius: "4px",
+                    textDecoration: "none",
+                  }}
+                >
+                  {d.heroCtaSecondary}
+                </a>
+              </div>
+              <div style={{ display: "flex", gap: "26px", marginTop: "32px", flexWrap: "wrap" }}>
+                {d.heroBadges.map((b) => (
+                  <span key={b} style={{ fontSize: "15px", fontWeight: 500 }}>
+                    <span style={{ color: "#EE6C12" }}>★</span>{" "}
+                    <span style={{ color: "#c5d2e2" }}>{b}</span>
+                  </span>
+                ))}
+              </div>
             </div>
-            <div style={{ display: "flex", gap: "28px", marginTop: "40px", flexWrap: "wrap" }}>
-              {d.heroBadges.map((b) => (
-                <span key={b} style={{ fontSize: "15px", color: "#5a6473", fontWeight: 500 }}>
-                  ★ {b}
-                </span>
-              ))}
-            </div>
-          </div>
 
-          {/* hero photo */}
-          <div
-            className="avi-hero-photo"
-            style={{
-              background: "#15233a",
-              position: "relative",
-              overflow: "hidden",
-              backgroundImage: STRIPES.darkHero,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              padding: "40px",
-              minHeight: "560px",
-            }}
-          >
-            <span
-              style={{
-                fontFamily: "var(--font-space-grotesk),monospace",
-                fontSize: "13px",
-                letterSpacing: "0.1em",
-                color: "rgba(255,255,255,0.5)",
-                textTransform: "uppercase",
-                border: "1px dashed rgba(255,255,255,0.28)",
-                padding: "8px 14px",
-                borderRadius: "3px",
-              }}
-            >
-              {d.heroPhotoLabel}
-            </span>
+            {/* stat card */}
             <div
-              style={{
-                position: "absolute",
-                top: "28px",
-                right: "28px",
-                background: "#EE6C12",
-                color: "#fff",
-                fontFamily: "var(--font-barlow-condensed),sans-serif",
-                fontWeight: 700,
-                fontSize: "14px",
-                letterSpacing: "0.07em",
-                textTransform: "uppercase",
-                padding: "9px 15px",
-                borderRadius: "4px",
-              }}
-            >
-              Free estimates
-            </div>
-            <div
+              className="avi-hero-rating"
               data-reveal
               style={{
                 position: "absolute",
-                left: "32px",
-                bottom: "32px",
+                right: "40px",
+                bottom: "40px",
+                zIndex: 3,
                 background: "#fff",
-                borderRadius: "10px",
+                borderRadius: "12px",
                 padding: "18px 22px",
-                boxShadow: "0 20px 44px rgba(0,0,0,0.32)",
+                boxShadow: "0 24px 50px rgba(0,0,0,0.4)",
                 display: "flex",
                 alignItems: "center",
                 gap: "18px",
@@ -362,7 +361,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         <section
           id="projects"
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "74px 56px", background: "#ffffff" }}
         >
           <div
             data-reveal
@@ -417,8 +416,12 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 <PhotoPlaceholder
                   bg={STRIPES.project}
                   label="project photo"
+                  src={p.image}
+                  alt={`${p.title} — ${p.location}`}
+                  quality={90}
+                  sizes="(max-width: 980px) 100vw, 380px"
+                  className="avi-project-card-photo"
                   style={{
-                    height: "200px",
                     borderBottom: `3px solid ${i % 2 === 0 ? "#15497E" : "#EE6C12"}`,
                   }}
                 >
@@ -500,36 +503,13 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             className="avi-gallery-cta"
             style={{
               display: "flex",
-              alignItems: "center",
-              justifyContent: "space-between",
-              flexWrap: "wrap",
-              gap: "20px",
+              justifyContent: "center",
               marginTop: "40px",
-              padding: "28px 32px",
-              background: "#f5f7fa",
-              border: "1px solid #e0e4ea",
-              borderRadius: "8px",
             }}
           >
-            <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-              <span style={{ flex: "none", width: "28px", height: "3px", background: "#EE6C12" }} />
-              <p
-                style={{
-                  fontFamily: "var(--font-barlow-condensed),sans-serif",
-                  fontWeight: 700,
-                  fontSize: "26px",
-                  color: "#15233a",
-                  lineHeight: 1.1,
-                  margin: 0,
-                }}
-              >
-                {d.galleryCtaText}
-              </p>
-            </div>
             <a
               href="#estimate"
               style={{
-                flex: "none",
                 background: "#EE6C12",
                 color: "#fff",
                 fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -537,7 +517,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 fontSize: "17px",
                 letterSpacing: "0.06em",
                 textTransform: "uppercase",
-                padding: "15px 28px",
+                padding: "15px 32px",
                 borderRadius: "4px",
                 textDecoration: "none",
                 whiteSpace: "nowrap",
@@ -549,7 +529,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         </section>
 
         {/* why AVI */}
-        <section className="avi-pad" style={{ padding: "72px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}>
+        <section className="avi-pad" style={{ padding: "72px 56px", background: "#ffffff" }}>
           <div
             data-reveal
             style={{
@@ -682,10 +662,10 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         {/* service area map */}
         <section
           className="avi-pad"
-          style={{ padding: "78px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "78px 56px", background: "#ffffff" }}
         >
           <div
-            className="avi-grid-2-uneven"
+            className="avi-grid-2-uneven avi-area-grid"
             data-reveal-group
             style={{
               display: "grid",
@@ -694,7 +674,8 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               alignItems: "start",
             }}
           >
-            <div>
+            {/* left column: heading + cities + CTA */}
+            <div className="avi-area-text">
               <span style={eyebrow}>Where we work</span>
               <h2 className="avi-h2" style={h2Base}>
                 Greater Philadelphia, Bucks County &amp; Central NJ.
@@ -711,76 +692,81 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 Based in Levittown — we&apos;re usually on-site within 48 hours for a
                 free estimate anywhere in our service area.
               </p>
-              <div
-                className="avi-grid-2"
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "1fr 1fr",
-                  gap: "10px",
-                  marginTop: "28px",
-                }}
-              >
-                {AREA_PILLS.map((p) => (
-                  <div
-                    key={p}
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "10px",
-                      padding: "13px 16px",
-                      background: "#fff",
-                      border: "1px solid #e0e4ea",
-                      borderRadius: "6px",
-                    }}
-                  >
-                    <span
+              {/* cities + CTA — pulled below the map on mobile via order */}
+              <div className="avi-area-cities">
+                <div
+                  className="avi-grid-2"
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns: "1fr 1fr",
+                    gap: "10px",
+                    marginTop: "28px",
+                  }}
+                >
+                  {AREA_PILLS.map((p) => (
+                    <div
+                      key={p}
                       style={{
-                        width: "8px",
-                        height: "8px",
-                        borderRadius: "100px",
-                        background: "#EE6C12",
-                        flex: "none",
-                      }}
-                    />
-                    <span
-                      style={{
-                        fontFamily: "var(--font-barlow-condensed),sans-serif",
-                        fontWeight: 600,
-                        fontSize: "17px",
-                        color: "#15233a",
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "10px",
+                        padding: "13px 16px",
+                        background: "#fff",
+                        border: "1px solid #e0e4ea",
+                        borderRadius: "6px",
                       }}
                     >
-                      {p}
-                    </span>
-                  </div>
-                ))}
+                      <span
+                        style={{
+                          width: "8px",
+                          height: "8px",
+                          borderRadius: "100px",
+                          background: "#EE6C12",
+                          flex: "none",
+                        }}
+                      />
+                      <span
+                        style={{
+                          fontFamily: "var(--font-barlow-condensed),sans-serif",
+                          fontWeight: 600,
+                          fontSize: "17px",
+                          color: "#15233a",
+                        }}
+                      >
+                        {p}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+                <a
+                  href="#estimate"
+                  style={{
+                    display: "inline-block",
+                    marginTop: "30px",
+                    background: "#EE6C12",
+                    color: "#fff",
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
+                    fontWeight: 700,
+                    fontSize: "18px",
+                    letterSpacing: "0.06em",
+                    textTransform: "uppercase",
+                    padding: "16px 30px",
+                    borderRadius: "4px",
+                    textDecoration: "none",
+                  }}
+                >
+                  {d.heroCtaPrimary}
+                </a>
               </div>
-              <a
-                href="#estimate"
-                style={{
-                  display: "inline-block",
-                  marginTop: "30px",
-                  background: "#EE6C12",
-                  color: "#fff",
-                  fontFamily: "var(--font-barlow-condensed),sans-serif",
-                  fontWeight: 700,
-                  fontSize: "18px",
-                  letterSpacing: "0.06em",
-                  textTransform: "uppercase",
-                  padding: "16px 30px",
-                  borderRadius: "4px",
-                  textDecoration: "none",
-                }}
-              >
-                {d.heroCtaPrimary}
-              </a>
             </div>
-            <MapPlaceholder variant="service" embedSrc={SERVICE_AREA_MAP_EMBED_SRC} />
+            <div className="avi-area-map">
+              <MapPlaceholder variant="service" embedSrc={SERVICE_AREA_MAP_EMBED_SRC} />
+            </div>
           </div>
         </section>
 
         {/* what we build / install */}
-        <section className="avi-pad" style={{ padding: "78px 56px 60px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}>
+        <section className="avi-pad" style={{ padding: "78px 56px 60px", background: "#ffffff" }}>
           <div
             data-reveal
             style={{
@@ -918,7 +904,6 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             padding: "84px 56px",
             background: "#15233a",
             overflow: "hidden",
-            borderTop: "1px solid #e0e4ea",
           }}
         >
           <div
@@ -1059,7 +1044,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
 
         {/* stats */}
         <section
-          className="avi-pad"
+          className="avi-pad avi-stats-section"
           style={{
             position: "relative",
             background: "#15233a",
@@ -1078,6 +1063,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             }}
           />
           <div
+            className="avi-stats-bar"
             style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: "5px", background: "#EE6C12" }}
           />
           <div
@@ -1121,78 +1107,36 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           </div>
 
           <div
-            className="avi-stats-cta"
+            className="avi-stats-cta-center"
             data-reveal
             style={{
               position: "relative",
               zIndex: 2,
               display: "flex",
-              alignItems: "center",
-              justifyContent: "space-between",
-              flexWrap: "wrap",
-              gap: "20px",
+              justifyContent: "center",
               marginTop: "40px",
               paddingTop: "34px",
               borderTop: "1px solid rgba(255,255,255,0.12)",
             }}
           >
-            <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-              <span style={{ flex: "none", width: "28px", height: "3px", background: "#EE6C12" }} />
-              <h2
-                className="avi-h2"
-                style={{
-                  fontFamily: "var(--font-barlow-condensed),sans-serif",
-                  fontWeight: 700,
-                  fontSize: "30px",
-                  lineHeight: 1.05,
-                  color: "#fff",
-                  margin: 0,
-                }}
-              >
-                Ready to start your project?
-              </h2>
-            </div>
-            <div
-              className="avi-stats-cta-actions"
+            <a
+              href="#estimate"
               style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "22px",
-                flexWrap: "wrap",
+                background: "#EE6C12",
+                color: "#fff",
+                fontFamily: "var(--font-barlow-condensed),sans-serif",
+                fontWeight: 700,
+                fontSize: "17px",
+                letterSpacing: "0.06em",
+                textTransform: "uppercase",
+                padding: "15px 32px",
+                borderRadius: "4px",
+                textDecoration: "none",
+                whiteSpace: "nowrap",
               }}
             >
-              <a
-                href="tel:2155550142"
-                style={{
-                  fontFamily: "var(--font-barlow-condensed),sans-serif",
-                  fontWeight: 700,
-                  fontSize: "20px",
-                  color: "#fff",
-                  textDecoration: "none",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                (215) 555-0142
-              </a>
-              <a
-                href="#estimate"
-                style={{
-                  background: "#EE6C12",
-                  color: "#fff",
-                  fontFamily: "var(--font-barlow-condensed),sans-serif",
-                  fontWeight: 700,
-                  fontSize: "17px",
-                  letterSpacing: "0.06em",
-                  textTransform: "uppercase",
-                  padding: "14px 26px",
-                  borderRadius: "4px",
-                  textDecoration: "none",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                {d.heroCtaPrimary}
-              </a>
-            </div>
+              {d.heroCtaPrimary}
+            </a>
           </div>
         </section>
 
@@ -1203,7 +1147,6 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           style={{
             padding: "72px 56px",
             background: "#ffffff",
-            borderTop: "1px solid #e0e4ea",
             overflow: "hidden",
           }}
         >
@@ -1222,7 +1165,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
         {/* faq */}
         <section
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "74px 56px", background: "#ffffff" }}
         >
           <div
             className="avi-grid-2-uneven"

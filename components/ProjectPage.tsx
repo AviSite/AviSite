@@ -136,21 +136,20 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
           </div>
         </nav>
 
-        {/* gallery (in place of the hero) */}
+        {/* gallery + title/intro — side by side on large screens, stacked on small */}
         <section
-          className="avi-pad"
-          data-reveal
-          style={{ padding: "24px 56px 0", background: "#ffffff" }}
-        >
-          <ProjectGallery images={d.gallery} fallbackLabel={d.heroPhotoLabel} />
-        </section>
-
-        {/* title + intro */}
-        <section
-          className="avi-pad"
+          className="avi-pad avi-project-hero"
           data-reveal-group
-          style={{ padding: "38px 56px 60px", background: "#ffffff" }}
+          style={{ padding: "24px 56px 60px", background: "#ffffff" }}
         >
+          <div className="avi-project-hero-grid">
+            {/* gallery (first in DOM so it stays on top when stacked on mobile) */}
+            <div data-reveal className="avi-project-hero-media" style={{ minWidth: 0 }}>
+              <ProjectGallery images={d.gallery} fallbackLabel={d.heroPhotoLabel} />
+            </div>
+
+            {/* title + intro */}
+            <div className="avi-project-hero-text" style={{ minWidth: 0 }}>
           <div
             style={{
               display: "inline-flex",
@@ -182,7 +181,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
               lineHeight: 1,
               letterSpacing: "-0.01em",
               color: "#15233a",
-              maxWidth: "880px",
+              maxWidth: "640px",
             }}
           >
             {d.title}
@@ -292,6 +291,8 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
                   {d.heroStat.subLabel}
                 </div>
               </div>
+            </div>
+          </div>
             </div>
           </div>
         </section>

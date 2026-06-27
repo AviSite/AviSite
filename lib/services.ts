@@ -6,6 +6,8 @@ export interface ServiceProject {
   tags: [string, string];
   /** When set, the hub card links to /<hub>/projects/<slug> (a case-study page). */
   slug?: string;
+  /** Main/cover photo for the hub card thumbnail (first photo of the project folder). */
+  image?: string;
 }
 
 export interface BuildRow {
@@ -40,6 +42,8 @@ export interface ServiceData {
   heroCtaSecondary: string;
   heroBadges: [string, string, string];
   heroPhotoLabel: string;
+  /** Background photo for the hero box. Falls back to the striped placeholder when unset. */
+  heroImage?: string;
   heroStat: { num: string; numLabel: string; sub: string; subLabel: string };
 
   // projects
@@ -245,6 +249,7 @@ export const siding: ServiceData = {
   heroCtaSecondary: "See Siding Projects",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "new siding — hero photo",
+  heroImage: "/siding/4 siding/1.png",
   heroStat: { num: "700+", numLabel: "homes sided", sub: "30-yr", subLabel: "siding warranties" },
 
   projectsEyebrow: "Recent siding projects",
@@ -253,12 +258,12 @@ export const siding: ServiceData = {
     "Each project below gets its own page with before/after photos, materials and the full story — tap any to read it.",
   galleryCtaText: "Want this kind of curb appeal on your home?",
   projects: [
-    { location: "Levittown, PA", title: "Full-Home Vinyl Re-Side", tags: ["Vinyl", "Full home"], slug: "full-home-vinyl-re-side" },
-    { location: "Yardley, PA", title: "James Hardie Fiber-Cement Refresh", tags: ["Fiber-cement", "James Hardie"], slug: "james-hardie-fiber-cement-refresh" },
-    { location: "Newtown, PA", title: "Insulated Siding & Trim", tags: ["Insulated", "Trim"], slug: "insulated-siding-trim" },
-    { location: "Langhorne, PA", title: "Two-Tone Siding & Stone", tags: ["Two-tone", "Stone accent"], slug: "two-tone-siding-stone" },
-    { location: "Bristol, PA", title: "Siding + Seamless Gutters", tags: ["Vinyl", "Gutters"], slug: "siding-seamless-gutters" },
-    { location: "Doylestown, PA", title: "Storm-Damage Siding Replacement", tags: ["Repair", "Storm"], slug: "storm-damage-siding-replacement" },
+    { location: "Levittown, PA", title: "Full-Home Vinyl Re-Side", tags: ["Vinyl", "Full home"], slug: "full-home-vinyl-re-side", image: "/siding/1 siding/1.png" },
+    { location: "Yardley, PA", title: "James Hardie Fiber-Cement Refresh", tags: ["Fiber-cement", "James Hardie"], slug: "james-hardie-fiber-cement-refresh", image: "/siding/2 siding/1.png" },
+    { location: "Newtown, PA", title: "Insulated Siding & Trim", tags: ["Insulated", "Trim"], slug: "insulated-siding-trim", image: "/siding/7 siding/1.png" },
+    { location: "Langhorne, PA", title: "Two-Tone Siding & Stone", tags: ["Two-tone", "Stone accent"], slug: "two-tone-siding-stone", image: "/siding/4 siding/1.png" },
+    { location: "Bristol, PA", title: "Siding + Seamless Gutters", tags: ["Vinyl", "Gutters"], slug: "siding-seamless-gutters", image: "/siding/6 siding/1.jpg" },
+    { location: "Doylestown, PA", title: "Storm-Damage Siding Replacement", tags: ["Repair", "Storm"], slug: "storm-damage-siding-replacement", image: "/siding/10 siding/1.png" },
   ],
 
   whyEyebrow: "Why AVI for your siding",
@@ -370,12 +375,12 @@ export const windows: ServiceData = {
   projectsIntro: COMMON_PROJECT_INTRO,
   galleryCtaText: "Ready for windows & doors like these?",
   projects: [
-    { location: "Levittown, PA", title: "Full-Home Window Replacement", tags: ["Vinyl", "Double-hung"], slug: "full-home-window-replacement" },
-    { location: "Yardley, PA", title: "Bay Window & Casement Install", tags: ["Bay", "Casement"], slug: "bay-window-casement-install" },
-    { location: "Newtown, PA", title: "Steel Entry Door & Sidelights", tags: ["Entry door", "Steel"], slug: "steel-entry-door-sidelights" },
-    { location: "Langhorne, PA", title: "Sliding Patio Door Replacement", tags: ["Sliding", "Patio"], slug: "sliding-patio-door-replacement" },
-    { location: "Bristol, PA", title: "Casement Windows Renovation", tags: ["Casement", "Energy Star"], slug: "casement-windows-renovation" },
-    { location: "Doylestown, PA", title: "Storm Door Addition", tags: ["Storm door", "Screen"], slug: "storm-door-addition" },
+    { location: "Levittown, PA", title: "Full-Home Window Replacement", tags: ["Vinyl", "Double-hung"], slug: "full-home-window-replacement", image: "/windows/1 window/1.jpg" },
+    { location: "Yardley, PA", title: "Bay Window & Casement Install", tags: ["Bay", "Casement"], slug: "bay-window-casement-install", image: "/windows/2 window/1.jpg" },
+    { location: "Newtown, PA", title: "Steel Entry Door & Sidelights", tags: ["Entry door", "Steel"], slug: "steel-entry-door-sidelights", image: "/windows/3 window/3.jpg" },
+    { location: "Langhorne, PA", title: "Sliding Patio Door Replacement", tags: ["Sliding", "Patio"], slug: "sliding-patio-door-replacement", image: "/windows/4 window/1.jpg" },
+    { location: "Bristol, PA", title: "Casement Windows Renovation", tags: ["Casement", "Energy Star"], slug: "casement-windows-renovation", image: "/windows/5 window/1.jpg" },
+    { location: "Doylestown, PA", title: "Storm Door Addition", tags: ["Storm door", "Screen"], slug: "storm-door-addition", image: "/windows/6 window/1.jpg" },
   ],
 
   whyEyebrow: "Why AVI for your windows",

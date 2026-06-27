@@ -78,20 +78,38 @@ export default function FaqAccordion({ faqs }: { faqs: Faq[] }) {
                   height: "34px",
                   borderRadius: "100px",
                   flex: "none",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: "22px",
-                  fontWeight: 400,
-                  lineHeight: 1,
+                  position: "relative",
                   background: open ? "#EE6C12" : "#f0ede7",
-                  color: open ? "#ffffff" : "#9a948a",
                   transform: open ? "rotate(45deg)" : "rotate(0deg)",
                   transition:
-                    "transform .38s cubic-bezier(.4,0,.2,1), background .25s ease, color .25s ease",
+                    "transform .38s cubic-bezier(.4,0,.2,1), background .25s ease",
                 }}
               >
-                +
+                {/* plus drawn from two bars so it's always pixel-centered */}
+                <span
+                  style={{
+                    position: "absolute",
+                    top: "50%",
+                    left: "50%",
+                    width: "14px",
+                    height: "2px",
+                    background: open ? "#ffffff" : "#9a948a",
+                    transform: "translate(-50%,-50%)",
+                    transition: "background .25s ease",
+                  }}
+                />
+                <span
+                  style={{
+                    position: "absolute",
+                    top: "50%",
+                    left: "50%",
+                    width: "2px",
+                    height: "14px",
+                    background: open ? "#ffffff" : "#9a948a",
+                    transform: "translate(-50%,-50%)",
+                    transition: "background .25s ease",
+                  }}
+                />
               </span>
             </button>
             <div

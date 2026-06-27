@@ -342,9 +342,112 @@ html {
   color: #ffffff !important;
 }
 
-/* Project gallery (carousel used in place of a hero on project pages). */
+/* Hub "Recent projects" card cover photo.
+   Use a 3:2 aspect ratio so the card scales its height with its column width —
+   a fixed height looks flat (too wide) on large monitors. The parent is a
+   flex box, which on its own can collapse an <Image fill>'s height; forcing
+   `display:block` here lets aspect-ratio drive a real height again. */
+.avi-project-card-photo {
+  display: block !important;
+  aspect-ratio: 3 / 2;
+}
+/* Cap the height on very large monitors so cards don't get oversized. */
+@media (min-width: 1500px) {
+  .avi-project-card-photo {
+    aspect-ratio: auto;
+    height: 380px;
+  }
+}
+/* Stacked single-column layout: full-width photo, keep it from getting too tall. */
+@media (max-width: 820px) {
+  .avi-project-card-photo {
+    aspect-ratio: auto;
+    height: 300px;
+  }
+}
+@media (max-width: 480px) {
+  .avi-project-card-photo {
+    height: 230px;
+  }
+}
+
+/* Service-area block on mobile: heading -> map -> cities + CTA.
+   The map is a grid sibling of the text column; on mobile we flatten the text
+   column (display:contents) so heading, cities and map become orderable
+   siblings, then slot the map between the heading and the cities. */
+@media (max-width: 1100px) {
+  .avi-area-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 28px !important;
+  }
+  .avi-area-text {
+    display: contents;
+  }
+  .avi-area-text > span,
+  .avi-area-text > h2,
+  .avi-area-text > p {
+    order: 1;
+  }
+  .avi-area-map {
+    order: 2;
+  }
+  .avi-area-cities {
+    order: 3;
+  }
+  /* the heading/desc no longer cap their own width once stacked */
+  .avi-area-text > p {
+    max-width: none !important;
+  }
+}
+
+/* Project page hero: gallery + title/intro side by side on large screens,
+   stacked on smaller ones. The two-column layout fills the width so there are
+   no empty white margins beside a centered gallery. */
+.avi-project-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 48px;
+  align-items: center;
+}
+/* Text on the left, gallery on the right (gallery is first in DOM for mobile). */
+.avi-project-hero-grid .avi-project-hero-text {
+  order: 1;
+}
+.avi-project-hero-grid .avi-project-hero-media {
+  order: 2;
+}
+@media (max-width: 1100px) {
+  .avi-project-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    align-items: stretch;
+  }
+  /* Stacked: gallery back on top, text below. */
+  .avi-project-hero-grid .avi-project-hero-media {
+    order: 1;
+  }
+  .avi-project-hero-grid .avi-project-hero-text {
+    order: 2;
+  }
+}
+
+/* Project gallery (carousel used in place of a hero on project pages).
+   Capped width + centered so portrait photos (shown via contain over a blurred
+   backdrop) don't float in a huge blur field on wide monitors. */
 .avi-project-gallery-frame {
-  height: 520px;
+  height: 600px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+/* In the two-column hero, let the gallery fill its column height. */
+.avi-project-hero-grid .avi-project-gallery-frame {
+  max-width: none;
+}
+@media (max-width: 520px) {
+  .avi-project-gallery-frame {
+    height: 380px;
+  }
 }
 .avi-gallery-arrow {
   position: absolute;
@@ -356,7 +459,6 @@ html {
   border: none;
   background: rgba(255, 255, 255, 0.94);
   color: #15233a;
-  font-size: 30px;
   line-height: 1;
   display: flex;
   align-items: center;
@@ -372,12 +474,11 @@ html {
 }
 @media (max-width: 820px) {
   .avi-project-gallery-frame {
-    height: 320px;
+    height: 460px;
   }
   .avi-gallery-arrow {
     width: 40px;
     height: 40px;
-    font-size: 26px;
   }
 }
 
@@ -394,11 +495,30 @@ body {
 @media (max-width: 1100px) {
   .avi-stats {
     grid-template-columns: 1fr 1fr !important;
-    gap: 28px !important;
+    column-gap: 24px !important;
+    row-gap: 26px !important;
   }
   .avi-stats > div {
     border-left: 0 !important;
     padding: 0 !important;
+  }
+}
+
+/* Phone: balance the dark stats block — tighter vertical padding and a little
+   breathing room from the orange accent bar so the columns don't crowd it. */
+@media (max-width: 600px) {
+  .avi-stats-section {
+    padding-top: 34px !important;
+    padding-bottom: 34px !important;
+    padding-left: 26px !important;
+  }
+  .avi-stats {
+    column-gap: 20px !important;
+    row-gap: 24px !important;
+  }
+  .avi-stats-cta {
+    margin-top: 30px !important;
+    padding-top: 28px !important;
   }
 }
 
@@ -500,7 +620,7 @@ body {
   .avi-review-quote {
     font-size: 17px !important;
   }
-  /* stats cta: stack the call-to-action above the numbers, full-width button */
+  /* landing stats cta: stack the heading above the phone + button */
   .avi-stats-cta {
     flex-direction: column !important;
     align-items: flex-start !important;
@@ -509,13 +629,8 @@ body {
     width: 100% !important;
     justify-content: space-between !important;
   }
-  /* gallery cta: stack heading above button, button full-width */
-  .avi-gallery-cta {
-    flex-direction: column !important;
-    align-items: flex-start !important;
-  }
+  /* gallery cta: single centered button */
   .avi-gallery-cta a {
-    width: 100% !important;
     text-align: center !important;
   }
   /* collapse the estimate-form field grids to a single column */

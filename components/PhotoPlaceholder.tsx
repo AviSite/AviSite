@@ -1,7 +1,10 @@
+import Image from "next/image";
+
 /**
  * Swappable photo placeholder. Mirrors the striped-gradient "photo" stubs from the
- * design references. Replace each usage with a real <Image> when photography is ready
- * — keep the wrapper styles (height, radius, border) and drop the image inside.
+ * design references. When `src` is set it renders a real <Image fill> over the
+ * striped background (which then just acts as a load-time backdrop); otherwise it
+ * falls back to the striped placeholder with its `label`.
  */
 export default function PhotoPlaceholder({
   label,
@@ -9,26 +12,55 @@ export default function PhotoPlaceholder({
   labelStyle,
   style,
   children,
+  src,
+  alt,
+  priority,
+  sizes,
+  fit = "cover",
+  quality,
+  className,
 }: {
   label?: string;
   /** CSS background-image value (the diagonal stripe pattern from the design). */
   bg: string;
   labelStyle?: React.CSSProperties;
   style?: React.CSSProperties;
+  className?: string;
   children?: React.ReactNode;
+  /** Real photo source. When set, an <Image fill> is rendered instead of the label. */
+  src?: string;
+  alt?: string;
+  priority?: boolean;
+  sizes?: string;
+  /** How the photo fills the frame. "cover" crops to fill, "contain" shows the whole photo. */
+  fit?: "cover" | "contain";
+  quality?: number;
 }) {
   return (
     <div
+      className={className}
       style={{
         position: "relative",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
         backgroundImage: bg,
+        overflow: "hidden",
         ...style,
       }}
     >
-      {label && (
+      {src && (
+        <Image
+          src={src}
+          alt={alt ?? label ?? ""}
+          fill
+          priority={priority}
+          quality={quality}
+          sizes={sizes ?? "100vw"}
+          style={{ objectFit: fit }}
+        />
+      )}
+      {!src && label && (
         <span
           style={{
             fontFamily: "var(--font-space-grotesk),monospace",

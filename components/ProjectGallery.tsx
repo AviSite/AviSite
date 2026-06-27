@@ -1,12 +1,15 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import PhotoPlaceholder, { STRIPES } from "@/components/PhotoPlaceholder";
 
 export interface GalleryImage {
   label: string;
   tag: string;
   caption: string;
+  /** Real photo source (e.g. "/siding/1 siding/2.jpg"). Falls back to the striped placeholder when unset. */
+  src?: string;
 }
 
 /**
@@ -66,9 +69,35 @@ export default function ProjectGallery({
           background: "#15233a",
         }}
       >
+        {/* blurred backdrop: a zoomed copy of the same photo fills the side gaps
+            so portrait / odd-ratio shots never sit on empty bars */}
+        {current.src && (
+          <div key={`bg-${index}`} style={{ position: "absolute", inset: 0, overflow: "hidden" }} aria-hidden>
+            <Image
+              src={current.src}
+              alt=""
+              fill
+              quality={30}
+              sizes="(max-width: 980px) 100vw, 1400px"
+              style={{
+                objectFit: "cover",
+                filter: "blur(28px) saturate(1.1)",
+                transform: "scale(1.12)",
+              }}
+            />
+            <div style={{ position: "absolute", inset: 0, background: "rgba(13,21,36,0.42)" }} />
+          </div>
+        )}
+
         <PhotoPlaceholder
           key={index}
-          bg={STRIPES.darkHero}
+          bg={current.src ? "none" : STRIPES.darkHero}
+          src={current.src}
+          alt={current.caption || current.label}
+          priority={index === 0}
+          fit="contain"
+          quality={90}
+          sizes="(max-width: 980px) 100vw, 1400px"
           label={current.label}
           labelStyle={{
             color: "rgba(255,255,255,0.5)",
@@ -80,27 +109,6 @@ export default function ProjectGallery({
           }}
           style={{ position: "absolute", inset: 0 }}
         >
-          {/* tag badge */}
-          <span
-            style={{
-              position: "absolute",
-              top: "18px",
-              left: "18px",
-              background: current.tag === "Before" ? "#15233a" : "#EE6C12",
-              color: "#fff",
-              fontFamily: "var(--font-barlow-condensed),sans-serif",
-              fontWeight: 700,
-              fontSize: "13px",
-              letterSpacing: "0.08em",
-              textTransform: "uppercase",
-              padding: "6px 13px",
-              borderRadius: "4px",
-              boxShadow: "0 6px 18px rgba(0,0,0,0.28)",
-            }}
-          >
-            {current.tag}
-          </span>
-
           {/* slide counter */}
           {multiple && (
             <span
@@ -132,7 +140,9 @@ export default function ProjectGallery({
               className="avi-gallery-arrow"
               style={{ left: "16px" }}
             >
-              ‹
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden focusable="false">
+                <path d="M15 5l-7 7 7 7" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </button>
             <button
               type="button"
@@ -141,7 +151,9 @@ export default function ProjectGallery({
               className="avi-gallery-arrow"
               style={{ right: "16px" }}
             >
-              ›
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden focusable="false">
+                <path d="M9 5l7 7-7 7" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </button>
           </>
         )}
