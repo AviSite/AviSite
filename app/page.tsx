@@ -9,7 +9,10 @@ import MapPlaceholder from "@/components/MapPlaceholder";
 import PhotoPlaceholder, { STRIPES } from "@/components/PhotoPlaceholder";
 import JsonLd from "@/components/JsonLd";
 import { landingTestimonials, landingFaqs, landingJsonLd } from "@/lib/landing";
-import { SERVICE_AREA_MAP_EMBED_SRC } from "@/lib/services";
+import {
+  SERVICE_AREA_MAP_EMBED_SRC,
+  SERVICE_AREA_MAP_EMBED_SRC_MOBILE,
+} from "@/lib/services";
 
 export const metadata: Metadata = {
   title:
@@ -1005,7 +1008,7 @@ export default function HomePage() {
           {/* process */}
           <section
             id="process"
-            className="avi-pad"
+            className="avi-pad avi-process-section"
             style={{
               position: "relative",
               padding: "88px 56px",
@@ -1132,7 +1135,7 @@ export default function HomePage() {
 
           {/* stats */}
           <section
-            className="avi-pad"
+            className="avi-pad avi-process-section"
             style={{
               position: "relative",
               background: "#15233a",
@@ -1192,79 +1195,30 @@ export default function HomePage() {
                 position: "relative",
                 zIndex: 2,
                 display: "flex",
-                alignItems: "center",
-                justifyContent: "space-between",
-                flexWrap: "wrap",
-                gap: "20px",
+                justifyContent: "center",
                 marginTop: "40px",
                 paddingTop: "34px",
                 borderTop: "1px solid rgba(255,255,255,0.12)",
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-                <span
-                  style={{
-                    flex: "none",
-                    width: "28px",
-                    height: "3px",
-                    background: "#EE6C12",
-                  }}
-                />
-                <h2
-                  className="avi-h2"
-                  style={{
-                    fontFamily: "var(--font-barlow-condensed),sans-serif",
-                    fontWeight: 700,
-                    fontSize: "30px",
-                    lineHeight: 1.05,
-                    color: "#fff",
-                    margin: 0,
-                  }}
-                >
-                  Ready to start your project?
-                </h2>
-              </div>
-              <div
-                className="avi-stats-cta-actions"
+              <a
+                href="#estimate"
                 style={{
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "22px",
-                  flexWrap: "wrap",
+                  background: "#EE6C12",
+                  color: "#fff",
+                  fontFamily: "var(--font-barlow-condensed),sans-serif",
+                  fontWeight: 700,
+                  fontSize: "17px",
+                  letterSpacing: "0.06em",
+                  textTransform: "uppercase",
+                  padding: "14px 26px",
+                  borderRadius: "4px",
+                  textDecoration: "none",
+                  whiteSpace: "nowrap",
                 }}
               >
-                <a
-                  href="tel:2155550142"
-                  style={{
-                    fontFamily: "var(--font-barlow-condensed),sans-serif",
-                    fontWeight: 700,
-                    fontSize: "20px",
-                    color: "#fff",
-                    textDecoration: "none",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  (215) 555-0142
-                </a>
-                <a
-                  href="#estimate"
-                  style={{
-                    background: "#EE6C12",
-                    color: "#fff",
-                    fontFamily: "var(--font-barlow-condensed),sans-serif",
-                    fontWeight: 700,
-                    fontSize: "17px",
-                    letterSpacing: "0.06em",
-                    textTransform: "uppercase",
-                    padding: "14px 26px",
-                    borderRadius: "4px",
-                    textDecoration: "none",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  Get a Free Estimate
-                </a>
-              </div>
+                Get a Free Estimate
+              </a>
             </div>
           </section>
 
@@ -1554,6 +1508,7 @@ export default function HomePage() {
               <MapPlaceholder
                 variant="landing"
                 embedSrc={SERVICE_AREA_MAP_EMBED_SRC}
+                embedSrcMobile={SERVICE_AREA_MAP_EMBED_SRC_MOBILE}
               />
             </div>
           </section>
@@ -1565,7 +1520,7 @@ export default function HomePage() {
             style={{ padding: "74px 56px", background: "#ffffff" }}
           >
             <div
-              className="avi-grid-2-uneven"
+              className="avi-grid-2-uneven avi-faq-grid"
               data-reveal-group
               style={{
                 display: "grid",
@@ -1574,7 +1529,7 @@ export default function HomePage() {
                 alignItems: "start",
               }}
             >
-              <div>
+              <div className="avi-faq-text">
                 <span style={eyebrow}>Good to know</span>
                 <h2
                   className="avi-h2"
@@ -1601,13 +1556,15 @@ export default function HomePage() {
                   Still not sure about something? Call and talk to a real person — no
                   call center, no pressure.
                 </p>
+              </div>
+              <FaqAccordion faqs={landingFaqs} />
+              <div className="avi-faq-call">
                 <a
                   href="tel:2155550142"
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
                     gap: "9px",
-                    marginTop: "22px",
                     background: "#15497E",
                     color: "#fff",
                     fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -1623,7 +1580,6 @@ export default function HomePage() {
                   Call (215) 555-0142
                 </a>
               </div>
-              <FaqAccordion faqs={landingFaqs} />
             </div>
           </section>
 

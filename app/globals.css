@@ -311,6 +311,30 @@ html {
   .avi-grid-2-uneven {
     grid-template-columns: 1fr !important;
   }
+  /* reviews block: when stacked → heading/subhead, then testimonial card,
+     then rating / dot-nav / CTA */
+  .avi-reviews-text {
+    order: 1 !important;
+  }
+  .avi-reviews-cards {
+    order: 2 !important;
+  }
+  .avi-reviews-foot {
+    order: 3 !important;
+  }
+  /* faq block: when stacked → heading/intro, then the questions, then the
+     "call us" button below the questions */
+  .avi-faq-text {
+    order: 1 !important;
+  }
+  .avi-faq-grid > :nth-child(2) {
+    /* the FaqAccordion (middle grid child) */
+    order: 2 !important;
+  }
+  .avi-faq-call {
+    order: 3 !important;
+    margin-top: 4px !important;
+  }
   .avi-grid-4 {
     grid-template-columns: 1fr 1fr !important;
   }
@@ -330,6 +354,62 @@ html {
     grid-column: 2 !important;
   }
 }
+
+/* Reviews block desktop layout: the heading/subhead and the rating+nav+CTA
+   are two separate grid children stacked in the left column, while the
+   testimonial card fills the right column across both rows. (On mobile the
+   1100px query above stacks them heading -> card -> footer via `order`.) */
+@media (min-width: 1101px) {
+  .avi-reviews-grid {
+    row-gap: 0 !important; /* keep the 64px column gap, but stack the left rows tight */
+  }
+  .avi-reviews-text {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+  }
+  .avi-reviews-foot {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    margin-top: 28px; /* restores the original subhead -> rating spacing */
+  }
+  .avi-reviews-cards {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+}
+
+/* FAQ block desktop layout: heading/intro and the "call us" button are two
+   separate grid children stacked in the left column, while the accordion fills
+   the right column across both rows. (On mobile the 1100px query above stacks
+   them heading -> questions -> button via `order`.) */
+@media (min-width: 1101px) {
+  /* Three rows: heading, the call button right under it, then a slack row that
+     soaks up the accordion's extra height — so the button hugs the text instead
+     of floating in the middle of a stretched track. */
+  .avi-faq-grid {
+    row-gap: 0 !important; /* keep the 54px column gap, stack the left rows tight */
+    grid-template-rows: auto auto 1fr !important;
+    align-items: start !important;
+  }
+  .avi-faq-text {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .avi-faq-call {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 22px; /* restores the original intro -> button spacing */
+  }
+  .avi-faq-grid > :nth-child(2) {
+    /* the FaqAccordion fills the right column across all rows */
+    grid-column: 2;
+    grid-row: 1 / -1;
+  }
+}
+
 .avi-hero-h1 {
   text-wrap: balance;
 }
@@ -371,6 +451,13 @@ html {
   }
 }
 
+/* Desktop shows the z=10 map iframe; the lower-zoom mobile iframe is hidden
+   until the mobile breakpoint swaps them (see below). !important is required to
+   beat the iframe's inline `display:block`. */
+.avi-map-iframe-mobile {
+  display: none !important;
+}
+
 /* Service-area block on mobile: heading -> map -> cities + CTA.
    The map is a grid sibling of the text column; on mobile we flatten the text
    column (display:contents) so heading, cities and map become orderable
@@ -391,13 +478,52 @@ html {
   }
   .avi-area-map {
     order: 2;
+    align-self: stretch; /* container is align-items:start, so stretch this
+                            item to full width or the map collapses to ~0 */
+    width: 100%;
   }
   .avi-area-cities {
     order: 3;
+    align-self: stretch; /* container is align-items:start, so stretch to full width */
+    width: 100%;
+  }
+  /* keep the city pills in two columns across the full width (the shared
+     .avi-grid-2 collapse no longer applies — this grid has its own class) */
+  .avi-area-citygrid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  /* full-width, centered CTA instead of a narrow left-hugging chip */
+  .avi-area-cta {
+    display: block !important;
+    text-align: center !important;
   }
   /* the heading/desc no longer cap their own width once stacked */
   .avi-area-text > p {
     max-width: none !important;
+  }
+  /* Map: the frame is a flex item whose only child is an absolutely-positioned
+     iframe — without an explicit width it collapses to ~0 and hides the map. */
+  .avi-map-frame {
+    width: 100% !important;
+    height: 360px !important;
+    min-height: 360px !important;
+  }
+  /* Swap to the lower-zoom mobile embed (z=9) so the narrow frame shows a usable
+     area rather than a tiny slice. */
+  .avi-map-iframe {
+    display: none !important;
+  }
+  .avi-map-iframe-mobile {
+    display: block !important;
+  }
+  /* Crop the My Maps chrome (top title bar + "made with" strip, bottom footer)
+     out of the visible frame by oversizing the iframe — same trick as desktop,
+     re-tuned for the narrow mobile frame. */
+  .avi-map-iframe-mobile {
+    top: -92px !important;
+    left: -4px !important;
+    width: calc(100% + 64px) !important;
+    height: calc(100% + 175px) !important;
   }
 }
 
@@ -510,7 +636,8 @@ body {
   .avi-stats-section {
     padding-top: 34px !important;
     padding-bottom: 34px !important;
-    padding-left: 26px !important;
+    /* horizontal inset is handled together with .avi-process-section in the
+       820px / 640px breakpoints so both dark blocks stay aligned */
   }
   .avi-stats {
     column-gap: 20px !important;
@@ -569,10 +696,23 @@ body {
     padding-left: 22px !important;
     padding-right: 22px !important;
   }
+  /* The dark "How it works" / stats blocks have no inner card padding, so at the
+     bare section inset their text hugs the edge and reads tighter than the
+     service cards above (which add ~28px of their own padding). Match that inset. */
+  .avi-process-section,
+  .avi-stats-section {
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
   .avi-grid-4,
   .avi-projects-3,
   .avi-bento {
     grid-template-columns: 1fr !important;
+  }
+  /* single column: reset the featured card's 2x span so all tiles are equal height */
+  .avi-bento > :first-child {
+    grid-column: auto !important;
+    grid-row: auto !important;
   }
   .avi-hero-split {
     grid-template-columns: 1fr !important;
@@ -588,6 +728,12 @@ body {
   .avi-pad {
     padding-left: 16px !important;
     padding-right: 16px !important;
+  }
+  /* keep the process / stats blocks' content aligned with the service cards' text inset */
+  .avi-process-section,
+  .avi-stats-section {
+    padding-left: 44px !important;
+    padding-right: 44px !important;
   }
   .avi-hero-h1 {
     font-size: 44px !important;
@@ -619,15 +765,6 @@ body {
   /* reviews: smaller quote so it can't overflow the fixed-height card */
   .avi-review-quote {
     font-size: 17px !important;
-  }
-  /* landing stats cta: stack the heading above the phone + button */
-  .avi-stats-cta {
-    flex-direction: column !important;
-    align-items: flex-start !important;
-  }
-  .avi-stats-cta-actions {
-    width: 100% !important;
-    justify-content: space-between !important;
   }
   /* gallery cta: single centered button */
   .avi-gallery-cta a {

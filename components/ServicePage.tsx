@@ -8,7 +8,11 @@ import ServiceEstimateForm from "@/components/ServiceEstimateForm";
 import MapPlaceholder from "@/components/MapPlaceholder";
 import PhotoPlaceholder, { STRIPES } from "@/components/PhotoPlaceholder";
 import JsonLd from "@/components/JsonLd";
-import { SERVICE_AREA_MAP_EMBED_SRC, type ServiceData } from "@/lib/services";
+import {
+  SERVICE_AREA_MAP_EMBED_SRC,
+  SERVICE_AREA_MAP_EMBED_SRC_MOBILE,
+  type ServiceData,
+} from "@/lib/services";
 
 const eyebrow: React.CSSProperties = {
   fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -695,7 +699,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               {/* cities + CTA — pulled below the map on mobile via order */}
               <div className="avi-area-cities">
                 <div
-                  className="avi-grid-2"
+                  className="avi-area-citygrid"
                   style={{
                     display: "grid",
                     gridTemplateColumns: "1fr 1fr",
@@ -740,6 +744,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 </div>
                 <a
                   href="#estimate"
+                  className="avi-area-cta"
                   style={{
                     display: "inline-block",
                     marginTop: "30px",
@@ -760,7 +765,11 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               </div>
             </div>
             <div className="avi-area-map">
-              <MapPlaceholder variant="service" embedSrc={SERVICE_AREA_MAP_EMBED_SRC} />
+              <MapPlaceholder
+                variant="service"
+                embedSrc={SERVICE_AREA_MAP_EMBED_SRC}
+                embedSrcMobile={SERVICE_AREA_MAP_EMBED_SRC_MOBILE}
+              />
             </div>
           </div>
         </section>
@@ -898,7 +907,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
 
         {/* process */}
         <section
-          className="avi-pad"
+          className="avi-pad avi-process-section"
           style={{
             position: "relative",
             padding: "84px 56px",
@@ -1168,7 +1177,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
           style={{ padding: "74px 56px", background: "#ffffff" }}
         >
           <div
-            className="avi-grid-2-uneven"
+            className="avi-grid-2-uneven avi-faq-grid"
             data-reveal-group
             style={{
               display: "grid",
@@ -1177,7 +1186,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               alignItems: "start",
             }}
           >
-            <div>
+            <div className="avi-faq-text">
               <span style={eyebrow}>{d.faqEyebrow}</span>
               <h2 className="avi-h2" style={{ ...h2Base, fontSize: "44px" }}>
                 Good questions, answered.
@@ -1194,13 +1203,15 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 {d.faqIntroPrefix} Talk to a real person — no call center, no
                 pressure.
               </p>
+            </div>
+            <FaqAccordion faqs={d.faqs} />
+            <div className="avi-faq-call">
               <a
                 href="tel:2155550142"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
                   gap: "9px",
-                  marginTop: "22px",
                   background: "#15497E",
                   color: "#fff",
                   fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -1216,7 +1227,6 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 Call (215) 555-0142
               </a>
             </div>
-            <FaqAccordion faqs={d.faqs} />
           </div>
         </section>
 

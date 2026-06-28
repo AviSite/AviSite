@@ -2,17 +2,72 @@
  * Swappable service-area map. By default renders the "embedded map" placeholder box
  * from the design. Pass `embedSrc` (e.g. a Google Maps embed URL) to render a real
  * map iframe instead — the design shipped one for the service pages.
+ *
+ * When `embedSrcMobile` is set, a second iframe is rendered and CSS swaps which one
+ * is visible by breakpoint (see .avi-map-iframe / .avi-map-iframe-mobile in
+ * globals.css). The narrow phone frame uses a lower-zoom embed so the map shows a
+ * usable area instead of a tiny slice.
  */
+const baseIframeStyle: React.CSSProperties = {
+  border: 0,
+  display: "block",
+  position: "absolute",
+  top: "-69px",
+  left: "-61px",
+  width: "calc(100% + 122px)",
+  height: "calc(100% + 138px)",
+};
+
+function MapIframes({
+  embedSrc,
+  embedSrcMobile,
+}: {
+  embedSrc: string;
+  embedSrcMobile?: string;
+}) {
+  return (
+    <>
+      <iframe
+        className="avi-map-iframe"
+        src={embedSrc}
+        style={baseIframeStyle}
+        allowFullScreen
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+        title="AVI Exteriors service area map"
+      />
+      {embedSrcMobile && (
+        <iframe
+          className="avi-map-iframe-mobile"
+          src={embedSrcMobile}
+          style={baseIframeStyle}
+          allowFullScreen
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          title="AVI Exteriors service area map"
+          aria-hidden="true"
+        />
+      )}
+      {/* Transparent overlay swallows clicks/scroll/drag so the map is
+          display-only and can't be panned or zoomed. */}
+      <div aria-hidden="true" style={{ position: "absolute", inset: 0, zIndex: 1 }} />
+    </>
+  );
+}
+
 export default function MapPlaceholder({
   variant = "landing",
   embedSrc,
+  embedSrcMobile,
 }: {
   variant?: "landing" | "service";
   embedSrc?: string;
+  embedSrcMobile?: string;
 }) {
   if (variant === "service") {
     return (
       <div
+        className="avi-map-frame"
         style={{
           position: "relative",
           borderRadius: "10px",
@@ -23,28 +78,7 @@ export default function MapPlaceholder({
         }}
       >
         {embedSrc ? (
-          <>
-            <iframe
-              src={embedSrc}
-              style={{
-                border: 0,
-                display: "block",
-                position: "absolute",
-                top: "-69px",
-                left: "-61px",
-                width: "calc(100% + 122px)",
-                height: "calc(100% + 138px)",
-              }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="AVI Exteriors service area map"
-            />
-            <div
-              aria-hidden="true"
-              style={{ position: "absolute", inset: 0, zIndex: 1 }}
-            />
-          </>
+          <MapIframes embedSrc={embedSrc} embedSrcMobile={embedSrcMobile} />
         ) : (
           <Stub />
         )}
@@ -55,6 +89,7 @@ export default function MapPlaceholder({
   // landing
   return (
     <div
+      className="avi-map-frame"
       style={{
         position: "relative",
         minHeight: "600px",
@@ -69,33 +104,7 @@ export default function MapPlaceholder({
       }}
     >
       {embedSrc ? (
-        // The iframe is blown up larger than the container and centred so the
-        // My Maps chrome (top title bar, edge legends/labels) falls outside the
-        // clipped area — only the map canvas itself stays visible.
-        <>
-          <iframe
-            src={embedSrc}
-            style={{
-              border: 0,
-              display: "block",
-              position: "absolute",
-              top: "-69px",
-              left: "-61px",
-              width: "calc(100% + 122px)",
-              height: "calc(100% + 138px)",
-            }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="AVI Exteriors service area map"
-          />
-          {/* Transparent overlay swallows clicks/scroll/drag so the map is
-              display-only and can't be panned or zoomed. */}
-          <div
-            aria-hidden="true"
-            style={{ position: "absolute", inset: 0, zIndex: 1 }}
-          />
-        </>
+        <MapIframes embedSrc={embedSrc} embedSrcMobile={embedSrcMobile} />
       ) : (
         <span
           style={{

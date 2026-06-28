@@ -99,6 +99,11 @@ export const MAP_EMBED_SRC =
 export const SERVICE_AREA_MAP_EMBED_SRC =
   "https://www.google.com/maps/d/embed?mid=1X8kZ4nVUu05SREnzbX_8yu8tbK8G-u0&ehbc=2E312F&ll=40.155,-74.829&z=10";
 
+// Same map zoomed out one notch (z=9) for the narrow mobile frame — at z=10 the
+// phone column only shows a small slice, so mobile gets its own embed src.
+export const SERVICE_AREA_MAP_EMBED_SRC_MOBILE =
+  "https://www.google.com/maps/d/embed?mid=1X8kZ4nVUu05SREnzbX_8yu8tbK8G-u0&ehbc=2E312F&ll=40.155,-74.829&z=9";
+
 const COMMON_PROJECT_INTRO =
   "Each project below gets its own page with photos, materials and the full story — tap any to read it.";
 

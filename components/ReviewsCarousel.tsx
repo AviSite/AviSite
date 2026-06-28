@@ -67,7 +67,7 @@ export default function ReviewsCarousel({
 
   return (
     <div
-      className="avi-grid-2"
+      className="avi-grid-2 avi-reviews-grid"
       style={{
         display: "grid",
         gridTemplateColumns: "1fr 1fr",
@@ -75,8 +75,8 @@ export default function ReviewsCarousel({
         alignItems: "center",
       }}
     >
-      {/* left: heading + dot nav */}
-      <div>
+      {/* heading + subhead (mobile: 1st; desktop: top-left) */}
+      <div className="avi-reviews-text">
         <div
           style={{
             display: "inline-flex",
@@ -121,12 +121,15 @@ export default function ReviewsCarousel({
         >
           {subhead}
         </p>
+      </div>
+
+      {/* rating + dot nav + CTA (mobile: 3rd, below the card; desktop: bottom-left) */}
+      <div className="avi-reviews-foot">
         <div
           style={{
             display: "flex",
             alignItems: "center",
             gap: "14px",
-            marginTop: "28px",
           }}
         >
           <span
@@ -207,6 +210,7 @@ export default function ReviewsCarousel({
           card and decorative corners can't bleed past the column edge.
           Touch-swipe enabled for phone / tablet. */}
       <div
+        className="avi-reviews-cards"
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
         style={{
