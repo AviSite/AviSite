@@ -343,9 +343,8 @@ html {
     grid-template-columns: 1fr 1fr !important;
     gap: 32px !important;
   }
-  .avi-bento {
-    grid-template-columns: 1fr 1fr !important;
-  }
+  /* tablet: keep the 3-col bento (tall feature tile + 2x2 grid) — collapsing it to
+     two columns strands the 5th tile and loses the vertical accent */
   .avi-build-row {
     grid-template-columns: 40px 1fr !important;
   }
@@ -709,8 +708,9 @@ body {
   .avi-bento {
     grid-template-columns: 1fr !important;
   }
-  /* single column: reset the featured card's 2x span so all tiles are equal height */
-  .avi-bento > :first-child {
+  /* single column: reset the featured card's span so all tiles are equal height */
+  .avi-bento > :first-child,
+  .avi-bento-feature {
     grid-column: auto !important;
     grid-row: auto !important;
   }

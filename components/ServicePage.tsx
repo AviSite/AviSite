@@ -271,7 +271,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   {d.heroCtaPrimary}
                 </a>
                 <a
-                  href="#projects"
+                  href="tel:2155550142"
                   style={{
                     border: "2px solid rgba(255,255,255,0.55)",
                     color: "#fff",

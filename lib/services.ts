@@ -131,7 +131,7 @@ export const decks: ServiceData = {
   heroSubhead:
     "Composite and hardwood decks — plus wood, vinyl and aluminum fencing — designed, permitted and built by our own crews across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Deck Estimate",
-  heroCtaSecondary: "See Deck Projects",
+  heroCtaSecondary: "Call (215) 555-0142",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "finished deck — hero photo",
   heroImage: "/deck/deck hero.png",
@@ -142,12 +142,12 @@ export const decks: ServiceData = {
   projectsIntro: COMMON_PROJECT_INTRO,
   galleryCtaText: "Picture your backyard like one of these?",
   projects: [
-    { location: "Levittown, PA", title: "Trex Composite Deck & Pergola", tags: ["Composite", "Pergola"], slug: "trex-composite-deck-pergola" },
-    { location: "Yardley, PA", title: "Two-Tier Backyard Deck", tags: ["Multi-level", "Cable rail"], slug: "two-tier-backyard-deck" },
-    { location: "Newtown, PA", title: "Cedar Deck & Café Lighting", tags: ["Hardwood", "Lighting"], slug: "cedar-deck-cafe-lighting" },
-    { location: "Langhorne, PA", title: "Poolside Deck Resurface", tags: ["Resurface", "Composite"], slug: "poolside-deck-resurface" },
-    { location: "Bristol, PA", title: "Covered Porch & Deck Combo", tags: ["Pavilion", "Composite"], slug: "covered-porch-deck-combo" },
-    { location: "Doylestown, PA", title: "Wraparound Hillside Deck", tags: ["Multi-level", "Custom"], slug: "wraparound-hillside-deck" },
+    { location: "Levittown, PA", title: "Gray Composite Deck & Vinyl Rail", tags: ["Composite", "Vinyl rail"], slug: "trex-composite-deck-pergola", image: "/deck/1 deck/1.png" },
+    { location: "Yardley, PA", title: "Composite Platform Deck & Steps", tags: ["Composite", "Wrap steps"], slug: "two-tier-backyard-deck", image: "/deck/2 deck/1.jpg" },
+    { location: "Newtown, PA", title: "Cedar Deck Build & Seal", tags: ["Cedar", "Stain & seal"], slug: "cedar-deck-cafe-lighting", image: "/deck/5 deck/1.jpg" },
+    { location: "Langhorne, PA", title: "Ipe Hardwood Deck & Glass Rail", tags: ["Hardwood", "Glass rail"], slug: "poolside-deck-resurface", image: "/deck/4 deck/1.jpg" },
+    { location: "Bristol, PA", title: "Covered Porch & Open Deck", tags: ["Covered", "Pavilion"], slug: "covered-porch-deck-combo", image: "/deck/3 deck/2.jpg" },
+    { location: "Doylestown, PA", title: "Front Porch & Staircase Restore", tags: ["Porch", "Restoration"], slug: "wraparound-hillside-deck", image: "/deck/6 deck/4.jpg" },
   ],
 
   whyEyebrow: "Why AVI for your deck",
@@ -198,7 +198,7 @@ export const decks: ServiceData = {
   testimonials: [
     { name: "Dana & Mike R.", tag: "Trex Composite Deck · Levittown, PA", initials: "D", content: "Our composite deck turned out better than we pictured. The crew showed up on time every single day, kept us posted on progress, and cleaned up so well you'd never know they were here. We use it constantly now." },
     { name: "Dave & Carol P.", tag: "Two-Tier Deck · Yardley, PA", initials: "D", content: "They handled the permits, the design and a tricky sloped yard without any hassle. The two-tier deck is hands down the best thing we've done to the house — worth every penny." },
-    { name: "Steven K.", tag: "Cedar Deck · Newtown, PA", initials: "S", content: "Fair quote, no upsells, and the cedar work is gorgeous. The café lighting they added makes the whole backyard feel like a different place after dark. Highly recommend." },
+    { name: "Steven K.", tag: "Cedar Deck · Newtown, PA", initials: "S", content: "Fair quote, no upsells, and the cedar work is gorgeous. They built it clean and sealed it so the grain really pops — looks better than the day it went in. Highly recommend." },
     { name: "Rob & Lisa M.", tag: "Deck & Aluminum Railings · Langhorne, PA", initials: "R", content: "The new deck and black aluminum railings look like they belong on a magazine cover. Solid underfoot, zero squeaks, and they matched the trim color perfectly. Couldn't be happier." },
     { name: "Priya N.", tag: "Composite Deck Rebuild · Bensalem, PA", initials: "P", content: "They tore out a rotted old deck and rebuilt it in low-maintenance composite in under a week. Clean job site every day and a thorough final walkthrough. Exactly what was quoted." },
   ],
@@ -252,7 +252,7 @@ export const siding: ServiceData = {
   heroSubhead:
     "Vinyl, insulated and fiber-cement siding installed clean and square by our own crews — fresh curb appeal and lower energy bills across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Siding Estimate",
-  heroCtaSecondary: "See Siding Projects",
+  heroCtaSecondary: "Call (215) 555-0142",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "new siding — hero photo",
   heroImage: "/siding/siding hero.png",
@@ -371,7 +371,7 @@ export const windows: ServiceData = {
   heroSubhead:
     "Energy-efficient vinyl windows and insulated entry doors installed by our own crews across Levittown, Bucks County and South Jersey — properly flashed, sealed and warrantied.",
   heroCtaPrimary: "Get a Free Window Estimate",
-  heroCtaSecondary: "See Projects",
+  heroCtaSecondary: "Call (215) 555-0142",
   heroBadges: ["Energy Efficient", "Written Warranty", "Clean Install"],
   heroPhotoLabel: "window install — hero photo",
   heroImage: "/windows/windows hero.png",

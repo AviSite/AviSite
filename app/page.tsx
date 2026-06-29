@@ -1289,47 +1289,80 @@ export default function HomePage() {
               data-reveal-group
               style={{
                 display: "grid",
-                gridTemplateColumns: "repeat(4,1fr)",
-                gridAutoRows: "168px",
+                gridTemplateColumns: "repeat(3,1fr)",
+                gridAutoRows: "232px",
                 gap: "18px",
               }}
             >
-              <PhotoPlaceholder
-                bg={STRIPES.bento}
-                style={{
-                  gridColumn: "span 2",
-                  gridRow: "span 2",
-                  borderRadius: "6px",
-                  overflow: "hidden",
-                  border: "1px solid #e0e4ea",
-                }}
+              <Link
+                href="/decks"
+                className="avi-bento-tile avi-bento-feature"
+                style={{ gridColumn: "span 1", gridRow: "span 2", display: "block", position: "relative", height: "100%" }}
               >
-                <ProjectCaption title="Composite deck & railing" place="Levittown, PA" />
-              </PhotoPlaceholder>
-              <PhotoPlaceholder
-                bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
-              >
-                <ProjectCaption small title="Trex pergola" place="Yardley, PA" />
-              </PhotoPlaceholder>
-              <PhotoPlaceholder
-                bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
-              >
-                <ProjectCaption small title="Hardie siding" place="Cherry Hill, NJ" />
-              </PhotoPlaceholder>
-              <PhotoPlaceholder
-                bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
-              >
-                <ProjectCaption small title="Covered porch" place="Newtown, PA" />
-              </PhotoPlaceholder>
-              <PhotoPlaceholder
-                bg={STRIPES.bento}
-                style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea" }}
-              >
-                <ProjectCaption small title="Cedar deck repair" place="Bensalem, PA" />
-              </PhotoPlaceholder>
+                <PhotoPlaceholder
+                  bg={STRIPES.bento}
+                  src="/deck/4 deck/1.jpg"
+                  alt="Ipe hardwood deck & glass railing — Langhorne, PA"
+                  quality={90}
+                  sizes="(max-width: 980px) 100vw, 420px"
+                  style={{
+                    borderRadius: "6px",
+                    overflow: "hidden",
+                    border: "1px solid #e0e4ea",
+                    height: "100%",
+                  }}
+                >
+                  <ProjectCaption title="Ipe deck & glass rail" place="Langhorne, PA" />
+                </PhotoPlaceholder>
+              </Link>
+              <Link href="/decks" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
+                <PhotoPlaceholder
+                  bg={STRIPES.bento}
+                  src="/deck/5 deck/1.jpg"
+                  alt="Cedar deck build & seal — Newtown, PA"
+                  quality={90}
+                  sizes="(max-width: 980px) 100vw, 280px"
+                  style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea", height: "100%" }}
+                >
+                  <ProjectCaption small title="Cedar deck build & seal" place="Newtown, PA" />
+                </PhotoPlaceholder>
+              </Link>
+              <Link href="/siding" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
+                <PhotoPlaceholder
+                  bg={STRIPES.bento}
+                  src="/siding/4 siding/1.png"
+                  alt="Two-tone siding & stone accent — Langhorne, PA"
+                  quality={90}
+                  sizes="(max-width: 980px) 100vw, 280px"
+                  style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea", height: "100%" }}
+                >
+                  <ProjectCaption small title="Two-tone siding & stone" place="Langhorne, PA" />
+                </PhotoPlaceholder>
+              </Link>
+              <Link href="/windows" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
+                <PhotoPlaceholder
+                  bg={STRIPES.bento}
+                  src="/windows/3 window/1.png"
+                  alt="Steel entry door & sidelights — Newtown, PA"
+                  quality={90}
+                  sizes="(max-width: 980px) 100vw, 280px"
+                  style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea", height: "100%" }}
+                >
+                  <ProjectCaption small title="Steel entry door & sidelights" place="Newtown, PA" />
+                </PhotoPlaceholder>
+              </Link>
+              <Link href="/siding" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
+                <PhotoPlaceholder
+                  bg={STRIPES.bento}
+                  src="/siding/7 siding/1.png"
+                  alt="Insulated siding & trim — Newtown, PA"
+                  quality={90}
+                  sizes="(max-width: 980px) 100vw, 280px"
+                  style={{ borderRadius: "6px", overflow: "hidden", border: "1px solid #e0e4ea", height: "100%" }}
+                >
+                  <ProjectCaption small title="Insulated siding & trim" place="Newtown, PA" />
+                </PhotoPlaceholder>
+              </Link>
             </div>
           </section>
 

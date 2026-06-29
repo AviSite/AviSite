@@ -720,100 +720,95 @@ export const trexCompositeDeckPergola: ProjectData = {
   activeNav: "outdoor",
 
   seoTitle:
-    "Trex Composite Deck & Pergola in Levittown, PA — Project Story | AVI Exteriors",
+    "Gray Composite Deck & Vinyl Railing in Levittown, PA — Project Story | AVI Exteriors",
   seoDescription:
-    "See how AVI Exteriors built a low-maintenance Trex composite deck with a custom pergola in Levittown, PA — hidden fasteners, aluminum rail and a shaded sitting area. Photos, materials and the full story. Free deck estimates across Bucks County.",
+    "See how AVI Exteriors built a low-maintenance gray composite deck with white vinyl railing in Levittown, PA — raised off a fenced backyard with clean stairs. Photos, materials and the full story. Free deck estimates across Bucks County.",
   seoKeywords:
-    "Trex composite deck Levittown PA, composite decking Bucks County, pergola builder PA, Trex deck installer Levittown, composite deck with pergola Bucks County",
+    "composite deck Levittown PA, gray composite decking Bucks County, vinyl deck railing PA, composite deck builder Levittown, raised composite deck Bucks County",
   canonical:
     "https://aviexteriors.com/decks/projects/trex-composite-deck-pergola",
-  ogTitle: "Trex Composite Deck & Pergola · Levittown, PA | AVI Exteriors",
+  ogTitle: "Gray Composite Deck & Vinyl Railing · Levittown, PA | AVI Exteriors",
   ogDescription:
-    "A Levittown backyard transformed with a low-maintenance Trex composite deck and a custom shade pergola — see the build, materials and timeline.",
-  serviceType: "Composite Deck & Pergola Construction",
+    "A Levittown backyard finished with a low-maintenance gray composite deck and crisp white vinyl railing — see the build, materials and timeline.",
+  serviceType: "Composite Deck Construction",
   serviceDescription:
-    "Trex composite deck construction with hidden fasteners, aluminum railing and a custom pergola in Levittown and across Bucks County, PA.",
+    "Gray composite deck construction with white vinyl railing and stairs in Levittown and across Bucks County, PA.",
 
   hubLabel: "Decks & Outdoor Living",
   hubHref: "/decks",
-  breadcrumbName: "Trex Composite Deck & Pergola · Levittown",
+  breadcrumbName: "Gray Composite Deck & Vinyl Railing · Levittown",
 
   eyebrow: "Deck project",
   location: "Levittown, PA",
-  title: "A Trex composite deck and shade pergola that turned a bare Levittown yard into a room outdoors.",
+  title: "A gray composite deck and crisp white railing that gave a Levittown backyard a clean new floor.",
   heroSubhead:
-    "A flat, unused backyard became a low-maintenance outdoor living space — a Trex composite deck set with hidden fasteners, clean aluminum railing and a custom cedar-tone pergola throwing shade over the sitting area. No splinters, no annual staining, built by our own crew.",
-  tags: ["Composite", "Pergola", "Aluminum rail", "Hidden fasteners"],
-  heroPhotoLabel: "after — Trex composite deck & pergola",
-  heroStat: { num: "25-yr", numLabel: "Trex warranty", sub: "320 sqft", subLabel: "deck + pergola" },
+    "A raised composite deck in a low-sheen gray, framed by white vinyl railing and stepping down to the yard with clean stairs — set against a fresh wood privacy fence. Low-maintenance, splinter-free and built square by our own crew.",
+  tags: ["Composite", "Vinyl rail", "Raised deck", "Stairs"],
+  heroPhotoLabel: "after — gray composite deck & vinyl railing",
+  heroStat: { num: "25-yr", numLabel: "composite warranty", sub: "No staining", subLabel: "ever needed" },
 
   factsTitle: "Project at a glance",
   facts: [
     { label: "Location", value: "Levittown, PA 19055" },
-    { label: "Home type", value: "Single-story ranch" },
-    { label: "Scope", value: "Composite deck + custom pergola" },
-    { label: "Decking", value: "Trex Transcend, hidden fasteners" },
-    { label: "Railing", value: "Powder-coated aluminum" },
-    { label: "Size", value: "~320 sq ft deck" },
-    { label: "Timeline", value: "5 working days" },
+    { label: "Home type", value: "Single-story Levittowner" },
+    { label: "Scope", value: "Raised composite deck + railing + stairs" },
+    { label: "Decking", value: "Capped composite, gray" },
+    { label: "Railing", value: "White vinyl with square balusters" },
+    { label: "Backdrop", value: "New wood privacy fence" },
+    { label: "Timeline", value: "4 working days" },
     { label: "Crew", value: "AVI in-house — no subcontractors" },
   ],
 
   overviewEyebrow: "The project",
-  overviewTitle: "From bare grass to a shaded, low-maintenance outdoor room.",
+  overviewTitle: "From a tired surface to a clean, low-maintenance gray deck.",
   challengeTitle: "The challenge",
   challengeBody:
-    "The homeowners had a flat, unused backyard and a sliding door that opened onto nothing but grass. They wanted a real outdoor living space they could actually use — somewhere to sit and eat in the shade — but they were done with the wood-deck cycle of sanding and staining every couple of years.",
+    "The homeowners wanted a generous, usable deck off the back of the house that wouldn't turn into a weekend job every spring. They were done with graying, splintering wood and wanted a clean, modern color with bright railing — something that would read crisp against their new privacy fence and stay that way.",
   solutionTitle: "What we did",
   solutionBody:
-    "We poured proper footings below the frost line and framed a level, code-built substructure, then laid Trex Transcend composite boards set with hidden fasteners for a clean, screw-free surface. Powder-coated aluminum railing keeps sightlines open to the yard. Over the sitting area we built a custom cedar-tone pergola on structural posts, tied into the deck framing, to throw shade through the afternoon without blocking the breeze.",
+    "We poured frost-depth footings and framed a level, code-built substructure, then laid capped composite boards in a low-sheen gray with a contrasting border picture-framing the field. White vinyl railing with square balusters wraps the perimeter, and a clean run of stairs steps down to the patio. Everything is fastened tight and square so the long board runs stay straight across the whole deck.",
   resultTitle: "The result",
   resultBody:
-    "A backyard that finally gets used — a cool, shaded spot off the kitchen for meals and evenings out, with decking that won't splinter, rot or need staining and a 25-year Trex warranty behind it. Low-maintenance from here on out, and built to handle Bucks County seasons.",
+    "A large, low-maintenance deck that looks sharp against the fresh wood fence — gray composite that won't splinter, rot or need staining, framed by bright white railing that wipes clean. The homeowners got a usable outdoor floor with a 25-year composite warranty behind it and nothing to sand or seal each year.",
 
-  galleryEyebrow: "Before / after",
-  galleryTitle: "See the transformation.",
+  galleryEyebrow: "Project photos",
+  galleryTitle: "See the finished deck.",
   galleryIntro:
-    "Footings, framing, composite boards and the finished pergola — the same Levittown yard through each stage of the build.",
+    "Gray composite boards, white vinyl railing and a clean step down to the yard — the finished Levittown deck.",
   gallery: [
-    { label: "before — bare backyard", tag: "Before", caption: "Flat, unused grass with a sliding door opening onto nothing." },
-    { label: "during — footings & framing", tag: "During", caption: "Frost-depth footings and a level, code-built substructure going in." },
-    { label: "during — composite boards", tag: "During", caption: "Trex Transcend boards set with hidden fasteners for a clean surface." },
-    { label: "after — finished deck", tag: "After", caption: "Low-maintenance composite deck with open aluminum railing." },
-    { label: "detail — custom pergola", tag: "Detail", caption: "Cedar-tone pergola on structural posts shading the sitting area." },
-    { label: "after — outdoor living space", tag: "After", caption: "A shaded outdoor room off the kitchen, ready to use." },
+    { src: "/deck/1 deck/1.png", label: "after — gray composite deck & vinyl railing", tag: "After", caption: "Low-sheen gray composite picture-framed with a contrasting border, wrapped in crisp white vinyl railing against a new privacy fence." },
   ],
 
   materialsEyebrow: "Materials & scope",
   materialsTitle: "What went into this deck.",
   materialsIntro:
-    "Premium composite over a properly built structure — the framing you don't see is what keeps the surface you do see solid for decades.",
+    "Capped composite and low-maintenance vinyl over a properly built structure — the framing you don't see is what keeps the surface you do see solid for decades.",
   materials: [
-    { title: "Trex Transcend decking", body: "Capped composite boards that resist fading, staining and scratching — no sanding or staining, backed by a 25-year limited warranty." },
+    { title: "Gray capped composite", body: "Capped composite boards in a low-sheen gray that resist fading, staining and scratching — no sanding or staining, backed by a 25-year limited warranty." },
+    { title: "Picture-frame border", body: "A contrasting border board wrapping the field for a finished edge that hides board ends and frames the surface cleanly." },
+    { title: "White vinyl railing", body: "Vinyl railing with square balusters — bright, weather-proof and wipe-clean, with no rust and no repainting." },
     { title: "Code-built substructure", body: "Frost-depth concrete footings and a properly spanned, level frame — the part that makes a deck feel solid and last." },
-    { title: "Aluminum railing", body: "Powder-coated aluminum rail with slim balusters — open sightlines to the yard, no rust, no repainting." },
-    { title: "Custom shade pergola", body: "Structural-post pergola in a cedar tone, tied into the deck framing, sized to shade the sitting area without blocking the breeze." },
   ],
 
-  areaTitle: "Composite decks & pergolas in Levittown & Lower Bucks County",
+  areaTitle: "Composite decks in Levittown & Lower Bucks County",
   areaParagraphs: [
-    "Levittown's flat lots are made for outdoor living, but a plain wood deck means years of sanding and staining to keep it from graying and splintering. A capped composite deck like Trex ends that cycle entirely — it holds its color, resists scratches and stains, and stays splinter-free for bare feet. Add a pergola and you turn a hot, exposed deck into a shaded room you'll actually use through the summer.",
-    "AVI Exteriors is based in Levittown and builds composite decks and pergolas across Lower Bucks County and South Jersey — Levittown, Fairless Hills, Bristol, Bensalem, Langhorne and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your backyard's sitting empty, we'd be glad to take a look and give you an honest, fixed quote.",
+    "Levittown's flat lots are made for outdoor living, but a plain wood deck means years of sanding and staining to keep it from graying and splintering. A capped composite deck ends that cycle entirely — it holds its color, resists scratches and stains, and stays splinter-free for bare feet. Paired with low-maintenance vinyl railing, it's an outdoor floor you clean with a hose, not a sander.",
+    "AVI Exteriors is based in Levittown and builds composite decks across Lower Bucks County and South Jersey — Levittown, Fairless Hills, Bristol, Bensalem, Langhorne and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your backyard's sitting empty, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
     name: "Karen S.",
-    tag: "Composite Deck & Pergola · Levittown, PA",
+    tag: "Composite Deck · Levittown, PA",
     initials: "K",
     content:
-      "We use the deck every single evening now — the pergola makes such a difference in the afternoon sun. The Trex looks fantastic and we love that there's nothing to stain or sand. AVI's crew was meticulous and the framing is rock solid.",
+      "We use the deck every single evening now. The gray composite looks fantastic against the new fence and we love that there's nothing to stain or sand — just hose it off. AVI's crew was meticulous and the framing is rock solid.",
   },
 
   relatedTitle: "Explore the services behind this project",
   related: [
     { label: "Composite Decking", href: "/decks/composite-decking" },
-    { label: "Pergolas & Covered Decks", href: "/decks/pergolas-covered-decks" },
     { label: "Deck Railing Installation", href: "/decks/deck-railing-installation" },
+    { label: "Custom Deck Building", href: "/decks/custom-deck-building" },
     { label: "All Decks & Outdoor Living", href: "/decks" },
   ],
 
@@ -828,103 +823,99 @@ export const twoTierBackyardDeck: ProjectData = {
   activeNav: "outdoor",
 
   seoTitle:
-    "Two-Tier Backyard Deck in Yardley, PA — Project Story | AVI Exteriors",
+    "Composite Platform Deck & Wraparound Steps in Yardley, PA — Project Story | AVI Exteriors",
   seoDescription:
-    "See how AVI Exteriors built a multi-level deck with cable railing in Yardley, PA — separate dining and lounge tiers with wide stairs and open views. Photos, materials and the full story. Free deck estimates across Bucks County.",
+    "See how AVI Exteriors built a low composite platform deck with wraparound steps off a Yardley, PA sunroom — warm wood-tone boards over a fresh code-built frame. Photos, materials and the full story. Free deck estimates across Bucks County.",
   seoKeywords:
-    "two-tier deck Yardley PA, multi-level deck Bucks County, cable railing deck PA, multi level deck builder Yardley, backyard deck contractor Bucks County",
+    "composite deck Yardley PA, platform deck Bucks County, low deck builder PA, wraparound deck steps Yardley, composite decking contractor Bucks County",
   canonical: "https://aviexteriors.com/decks/projects/two-tier-backyard-deck",
-  ogTitle: "Two-Tier Backyard Deck · Yardley, PA | AVI Exteriors",
+  ogTitle: "Composite Platform Deck & Steps · Yardley, PA | AVI Exteriors",
   ogDescription:
-    "A sloped Yardley backyard turned into a two-level deck with cable railing — separate dining and lounge zones. See the build, materials and timeline.",
-  serviceType: "Multi-Level Deck Construction",
+    "A Yardley sunroom gets a low, warm wood-tone composite platform deck with wraparound steps onto the patio — see the framing, finish and timeline.",
+  serviceType: "Composite Platform Deck Construction",
   serviceDescription:
-    "Multi-level deck construction with cable railing, wide transition stairs and defined dining and lounge tiers in Yardley and across Bucks County, PA.",
+    "Low composite platform deck construction with wraparound corner steps over a code-built frame in Yardley and across Bucks County, PA.",
 
   hubLabel: "Decks & Outdoor Living",
   hubHref: "/decks",
-  breadcrumbName: "Two-Tier Backyard Deck · Yardley",
+  breadcrumbName: "Composite Platform Deck & Steps · Yardley",
 
   eyebrow: "Deck project",
   location: "Yardley, PA",
-  title: "A two-tier deck that turned a sloped Yardley backyard into two outdoor rooms.",
+  title: "A low composite platform deck and wraparound steps that opened a Yardley sunroom onto the patio.",
   heroSubhead:
-    "A backyard that fell away from the house became a designed, multi-level deck — an upper dining tier off the kitchen, wide stairs down to a lower lounge level, and slim cable railing that keeps the views wide open. Composite surface, built to code by our own crew.",
-  tags: ["Multi-level", "Cable rail", "Composite", "Custom stairs"],
-  heroPhotoLabel: "after — two-tier backyard deck",
-  heroStat: { num: "2 tiers", numLabel: "dining + lounge", sub: "6 days", subLabel: "start to finish" },
+    "A warm wood-tone composite platform deck built off the sunroom, sitting low and clean over a paver patio with wide steps wrapping the front corner. Picture-framed boards, a freshly engineered frame underneath, and no annual staining — built by our own crew.",
+  tags: ["Composite", "Platform deck", "Wrap steps", "Picture-framed"],
+  heroPhotoLabel: "after — composite platform deck & steps",
+  heroStat: { num: "Low & wide", numLabel: "patio-level deck", sub: "No staining", subLabel: "ever needed" },
 
   factsTitle: "Project at a glance",
   facts: [
     { label: "Location", value: "Yardley, PA 19067" },
-    { label: "Home type", value: "Two-story colonial on a slope" },
-    { label: "Scope", value: "Two-level deck + transition stairs" },
-    { label: "Decking", value: "Capped composite, two tones" },
-    { label: "Railing", value: "Stainless cable rail, metal posts" },
-    { label: "Levels", value: "Upper dining + lower lounge" },
-    { label: "Timeline", value: "6 working days" },
+    { label: "Home type", value: "Single-story with sunroom" },
+    { label: "Scope", value: "Low platform deck + wraparound steps" },
+    { label: "Decking", value: "Warm wood-tone capped composite" },
+    { label: "Edge", value: "Picture-framed border" },
+    { label: "Steps", value: "Wide wraparound corner steps" },
+    { label: "Timeline", value: "4 working days" },
     { label: "Crew", value: "AVI in-house — no subcontractors" },
   ],
 
   overviewEyebrow: "The project",
-  overviewTitle: "From an awkward slope to two usable, defined outdoor rooms.",
+  overviewTitle: "From a step-down off the sunroom to a clean, patio-level deck.",
   challengeTitle: "The challenge",
   challengeBody:
-    "The backyard dropped away steeply from the kitchen door, leaving a stretch of unusable slope and a long step down to the grass. The homeowners wanted distinct spaces — somewhere to eat right off the kitchen and a separate spot to relax lower down — without a wall of railing blocking the view across the yard.",
+    "The sunroom opened onto an old paver patio with an awkward drop and nowhere comfortable to step out and stand. The homeowners wanted a low, generous deck that tied the sunroom to the patio and yard — warm-looking, easy underfoot, and without the upkeep of a wood deck going gray every season.",
   solutionTitle: "What we did",
   solutionBody:
-    "We worked with the grade instead of against it, framing an upper tier level with the kitchen door for dining and a lower tier for lounging, joined by a wide, gentle run of stairs that doubles as casual seating. Capped composite decking in two complementary tones separates the levels visually. Stainless cable railing on slim metal posts keeps the whole thing feeling open, so the deck reads as part of the yard rather than a barrier across it.",
+    "We tore out the old surface, set frost-depth footings and framed a fresh, level, code-built platform low to the ground off the sunroom. On top we laid warm wood-tone capped composite, picture-framed with a border board so every edge reads finished. Wide steps wrap the front corner down onto the paver patio, making the deck easy to enter from two sides and giving the whole thing a designed, grounded look.",
   resultTitle: "The result",
   resultBody:
-    "Two genuinely different outdoor rooms on what used to be wasted slope — a dining level that flows from the kitchen and a lounge level that feels tucked into the yard. The cable railing keeps sightlines wide open, the composite never needs staining, and the whole structure is engineered and permitted to handle Bucks County weather and gatherings alike.",
+    "A low, inviting platform deck that connects the sunroom, patio and yard into one usable space — warm wood-tone composite that won't splinter or need staining, clean wraparound steps, and a properly engineered frame underneath. A simple footprint, executed crisp and square, that the family uses every day.",
 
   galleryEyebrow: "Before / after",
-  galleryTitle: "See the transformation.",
+  galleryTitle: "See the build.",
   galleryIntro:
-    "Working the slope, framing two tiers, cable railing and the finished levels — the same Yardley yard through each stage.",
+    "The fresh code-built frame and the finished warm composite platform with wraparound steps — the same Yardley sunroom deck through the build.",
   gallery: [
-    { label: "before — sloped, unused yard", tag: "Before", caption: "A steep drop from the kitchen door with no usable outdoor space." },
-    { label: "during — multi-level framing", tag: "During", caption: "Two tiers framed into the grade with frost-depth footings." },
-    { label: "during — cable rail install", tag: "During", caption: "Slim metal posts and stainless cable run going in for open views." },
-    { label: "after — upper dining tier", tag: "After", caption: "A dining level flush with the kitchen door, ready for the table." },
-    { label: "detail — transition stairs", tag: "Detail", caption: "Wide, gentle stairs that double as casual seating between levels." },
-    { label: "after — lower lounge tier", tag: "After", caption: "A separate lounge level tucked lower into the yard." },
+    { src: "/deck/2 deck/1.jpg", label: "after — composite platform deck & steps", tag: "After", caption: "Warm wood-tone composite, picture-framed, with wide steps wrapping the front corner onto the paver patio." },
+    { src: "/deck/2 deck/2.jpg", label: "during — code-built platform frame", tag: "During", caption: "Frost-depth footings and a level, properly spanned frame going in before the composite boards." },
   ],
 
   materialsEyebrow: "Materials & scope",
   materialsTitle: "What went into this deck.",
   materialsIntro:
-    "Capped composite and cable rail over a multi-level structure engineered for the grade — defined spaces, open views, built to last.",
+    "Warm capped composite over a freshly engineered low frame — the structure you don't see is what keeps the surface you do see solid and square.",
   materials: [
-    { title: "Two-tone capped composite", body: "Fade- and stain-resistant composite boards in two complementary tones to visually separate the dining and lounge tiers — no staining, ever." },
-    { title: "Multi-level structure", body: "Frost-depth footings and two independently framed, code-built tiers tied together with a wide transition stair." },
-    { title: "Stainless cable railing", body: "Tensioned stainless cable on slim metal posts — code-compliant safety with nearly invisible sightlines across the yard." },
-    { title: "Wide transition stairs", body: "A generous run of stairs between levels, built deep enough to double as casual overflow seating." },
+    { title: "Wood-tone capped composite", body: "Fade- and stain-resistant composite boards in a warm wood tone — the look of timber with none of the sanding or staining, no staining ever." },
+    { title: "Picture-frame border", body: "A border board wrapping the field so every edge and board end reads clean and finished, not cut-off." },
+    { title: "Wraparound corner steps", body: "Wide steps wrapping the front corner down to the paver patio, giving easy access from two sides and a grounded, designed look." },
+    { title: "Code-built low frame", body: "Frost-depth footings and a properly spanned, level frame built low to the ground — the part that makes a platform deck feel solid and last." },
   ],
 
-  areaTitle: "Multi-level decks in Yardley & Lower Bucks County",
+  areaTitle: "Composite platform decks in Yardley & Lower Bucks County",
   areaParagraphs: [
-    "A lot of Yardley and Bucks County lots slope away from the house, which is exactly where a multi-level deck shines — instead of fighting the grade with one big platform and a long staircase, you step the deck down with it and get distinct, usable zones along the way. Cable railing keeps those open hillside and yard views you bought the lot for, where traditional balusters would wall them off.",
-    "AVI Exteriors is based in Levittown and builds multi-level and custom decks across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, New Hope and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your backyard slopes, we'd be glad to take a look and give you an honest, fixed quote.",
+    "Not every deck needs to be tall or tiered — a lot of Yardley and Bucks County homes just need a clean, low platform that ties a sunroom or back door to the patio and yard. Built low and picture-framed in capped composite, it reads as a finished outdoor floor rather than a raised structure, and it skips the gray-and-splinter cycle of a wood deck entirely.",
+    "AVI Exteriors is based in Levittown and builds composite and platform decks across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, New Hope and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your back door opens onto nothing comfortable, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
     name: "Michael D.",
-    tag: "Two-Tier Deck · Yardley, PA",
+    tag: "Composite Platform Deck · Yardley, PA",
     initials: "M",
     content:
-      "Our backyard was basically a hill we couldn't use. AVI designed two levels that fit the slope perfectly — we eat up top and relax down below. The cable railing keeps the view wide open. Genuinely impressed with how solid the whole thing feels.",
+      "The step out of our sunroom was always awkward. AVI built a low composite deck with wraparound steps that connects everything — sunroom, patio, yard — and it looks great. Warm wood color, nothing to stain, and the whole thing feels rock solid underfoot.",
   },
 
   relatedTitle: "Explore the services behind this project",
   related: [
     { label: "Custom Deck Building", href: "/decks/custom-deck-building" },
-    { label: "Deck Railing Installation", href: "/decks/deck-railing-installation" },
     { label: "Composite Decking", href: "/decks/composite-decking" },
+    { label: "Deck Railing Installation", href: "/decks/deck-railing-installation" },
     { label: "All Decks & Outdoor Living", href: "/decks" },
   ],
 
-  formTitle: "Got a sloped yard you want to use?",
+  formTitle: "Want a clean platform deck like this?",
   formSubhead:
     "Tell us a little about your yard and we'll schedule a free, no-pressure on-site visit and an itemized, fixed quote.",
 };
@@ -935,103 +926,101 @@ export const cedarDeckCafeLighting: ProjectData = {
   activeNav: "outdoor",
 
   seoTitle:
-    "Cedar Deck & Café Lighting in Newtown, PA — Project Story | AVI Exteriors",
+    "Cedar Deck Build & Seal in Newtown, PA — Project Story | AVI Exteriors",
   seoDescription:
-    "See how AVI Exteriors built a natural cedar hardwood deck with integrated café lighting in Newtown, PA — warm wood, recessed step lights and a string-lit canopy. Photos, materials and the full story. Free deck estimates across Bucks County.",
+    "See how AVI Exteriors built and sealed a natural cedar deck with white railing and a fresh staircase in Newtown, PA — warm, rich grain brought back from gray. Photos, materials and the full story. Free deck estimates across Bucks County.",
   seoKeywords:
-    "cedar deck Newtown PA, hardwood deck Bucks County, deck lighting installer PA, cedar decking Newtown, deck cafe lighting Bucks County",
+    "cedar deck Newtown PA, deck staining and sealing Bucks County, cedar decking installer PA, deck stain Newtown, wood deck refinishing Bucks County",
   canonical: "https://aviexteriors.com/decks/projects/cedar-deck-cafe-lighting",
-  ogTitle: "Cedar Deck & Café Lighting · Newtown, PA | AVI Exteriors",
+  ogTitle: "Cedar Deck Build & Seal · Newtown, PA | AVI Exteriors",
   ogDescription:
-    "A warm cedar hardwood deck in Newtown finished with café string lights and recessed step lighting — see the build, materials and timeline.",
-  serviceType: "Cedar Hardwood Deck Construction",
+    "A natural cedar deck in Newtown brought back from gray with a rich penetrating seal — white railing, fresh stairs and warm grain. See the work and timeline.",
+  serviceType: "Cedar Deck Construction & Sealing",
   serviceDescription:
-    "Natural cedar hardwood deck construction with integrated café lighting, recessed step lights and a sealed finish in Newtown and across Bucks County, PA.",
+    "Natural cedar deck construction with white railing, a sealed staircase and a rich penetrating finish in Newtown and across Bucks County, PA.",
 
   hubLabel: "Decks & Outdoor Living",
   hubHref: "/decks",
-  breadcrumbName: "Cedar Deck & Café Lighting · Newtown",
+  breadcrumbName: "Cedar Deck Build & Seal · Newtown",
 
   eyebrow: "Deck project",
   location: "Newtown, PA",
-  title: "A warm cedar deck and café lighting that gave a Newtown backyard a second shift.",
+  title: "A cedar deck brought back from gray with a rich seal — warm grain, white railing and fresh stairs.",
   heroSubhead:
-    "Real cedar hardwood with the grain and warmth composite can't fake — finished with recessed step lights and a canopy of café string lights so the deck stays just as inviting after dark. Sealed, lit and built by our own crew.",
-  tags: ["Hardwood", "Cedar", "Lighting", "Sealed finish"],
-  heroPhotoLabel: "after — cedar deck with café lighting",
-  heroStat: { num: "Real cedar", numLabel: "natural grain", sub: "Lit", subLabel: "for night use" },
+    "Real cedar with the grain and warmth composite can't fake — sanded, cleaned and sealed with a penetrating finish that pulls the wood from weathered gray back to a deep, rich tone. Crisp white railing, a refinished staircase and a coat built to shed Pennsylvania weather, by our own crew.",
+  tags: ["Cedar", "Stain & seal", "White rail", "Stairs"],
+  heroPhotoLabel: "after — sealed cedar deck",
+  heroStat: { num: "Gray → rich", numLabel: "cedar restored", sub: "Sealed", subLabel: "for PA weather" },
 
   factsTitle: "Project at a glance",
   facts: [
     { label: "Location", value: "Newtown, PA 18940" },
-    { label: "Home type", value: "Two-story farmhouse" },
-    { label: "Scope", value: "Cedar deck + integrated lighting" },
-    { label: "Decking", value: "Western red cedar, sealed" },
-    { label: "Lighting", value: "Café string lights + recessed step lights" },
-    { label: "Railing", value: "Cedar rail with black balusters" },
-    { label: "Timeline", value: "5 working days" },
+    { label: "Home type", value: "Two-story on a wooded lot" },
+    { label: "Scope", value: "Cedar deck + staircase, sealed" },
+    { label: "Decking", value: "Western red cedar" },
+    { label: "Finish", value: "Penetrating rich-tone seal" },
+    { label: "Railing", value: "White rail with square balusters" },
+    { label: "Timeline", value: "4 working days" },
     { label: "Crew", value: "AVI in-house — no subcontractors" },
   ],
 
   overviewEyebrow: "The project",
-  overviewTitle: "From a plain platform to a warm, evening-ready deck.",
+  overviewTitle: "From weathered gray cedar to deep, sealed warmth.",
   challengeTitle: "The challenge",
   challengeBody:
-    "The homeowners specifically wanted real wood — the look and feel of natural cedar over composite — and they wanted to keep using the deck after sunset without harsh floodlights. The old deck was sound but bare, unlit and gray, and went unused the moment the light dropped.",
+    "The homeowners had real cedar — exactly the wood they wanted — but it had gone flat and gray, and the staircase down to the yard was dull and weathered with it. They didn't want to lose the natural wood and switch to composite; they wanted the grain and warmth brought back and protected so it would last.",
   solutionTitle: "What we did",
   solutionBody:
-    "We built the deck in western red cedar, selecting and laying boards for grain and color, then sealed it with a penetrating finish that lets the wood breathe and holds its warm tone. We integrated low-voltage recessed lights into the stair risers for safe footing and ran a canopy of café-style string lights on slim posts over the sitting area. A cedar railing with black metal balusters frames it and ties the lighting posts in cleanly.",
+    "We washed and sanded the cedar deck and stairs back to clean wood, then sealed everything with a penetrating, breathable finish in a rich tone that soaks into the grain rather than sitting on top — so it won't peel or flake the way film finishes do. The white railing was cleaned and brightened to frame the warm boards, and the staircase got the same treatment so the whole run reads as one finished piece.",
   resultTitle: "The result",
   resultBody:
-    "A deck with genuine wood warmth that now works two shifts — bright and natural by day, softly lit and inviting at night. The recessed step lights make the stairs safe after dark, the café canopy sets the mood, and a maintenance plan keeps the cedar looking rich. The family's outdoor time effectively doubled.",
+    "Cedar pulled all the way back from gray to a deep, glowing tone, with the grain showing through and the white railing crisp against it. The penetrating seal protects the wood and sheds water, on a simple refresh schedule, and the refinished staircase ties the deck cleanly down to the yard. Real wood, looking its best and built to stay that way.",
 
   galleryEyebrow: "Before / after",
   galleryTitle: "See the transformation.",
   galleryIntro:
-    "Cedar selection, framing, sealing and the lighting install — the same Newtown deck through each stage of the build.",
+    "Weathered gray cedar pulled back to a rich, sealed tone — the same Newtown deck and staircase, before and after.",
   gallery: [
-    { label: "before — bare, gray deck", tag: "Before", caption: "A sound but unlit, weathered platform that went unused after dark." },
-    { label: "during — cedar boards laid", tag: "During", caption: "Western red cedar boards selected and laid for grain and color." },
-    { label: "during — lighting wired in", tag: "During", caption: "Low-voltage step lights and café-light posts wired before finish." },
-    { label: "after — sealed cedar by day", tag: "After", caption: "Warm, sealed cedar with a cedar rail and black metal balusters." },
-    { label: "detail — recessed step lights", tag: "Detail", caption: "Recessed riser lights for safe footing on the stairs after dark." },
-    { label: "after — café lighting at night", tag: "After", caption: "A canopy of café string lights turning the deck into an evening space." },
+    { src: "/deck/5 deck/1.jpg", label: "after — sealed cedar deck", tag: "After", caption: "Cedar sealed to a deep, rich tone with the grain glowing through, framed by crisp white railing." },
+    { src: "/deck/5 deck/3.jpg", label: "after — sealed cedar staircase", tag: "After", caption: "The staircase refinished to match — warm, rich treads down to the yard." },
+    { src: "/deck/5 deck/2.jpg", label: "before — weathered gray deck", tag: "Before", caption: "Flat, weathered gray cedar that had lost its warmth and grain." },
+    { src: "/deck/5 deck/4.jpg", label: "before — weathered staircase", tag: "Before", caption: "The dull, gray staircase before sanding, cleaning and sealing." },
   ],
 
   materialsEyebrow: "Materials & scope",
   materialsTitle: "What went into this deck.",
   materialsIntro:
-    "Hand-selected cedar, a breathable seal and integrated low-voltage lighting — real wood warmth built to be used day and night.",
+    "Real cedar, sanded clean and protected with a breathable penetrating seal — natural wood warmth brought back and built to last.",
   materials: [
-    { title: "Western red cedar", body: "Naturally rot- and insect-resistant cedar, boards selected for grain and color for the warmth and feel only real wood gives." },
-    { title: "Penetrating seal finish", body: "A breathable, penetrating finish that protects the cedar and holds its warm tone, refreshed on a simple maintenance schedule." },
-    { title: "Café & step lighting", body: "Low-voltage café string lights on slim posts plus recessed riser lights — ambient glow over the seating and safe footing on the stairs." },
-    { title: "Cedar railing", body: "Matching cedar rail with black metal balusters that frames the deck and integrates the lighting posts cleanly." },
+    { title: "Western red cedar", body: "Naturally rot- and insect-resistant cedar with the warmth, grain and softness underfoot that only real wood gives." },
+    { title: "Penetrating rich-tone seal", body: "A breathable finish that soaks into the grain and holds a deep, warm tone — it won't peel or flake like a film finish, and refreshes on a simple schedule." },
+    { title: "Sand & clean prep", body: "The deck and stairs washed and sanded back to clean wood before sealing — the prep that makes the finish bite and last." },
+    { title: "Brightened white railing", body: "The white railing cleaned and brightened to frame the warm cedar with crisp, square balusters." },
   ],
 
-  areaTitle: "Cedar & hardwood decks in Newtown & Lower Bucks County",
+  areaTitle: "Cedar decks & deck sealing in Newtown & Lower Bucks County",
   areaParagraphs: [
-    "Plenty of Newtown and Bucks County homeowners still want a real wood deck — and cedar delivers a warmth, grain and softness underfoot that composite just imitates. The trade-off is maintenance, which is why we seal it properly and set you up with a simple refresh schedule. Pair it with integrated low-voltage lighting and the deck stops being a daytime-only space; café lights and recessed step lighting let it carry right through the evening.",
-    "AVI Exteriors is based in Levittown and builds cedar and hardwood decks across Lower Bucks County and South Jersey — Newtown, Yardley, Washington Crossing, Richboro, New Hope and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty. If you want real wood done right, we'd be glad to take a look and give you an honest, fixed quote.",
+    "Plenty of Newtown and Bucks County homeowners still want a real wood deck — and cedar delivers a warmth, grain and softness underfoot that composite just imitates. The trade-off is upkeep: left alone, cedar goes gray and flat. The fix isn't replacement, it's proper prep and a penetrating seal that pulls the wood back to a rich tone and protects it through the freeze-thaw seasons.",
+    "AVI Exteriors is based in Levittown and builds, stains and seals cedar and hardwood decks across Lower Bucks County and South Jersey — Newtown, Yardley, Washington Crossing, Richboro, New Hope and beyond. Every job is run by our own crews with a written workmanship warranty. If your cedar's gone gray, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
     name: "Laura B.",
-    tag: "Cedar Deck & Lighting · Newtown, PA",
+    tag: "Cedar Deck & Seal · Newtown, PA",
     initials: "L",
     content:
-      "We didn't want composite — we wanted real cedar, and AVI delivered exactly that. It smells and feels amazing. The café lights and the little step lights completely changed how we use it at night. Worth every penny.",
+      "We didn't want to give up our cedar for composite — we just wanted it to look good again. AVI sanded it down and sealed it and the color is unreal, deep and warm, grain showing through. The stairs match perfectly now. Worth every penny.",
   },
 
   relatedTitle: "Explore the services behind this project",
   related: [
-    { label: "Custom Deck Building", href: "/decks/custom-deck-building" },
     { label: "Deck Staining & Sealing", href: "/decks/deck-staining-sealing" },
+    { label: "Custom Deck Building", href: "/decks/custom-deck-building" },
     { label: "Deck Railing Installation", href: "/decks/deck-railing-installation" },
     { label: "All Decks & Outdoor Living", href: "/decks" },
   ],
 
-  formTitle: "Want a real cedar deck like this?",
+  formTitle: "Want your cedar deck brought back like this?",
   formSubhead:
     "Tell us a little about your yard and we'll schedule a free, no-pressure on-site visit and an itemized, fixed quote.",
 };
@@ -1042,103 +1031,100 @@ export const poolsideDeckResurface: ProjectData = {
   activeNav: "outdoor",
 
   seoTitle:
-    "Poolside Deck Resurface in Langhorne, PA — Project Story | AVI Exteriors",
+    "Ipe Hardwood Deck & Glass Railing in Langhorne, PA — Project Story | AVI Exteriors",
   seoDescription:
-    "See how AVI Exteriors resurfaced a poolside deck in Langhorne, PA — sound frame kept, new slip-resistant composite boards and railing for a fraction of a full rebuild. Photos, materials and the full story. Free deck estimates across Bucks County.",
+    "See how AVI Exteriors built an elevated ipe hardwood deck with frameless glass railing in Langhorne, PA — rich dark wood, open views and a modern black exterior. Photos, materials and the full story. Free deck estimates across Bucks County.",
   seoKeywords:
-    "deck resurface Langhorne PA, pool deck composite Bucks County, deck resurfacing installer PA, poolside deck Langhorne, composite deck resurface Bucks County",
+    "ipe deck Langhorne PA, hardwood deck Bucks County, glass railing deck PA, ipe decking installer Langhorne, modern deck builder Bucks County",
   canonical: "https://aviexteriors.com/decks/projects/poolside-deck-resurface",
-  ogTitle: "Poolside Deck Resurface · Langhorne, PA | AVI Exteriors",
+  ogTitle: "Ipe Hardwood Deck & Glass Railing · Langhorne, PA | AVI Exteriors",
   ogDescription:
-    "A tired pool deck in Langhorne resurfaced in slip-resistant composite over a sound frame — see the build, materials and timeline.",
-  serviceType: "Deck Resurfacing",
+    "An elevated ipe hardwood deck in Langhorne with frameless glass railing and open wooded views — see the build, materials and timeline.",
+  serviceType: "Ipe Hardwood Deck Construction",
   serviceDescription:
-    "Pool-deck resurfacing with slip-resistant composite boards and new railing over an inspected, sound substructure in Langhorne and across Bucks County, PA.",
+    "Elevated ipe hardwood deck construction with glass railing and a sealed rich finish in Langhorne and across Bucks County, PA.",
 
   hubLabel: "Decks & Outdoor Living",
   hubHref: "/decks",
-  breadcrumbName: "Poolside Deck Resurface · Langhorne",
+  breadcrumbName: "Ipe Hardwood Deck & Glass Railing · Langhorne",
 
   eyebrow: "Deck project",
   location: "Langhorne, PA",
-  title: "A poolside resurface that gave a Langhorne deck a new life without a full rebuild.",
+  title: "An ipe hardwood deck and glass railing that wrapped a modern Langhorne home in rich, dark wood.",
   heroSubhead:
-    "The frame was solid — the surface wasn't. We pulled the splintering wood boards, inspected and reinforced the substructure, and re-decked the whole pool surround in slip-resistant composite with fresh railing. New deck feel, sensible cost, done by our own crew.",
-  tags: ["Resurface", "Composite", "Slip-resistant", "Pool deck"],
-  heroPhotoLabel: "after — poolside composite resurface",
-  heroStat: { num: "Frame kept", numLabel: "surface renewed", sub: "3 days", subLabel: "start to finish" },
+    "Dense, rich ipe hardwood running the length of a black contemporary home, with frameless glass railing keeping the wooded views completely open. Dense tropical hardwood that ages like furniture, a sealed deep tone and a clean modern line — built by our own crew.",
+  tags: ["Hardwood", "Ipe", "Glass rail", "Elevated"],
+  heroPhotoLabel: "after — ipe hardwood deck & glass railing",
+  heroStat: { num: "Ipe", numLabel: "tropical hardwood", sub: "Glass rail", subLabel: "open views" },
 
   factsTitle: "Project at a glance",
   facts: [
     { label: "Location", value: "Langhorne, PA 19047" },
-    { label: "Home type", value: "Two-story with in-ground pool" },
-    { label: "Scope", value: "Resurface + new railing, frame kept" },
-    { label: "Decking", value: "Slip-resistant capped composite" },
-    { label: "Railing", value: "Aluminum, pool-code height" },
-    { label: "Substructure", value: "Inspected, reinforced as needed" },
-    { label: "Timeline", value: "3 working days" },
+    { label: "Home type", value: "Modern two-story, black exterior" },
+    { label: "Scope", value: "Elevated hardwood deck + glass rail" },
+    { label: "Decking", value: "Ipe tropical hardwood, sealed" },
+    { label: "Railing", value: "Frameless glass, black posts" },
+    { label: "Setting", value: "Wooded, elevated run" },
+    { label: "Timeline", value: "6 working days" },
     { label: "Crew", value: "AVI in-house — no subcontractors" },
   ],
 
   overviewEyebrow: "The project",
-  overviewTitle: "From splintering boards to a safe, slip-resistant pool surround.",
+  overviewTitle: "From a flat back wall to a rich, modern hardwood run.",
   challengeTitle: "The challenge",
   challengeBody:
-    "The pool deck's wood boards had gone gray, splintered and grown slick where they'd worn — a real hazard for bare wet feet — but the underlying structure was still sound. The homeowners didn't want to pay to tear out and rebuild a frame that didn't need replacing; they wanted the surface and railing made safe and new.",
+    "A sleek black contemporary home backing onto woods needed an outdoor space that matched its lines — nothing busy, nothing that walled off the trees. The homeowners wanted a premium, natural material with real depth and a railing that all but disappeared so the wooded view stayed front and center.",
   solutionTitle: "What we did",
   solutionBody:
-    "We removed all the old decking and gave the substructure a full inspection — checking joists, ledger and footings, replacing the few pieces that showed wear and adding hardware to bring connections up to current code. Then we re-decked the entire pool surround in slip-resistant capped composite, chosen for traction and bare-foot comfort, and installed new aluminum railing at pool-code height. Reusing the sound frame kept the cost well below a full rebuild.",
+    "We framed an elevated, code-built deck running the length of the back of the house and decked it in ipe — a dense tropical hardwood that's naturally rot- and insect-resistant and ages beautifully. The boards were laid tight and sealed to a deep, rich tone that plays off the black cladding and glass. For the railing we used frameless glass panels on slim black posts, so the barrier is there for safety but the wooded views read uninterrupted.",
   resultTitle: "The result",
   resultBody:
-    "A pool deck that's safe and looks brand new — slip-resistant underfoot, splinter-free, and finished with code-height railing — at a fraction of what a tear-down-and-rebuild would have run. The structure was verified sound and reinforced where needed, so the new surface is sitting on a frame that's good for years.",
+    "A long, low-glare run of rich ipe that looks like it grew out of the architecture — warm, dense hardwood against black walls, with frameless glass keeping the trees in full view from every angle. Built elevated and solid, sealed for the seasons, and finished to the standard a contemporary home like this asks for.",
 
-  galleryEyebrow: "Before / after",
-  galleryTitle: "See the transformation.",
+  galleryEyebrow: "Project photos",
+  galleryTitle: "See the finished deck.",
   galleryIntro:
-    "Old boards out, structure verified, new composite and railing in — the same Langhorne pool deck through each stage.",
+    "Rich ipe hardwood and frameless glass railing along an elevated, wooded run — the finished Langhorne deck.",
   gallery: [
-    { label: "before — splintering wood deck", tag: "Before", caption: "Gray, slick, splintering boards around the pool — a bare-foot hazard." },
-    { label: "during — boards removed", tag: "During", caption: "All decking pulled to expose and inspect the substructure." },
-    { label: "during — frame inspected", tag: "During", caption: "Joists, ledger and footings checked, reinforced and brought to code." },
-    { label: "after — composite surround", tag: "After", caption: "Slip-resistant capped composite re-decking the full pool surround." },
-    { label: "detail — slip-resistant surface", tag: "Detail", caption: "Traction-focused boards chosen for safe, comfortable wet feet." },
-    { label: "after — new pool-code railing", tag: "After", caption: "Fresh aluminum railing at pool-code height frames the deck." },
+    { src: "/deck/4 deck/1.jpg", label: "after — ipe hardwood deck & glass railing", tag: "After", caption: "Rich ipe running the length of the black contemporary home, with frameless glass railing keeping the wooded views open." },
+    { src: "/deck/4 deck/2.jpg", label: "after — elevated hardwood run", tag: "After", caption: "The elevated deck stretching along the back of the house, glass railing on slim black posts." },
+    { src: "/deck/4 deck/3.jpg", label: "detail — sealed ipe & glass", tag: "Detail", caption: "Dense, sealed ipe boards laid tight against frameless glass — deep tone, clean modern line." },
   ],
 
   materialsEyebrow: "Materials & scope",
-  materialsTitle: "What went into this resurface.",
+  materialsTitle: "What went into this deck.",
   materialsIntro:
-    "A verified structure plus a slip-resistant new surface — the smart middle path between living with a tired deck and a full rebuild.",
+    "Dense tropical hardwood and frameless glass over an elevated, code-built frame — a premium surface and a view-first railing, built to last.",
   materials: [
-    { title: "Slip-resistant composite", body: "Capped composite chosen specifically for traction and bare-foot comfort around a pool — splinter-free, fade- and stain-resistant, no staining." },
-    { title: "Structural inspection", body: "Full check of joists, ledger, hardware and footings with worn pieces replaced and connections reinforced to current code before re-decking." },
-    { title: "Pool-code aluminum railing", body: "New powder-coated aluminum railing set at the correct pool-barrier height — rust-free and code-compliant." },
-    { title: "Frame reuse", body: "Keeping the sound substructure rather than demolishing it — the same safe result for well below the cost of a full rebuild." },
+    { title: "Ipe tropical hardwood", body: "One of the densest, most durable decking woods there is — naturally rot- and insect-resistant, ages like furniture, and sealed to a deep, rich tone." },
+    { title: "Frameless glass railing", body: "Tempered glass panels on slim black posts — code-compliant safety with an almost invisible barrier that keeps the wooded views wide open." },
+    { title: "Elevated code-built frame", body: "A properly engineered, frost-depth-footed elevated structure running the length of the house — solid underfoot and built to carry the span." },
+    { title: "Penetrating hardwood seal", body: "A finish matched to dense hardwood that holds the rich tone and protects the boards through Pennsylvania's freeze-thaw seasons." },
   ],
 
-  areaTitle: "Deck resurfacing in Langhorne & Lower Bucks County",
+  areaTitle: "Ipe & hardwood decks in Langhorne & Lower Bucks County",
   areaParagraphs: [
-    "Not every tired deck needs a tear-down. When the framing is still sound — and on a lot of Bucks County pool decks it is — resurfacing gets you a brand-new, safe surface for a fraction of a full rebuild. The key is an honest structural inspection first: we check the joists, ledger and footings, reinforce what's needed, and only then re-deck in slip-resistant composite that's genuinely safer for wet, bare feet than worn wood.",
-    "AVI Exteriors is based in Levittown and resurfaces decks across Lower Bucks County and South Jersey — Langhorne, Levittown, Newtown, Feasterville, Bensalem and beyond. We'll tell you straight whether your frame can be reused or not, and every job is permitted and built by our own crews with a written workmanship warranty. If your deck boards are past it, we'd be glad to take a look and give you an honest, fixed quote.",
+    "For a modern home, the deck material does a lot of the design work — and ipe is about as good as it gets: a dense tropical hardwood that's harder and longer-lived than most decking, with a deep grain that pairs perfectly with black cladding and glass. Frameless glass railing finishes the look, holding the line on safety while keeping wooded or open views completely clear.",
+    "AVI Exteriors is based in Levittown and builds hardwood and contemporary decks across Lower Bucks County and South Jersey — Langhorne, Newtown, Yardley, Bensalem, Feasterville and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty. If you want a premium hardwood deck and a view-first railing, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
     name: "Greg P.",
-    tag: "Pool Deck Resurface · Langhorne, PA",
+    tag: "Ipe Deck & Glass Rail · Langhorne, PA",
     initials: "G",
     content:
-      "Another company wanted to rip the whole thing out. AVI checked the frame, said it was solid, reinforced a few spots and re-decked it in composite — saved us a fortune. No more splinters around the pool and the kids can run on it. Honest people.",
+      "The ipe is stunning — deep, rich, and it matches the house perfectly. The glass railing was exactly what we wanted; you barely see it and the trees are right there. AVI's crew clearly knew how to work hardwood. Feels solid as anything.",
   },
 
   relatedTitle: "Explore the services behind this project",
   related: [
-    { label: "Deck Repair & Restoration", href: "/decks/deck-repair-restoration" },
-    { label: "Composite Decking", href: "/decks/composite-decking" },
+    { label: "Custom Deck Building", href: "/decks/custom-deck-building" },
     { label: "Deck Railing Installation", href: "/decks/deck-railing-installation" },
+    { label: "Deck Staining & Sealing", href: "/decks/deck-staining-sealing" },
     { label: "All Decks & Outdoor Living", href: "/decks" },
   ],
 
-  formTitle: "Tired deck boards but a solid frame?",
+  formTitle: "Want a hardwood deck like this?",
   formSubhead:
     "Tell us a little about your deck and we'll schedule a free, no-pressure on-site visit and an itemized, fixed quote.",
 };
@@ -1149,41 +1135,41 @@ export const coveredPorchDeckCombo: ProjectData = {
   activeNav: "outdoor",
 
   seoTitle:
-    "Covered Porch & Deck Combo in Bristol, PA — Project Story | AVI Exteriors",
+    "Covered Porch & Open Deck in Bristol, PA — Project Story | AVI Exteriors",
   seoDescription:
-    "See how AVI Exteriors built a covered pavilion and open composite deck combo in Bristol, PA — a roofed, rain-or-shine area plus open deck for sun. Photos, materials and the full story. Free deck estimates across Bucks County.",
+    "See how AVI Exteriors built a covered porch roof over an open pressure-treated wood deck in Bristol, PA — a roofed, rain-or-shine area plus open deck for sun. Photos, materials and the full story. Free deck estimates across Bucks County.",
   seoKeywords:
-    "covered porch deck Bristol PA, pavilion deck Bucks County, covered deck builder PA, roofed deck Bristol, composite deck with cover Bucks County",
+    "covered porch deck Bristol PA, covered deck builder Bucks County, porch roof over deck PA, roofed deck Bristol, wood deck with cover Bucks County",
   canonical: "https://aviexteriors.com/decks/projects/covered-porch-deck-combo",
-  ogTitle: "Covered Porch & Deck Combo · Bristol, PA | AVI Exteriors",
+  ogTitle: "Covered Porch & Open Deck · Bristol, PA | AVI Exteriors",
   ogDescription:
-    "A Bristol backyard with a roofed pavilion and an open composite deck — rain-or-shine outdoor living. See the build, materials and timeline.",
-  serviceType: "Covered Deck & Pavilion Construction",
+    "A Bristol backyard with a roofed porch over an open pressure-treated wood deck — rain-or-shine outdoor living. See the build, materials and timeline.",
+  serviceType: "Covered Porch & Deck Construction",
   serviceDescription:
-    "Covered pavilion and open composite deck construction with a structural roof, drainage and defined zones in Bristol and across Bucks County, PA.",
+    "Covered porch roof and open pressure-treated wood deck construction with a structural roof, drainage and defined zones in Bristol and across Bucks County, PA.",
 
   hubLabel: "Decks & Outdoor Living",
   hubHref: "/decks",
-  breadcrumbName: "Covered Porch & Deck Combo · Bristol",
+  breadcrumbName: "Covered Porch & Open Deck · Bristol",
 
   eyebrow: "Deck project",
   location: "Bristol, PA",
-  title: "A covered pavilion and open deck that made a Bristol backyard a rain-or-shine space.",
+  title: "A covered porch and open deck that made a Bristol backyard a rain-or-shine space.",
   heroSubhead:
-    "Half roofed, half open — a structural pavilion keeps a dining and lounge zone usable through rain and midday sun, while an adjoining open composite deck catches the afternoon. One connected outdoor living space for any weather, built by our own crew.",
-  tags: ["Pavilion", "Composite", "Covered", "Indoor-outdoor"],
-  heroPhotoLabel: "after — covered porch & deck combo",
+    "Half roofed, half open — a structural porch roof keeps a dining and lounge zone usable through rain and midday sun, while the adjoining open deck catches the afternoon. Solid pressure-treated wood with a sturdy railing, one connected space for any weather, built by our own crew.",
+  tags: ["Covered", "Porch roof", "Wood deck", "Indoor-outdoor"],
+  heroPhotoLabel: "after — covered porch & open deck",
   heroStat: { num: "Roofed", numLabel: "+ open deck", sub: "Rain or shine", subLabel: "usable year-round" },
 
   factsTitle: "Project at a glance",
   facts: [
     { label: "Location", value: "Bristol, PA 19007" },
-    { label: "Home type", value: "Two-story single-family" },
-    { label: "Scope", value: "Covered pavilion + open deck" },
-    { label: "Decking", value: "Capped composite throughout" },
-    { label: "Cover", value: "Structural gable roof, shingled" },
-    { label: "Zones", value: "Covered dining + open sun deck" },
-    { label: "Timeline", value: "8 working days" },
+    { label: "Home type", value: "Single-story single-family" },
+    { label: "Scope", value: "Covered porch roof + open deck" },
+    { label: "Decking", value: "Pressure-treated wood" },
+    { label: "Cover", value: "Structural shed roof over the porch" },
+    { label: "Zones", value: "Covered area + open sun deck" },
+    { label: "Timeline", value: "7 working days" },
     { label: "Crew", value: "AVI in-house — no subcontractors" },
   ],
 
@@ -1191,50 +1177,46 @@ export const coveredPorchDeckCombo: ProjectData = {
   overviewTitle: "From a weather-dependent yard to rain-or-shine outdoor living.",
   challengeTitle: "The challenge",
   challengeBody:
-    "The family loved being outside but their old deck was at the mercy of the weather — too hot at midday, useless in a passing summer storm, and any planned cookout was a gamble. They wanted a covered space they could count on without giving up the open deck and sun they also enjoyed.",
+    "The family loved being outside but their yard was at the mercy of the weather — too hot at midday, useless in a passing summer storm, and any planned cookout was a gamble. They wanted a covered area they could count on without giving up open deck space and sun.",
   solutionTitle: "What we did",
   solutionBody:
-    "We built a structural pavilion — real posts, beams and a shingled gable roof tied to proper footings — over a dining and lounge zone, so it's genuinely rain-tight and shaded, not a flimsy awning. Right beside it we framed an open composite deck for sun and bigger gatherings, with both areas on the same capped-composite surface so they read as one connected space. We detailed the roof drainage to carry water cleanly away from the deck and house.",
+    "We framed a generous pressure-treated wood deck off the back of the house with a sturdy wood railing, then built a real structural roof — posts, beams and a sheet-metal shed roof tied to proper footings — over one section to create a rain-tight, shaded porch. The adjoining section stays open for sun. Downspouts and slope carry roof water cleanly away from the deck and foundation, and the whole thing reads as one continuous wood surface.",
   resultTitle: "The result",
   resultBody:
-    "An outdoor living space the family can actually plan around — the covered pavilion handles rain, harsh sun and shoulder-season evenings, while the open deck delivers sun and room to spread out. Same low-maintenance composite throughout, one cohesive design, and a structural roof built and permitted to last as long as the house.",
+    "An outdoor living space the family can actually plan around — the covered porch handles rain, harsh sun and shoulder-season evenings, while the open deck delivers sun and room to spread out. One solid wood structure, sturdy railing throughout, and a real roof built and permitted to last.",
 
-  galleryEyebrow: "Before / after",
-  galleryTitle: "See the transformation.",
+  galleryEyebrow: "Project photos",
+  galleryTitle: "See the build.",
   galleryIntro:
-    "Footings, pavilion structure, roofing and the open deck — the same Bristol backyard through each stage of the build.",
+    "The open wood deck and the covered porch roof beside it — one connected pressure-treated structure in Bristol.",
   gallery: [
-    { label: "before — open, exposed deck", tag: "Before", caption: "An old deck fully exposed to sun and rain, unusable in bad weather." },
-    { label: "during — pavilion structure", tag: "During", caption: "Posts, beams and roof framing rising on frost-depth footings." },
-    { label: "during — roofing & drainage", tag: "During", caption: "Shingled gable roof and drainage detailed to shed water clear of the deck." },
-    { label: "after — covered dining zone", tag: "After", caption: "A rain-tight, shaded pavilion over the dining and lounge area." },
-    { label: "detail — pavilion & deck join", tag: "Detail", caption: "Covered and open areas on one composite surface, reading as one space." },
-    { label: "after — open sun deck", tag: "After", caption: "An adjoining open composite deck for sun and bigger gatherings." },
+    { src: "/deck/3 deck/2.jpg", label: "after — covered porch roof", tag: "After", caption: "A structural shed roof on posts and beams covering one section of the deck — a rain-tight, shaded porch over a sturdy wood railing." },
+    { src: "/deck/3 deck/1.jpg", label: "after — open wood deck", tag: "After", caption: "The adjoining open section in fresh pressure-treated wood, with a matching railing, off the back of the house." },
   ],
 
   materialsEyebrow: "Materials & scope",
   materialsTitle: "What went into this build.",
   materialsIntro:
-    "A real structural roof and low-maintenance composite over engineered footings — covered and open zones designed as one connected space.",
+    "A real structural roof and solid pressure-treated wood over engineered footings — covered and open zones built as one connected space.",
   materials: [
-    { title: "Structural pavilion", body: "Posts, beams and a shingled gable roof on frost-depth footings — a permitted, rain-tight structure built to last, not a temporary cover." },
-    { title: "Capped composite deck", body: "The same fade- and stain-resistant composite across both zones so the covered and open areas read as one cohesive space — no staining." },
-    { title: "Roof drainage detail", body: "Gutters and slope detailed to carry roof water cleanly away from the deck surface and the house foundation." },
-    { title: "Defined zones", body: "A covered dining and lounge area paired with an open sun deck — distinct uses, one connected outdoor room." },
+    { title: "Structural porch roof", body: "Posts, beams and a sheet-metal shed roof on frost-depth footings — a permitted, rain-tight cover built to last, not a temporary awning." },
+    { title: "Pressure-treated deck", body: "A solid pressure-treated wood surface across both zones so the covered and open areas read as one continuous deck." },
+    { title: "Roof drainage detail", body: "Downspouts and slope detailed to carry roof water cleanly away from the deck surface and the house foundation." },
+    { title: "Defined zones", body: "A covered, shaded area paired with an open sun deck — distinct uses, one connected outdoor room with a matching wood railing throughout." },
   ],
 
-  areaTitle: "Covered decks & pavilions in Bristol & Lower Bucks County",
+  areaTitle: "Covered porches & decks in Bristol & Lower Bucks County",
   areaParagraphs: [
-    "A pure open deck looks great but lives and dies by the weather — too hot at noon, off-limits in a Bucks County summer storm. Pairing a structural covered pavilion with an open deck gives you the best of both: a roofed, shaded zone you can count on rain or shine, plus open space for sun and crowds. Built as a real structure on proper footings, a pavilion is permanent, permitted and good for the life of the house — not a season or two like an awning.",
-    "AVI Exteriors is based in Levittown and builds covered decks and pavilions across Lower Bucks County and South Jersey — Bristol, Levittown, Croydon, Bensalem, Langhorne and beyond. Every structure is engineered to code, permitted and built by our own crews, with a written workmanship warranty. If you want outdoor living that isn't at the mercy of the forecast, we'd be glad to take a look and give you an honest, fixed quote.",
+    "A pure open deck looks great but lives and dies by the weather — too hot at noon, off-limits in a Bucks County summer storm. Putting a structural roof over one section gives you the best of both: a covered, shaded zone you can count on rain or shine, plus open space for sun and crowds. Built as a real structure on proper footings, a porch roof is permanent, permitted and good for the life of the house — not a season or two like an awning.",
+    "AVI Exteriors is based in Levittown and builds covered porches and decks across Lower Bucks County and South Jersey — Bristol, Levittown, Croydon, Bensalem, Langhorne and beyond. Every structure is engineered to code, permitted and built by our own crews, with a written workmanship warranty. If you want outdoor living that isn't at the mercy of the forecast, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
     name: "Diane W.",
-    tag: "Covered Deck Combo · Bristol, PA",
+    tag: "Covered Porch & Deck · Bristol, PA",
     initials: "D",
     content:
-      "The covered section is a game-changer — we had a party during a downpour and nobody had to go inside. And on sunny days we use the open deck. AVI built the roof rock-solid and it ties into the house beautifully. Couldn't be happier.",
+      "The covered section is a game-changer — we had a party during a downpour and nobody had to go inside. And on sunny days we use the open part. AVI built the roof rock-solid and it ties into the house beautifully. Couldn't be happier.",
   },
 
   relatedTitle: "Explore the services behind this project",
@@ -1256,105 +1238,103 @@ export const wraparoundHillsideDeck: ProjectData = {
   activeNav: "outdoor",
 
   seoTitle:
-    "Wraparound Hillside Deck in Doylestown, PA — Project Story | AVI Exteriors",
+    "Front Porch & Staircase Restoration in Doylestown, PA — Project Story | AVI Exteriors",
   seoDescription:
-    "See how AVI Exteriors built a custom multi-level wraparound deck on a steep Doylestown, PA hillside — engineered footings, tall posts and open views. Photos, materials and the full story. Free deck estimates across Bucks County.",
+    "See how AVI Exteriors restored a Victorian front porch and staircase in Doylestown, PA — rebuilt treads, fresh railing and a painted-and-stained finish that brought the entry back to life. Photos, materials and the full story. Free estimates across Bucks County.",
   seoKeywords:
-    "wraparound deck Doylestown PA, hillside deck Bucks County, elevated deck builder PA, custom multi-level deck Doylestown, steep slope deck Bucks County",
+    "front porch restoration Doylestown PA, porch staircase repair Bucks County, porch refinishing PA, Victorian porch restore Doylestown, porch repaint Bucks County",
   canonical: "https://aviexteriors.com/decks/projects/wraparound-hillside-deck",
-  ogTitle: "Wraparound Hillside Deck · Doylestown, PA | AVI Exteriors",
+  ogTitle: "Front Porch & Staircase Restoration · Doylestown, PA | AVI Exteriors",
   ogDescription:
-    "A steep Doylestown hillside tamed with a custom multi-level wraparound deck and open views — see the engineering, materials and timeline.",
-  serviceType: "Custom Hillside Deck Construction",
+    "A weathered Victorian front porch and staircase in Doylestown restored — rebuilt treads, fresh railing and a crisp painted-and-stained finish. See the before/after.",
+  serviceType: "Front Porch & Staircase Restoration",
   serviceDescription:
-    "Custom multi-level wraparound deck construction on steep grade with engineered footings, elevated posts and open railing in Doylestown and across Bucks County, PA.",
+    "Front porch and staircase restoration with rebuilt treads, fresh railing and a painted-and-stained finish in Doylestown and across Bucks County, PA.",
 
   hubLabel: "Decks & Outdoor Living",
   hubHref: "/decks",
-  breadcrumbName: "Wraparound Hillside Deck · Doylestown",
+  breadcrumbName: "Front Porch & Staircase Restoration · Doylestown",
 
-  eyebrow: "Deck project",
+  eyebrow: "Porch project",
   location: "Doylestown, PA",
-  title: "A wraparound deck that turned a steep Doylestown hillside into usable, elevated living space.",
+  title: "A front porch and staircase restoration that brought a Doylestown Victorian's entry back to life.",
   heroSubhead:
-    "A near-unusable slope became the best feature of the house — a custom multi-level deck wrapping two sides, carried on engineered footings and tall posts, with open railing framing the long hillside views. Serious engineering, clean lines, built by our own crew.",
-  tags: ["Multi-level", "Custom", "Hillside", "Elevated"],
-  heroPhotoLabel: "after — wraparound hillside deck",
-  heroStat: { num: "Wraparound", numLabel: "two elevations", sub: "Engineered", subLabel: "for the slope" },
+    "A tired, weathered porch and front staircase rebuilt and refinished — new wood where it was needed, fresh railing and posts, and a crisp two-tone finish with a warm terracotta floor and stained treads against gray risers. The kind of entry the house deserves, by our own crew.",
+  tags: ["Porch", "Staircase", "Restoration", "Repaint & stain"],
+  heroPhotoLabel: "after — restored front porch & staircase",
+  heroStat: { num: "Rebuilt", numLabel: "porch + stairs", sub: "Two-tone", subLabel: "paint & stain finish" },
 
   factsTitle: "Project at a glance",
   facts: [
     { label: "Location", value: "Doylestown, PA 18901" },
-    { label: "Home type", value: "Two-story on a steep lot" },
-    { label: "Scope", value: "Custom wraparound, multi-level" },
-    { label: "Decking", value: "Premium capped composite" },
-    { label: "Structure", value: "Engineered footings, elevated posts" },
-    { label: "Railing", value: "Black aluminum, view-first" },
-    { label: "Timeline", value: "9 working days" },
+    { label: "Home type", value: "Two-story Victorian" },
+    { label: "Scope", value: "Front porch + staircase restoration" },
+    { label: "Treads", value: "Rebuilt and stained warm tone" },
+    { label: "Floor", value: "Terracotta porch-floor finish" },
+    { label: "Railing", value: "Fresh wood posts, gray balusters" },
+    { label: "Timeline", value: "5 working days" },
     { label: "Crew", value: "AVI in-house — no subcontractors" },
   ],
 
   overviewEyebrow: "The project",
-  overviewTitle: "From an unusable slope to elevated living with a view.",
+  overviewTitle: "From a worn, gray entry to a crisp, finished front porch.",
   challengeTitle: "The challenge",
   challengeBody:
-    "The back of the house dropped off into a steep, wooded hillside — beautiful to look at, impossible to use. The homeowners wanted to actually live out over that view, but the grade meant tall structure, real engineering, and a design that wrapped the house to reach the rooms that faced the slope.",
+    "The Victorian's front porch and staircase had gone soft and gray — weathered treads, dull railings and a flat, faded floor that dragged down an otherwise charming house. The homeowners wanted the entry restored properly, in keeping with the period detail, not just a quick coat of paint over tired wood.",
   solutionTitle: "What we did",
   solutionBody:
-    "This one started with engineering: deep, engineered footings sized for the grade and soil, with tall structural posts and proper lateral bracing to carry an elevated, multi-level deck safely off a steep slope. We wrapped the deck around two sides of the house so it connects to multiple rooms, stepping the levels to follow the grade. Premium capped composite handles the surface, and slim black aluminum railing keeps the long hillside views completely open.",
+    "We rebuilt what needed rebuilding — replacing worn treads and any soft framing — and fitted fresh wood posts and railing to match the porch. Then we finished it as a designed two-tone entry: the porch floor and stair treads sealed and finished in a warm terracotta and stained wood, with the risers and balusters in a clean gray to frame them. Edges were taped and cut crisp so the paint and stain lines read sharp against the original trim.",
   resultTitle: "The result",
   resultBody:
-    "What was the home's biggest liability is now its best feature — a wraparound, multi-level deck that puts the family out over the view they bought the lot for, on a structure engineered and permitted to handle the slope, the loads and Bucks County weather. Open railing, low-maintenance composite, and elevated living that feels completely solid underfoot.",
+    "An entry that finally matches the house — solid, rebuilt treads underfoot, fresh railing, and a crisp two-tone finish that makes the porch the welcoming focal point it should be. Weather-sealed for the seasons and detailed to suit the Victorian, it took the front of the home from worn-out to standout.",
 
   galleryEyebrow: "Before / after",
   galleryTitle: "See the transformation.",
   galleryIntro:
-    "Engineered footings, tall posts, wraparound framing and the finished levels — the same Doylestown hillside through each stage.",
+    "Worn gray treads taped and rebuilt, then finished in a warm two-tone — the same Doylestown porch and staircase, before and after.",
   gallery: [
-    { label: "before — steep, unused hillside", tag: "Before", caption: "A beautiful but unusable wooded slope falling away from the house." },
-    { label: "during — engineered footings", tag: "During", caption: "Deep footings sized for the grade and soil, set for tall posts." },
-    { label: "during — elevated posts & bracing", tag: "During", caption: "Tall structural posts and lateral bracing carrying the elevated frame." },
-    { label: "during — wraparound framing", tag: "During", caption: "Multi-level framing wrapping two sides to reach the slope-facing rooms." },
-    { label: "after — finished wraparound deck", tag: "After", caption: "Premium composite surface with slim, view-first black railing." },
-    { label: "after — hillside view", tag: "After", caption: "Elevated living out over the long, open hillside view." },
+    { src: "/deck/6 deck/1.jpg", label: "after — restored front staircase", tag: "After", caption: "Rebuilt treads in a warm terracotta finish against gray risers, with fresh wood-and-gray railing framing the entry." },
+    { src: "/deck/6 deck/2.jpg", label: "after — restored porch floor", tag: "After", caption: "The porch floor sealed and finished in a rich terracotta tone, crisp against the original trim." },
+    { src: "/deck/6 deck/4.jpg", label: "during — fresh railing & raw treads", tag: "During", caption: "New wood posts and railing fitted, treads rebuilt and ready for finish." },
+    { src: "/deck/6 deck/3.jpg", label: "before — taped, weathered staircase", tag: "Before", caption: "Worn, gray treads taped off for prep before rebuilding and refinishing." },
   ],
 
   materialsEyebrow: "Materials & scope",
-  materialsTitle: "What went into this deck.",
+  materialsTitle: "What went into this restoration.",
   materialsIntro:
-    "Real structural engineering and premium composite — an elevated wraparound deck built to stand solid on a steep slope for decades.",
+    "Rebuilt wood where it counted and a crisp, weather-sealed two-tone finish — a porch restoration that respects the period detail and lasts.",
   materials: [
-    { title: "Engineered footings", body: "Deep footings sized for the grade and soil conditions — the non-negotiable foundation for safely carrying an elevated hillside deck." },
-    { title: "Elevated post structure", body: "Tall structural posts with proper lateral bracing and connections, engineered and permitted to handle the height and loads of a slope build." },
-    { title: "Premium capped composite", body: "Top-tier fade- and stain-resistant composite for the surface — no staining, no splinters, color held for the long haul." },
-    { title: "View-first aluminum railing", body: "Slim black powder-coated aluminum railing — code-safe but visually minimal, so nothing interrupts the hillside views." },
+    { title: "Rebuilt treads & framing", body: "Worn stair treads and any soft framing replaced with fresh wood — the structural part that makes the staircase safe and solid again." },
+    { title: "Fresh posts & railing", body: "New wood newel posts and railing fitted to match the porch and bring the entry back up to a clean, finished standard." },
+    { title: "Two-tone paint & stain", body: "A warm terracotta porch-floor and tread finish against clean gray risers and balusters — sealed against the weather and cut crisp at every line." },
+    { title: "Careful prep", body: "Surfaces taped, sanded and primed before finish so the paint and stain bite, hold and read sharp against the original Victorian trim." },
   ],
 
-  areaTitle: "Custom hillside decks in Doylestown & Lower Bucks County",
+  areaTitle: "Front porch & staircase restoration in Doylestown & Lower Bucks County",
   areaParagraphs: [
-    "Doylestown's hilly, wooded lots come with stunning views and steep grades that scare off a lot of deck builders. An elevated, wraparound hillside deck is exactly how you claim that view — but it has to start with proper engineering: footings sized for the soil, tall posts braced for lateral loads, and connections detailed to code. Done right, the slope that made the backyard unusable becomes the reason the deck is spectacular.",
-    "AVI Exteriors is based in Levittown and builds custom, elevated and multi-level decks across Lower Bucks County and South Jersey — Doylestown, New Hope, Buckingham, Newtown, Yardley and beyond. We engineer for the grade, pull the permits, and build every deck with our own crews and a written workmanship warranty. If your lot has a slope and a view, we'd be glad to take a look and give you an honest, fixed quote.",
+    "Doylestown is full of older Victorians and craftsman homes whose front porches do most of the curb-appeal work — and are usually the first thing to weather. Restoring a porch properly means more than a coat of paint: it's rebuilding worn treads and soft framing, refitting railing to suit the period, then finishing with a sealed, weather-ready paint and stain scheme that holds up to foot traffic and seasons.",
+    "AVI Exteriors is based in Levittown and restores porches, stairs and decks across Lower Bucks County and South Jersey — Doylestown, New Hope, Buckingham, Newtown, Yardley and beyond. Every job is run by our own crews with a written workmanship warranty. If your front porch has gone gray and tired, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
     name: "Thomas R.",
-    tag: "Hillside Deck · Doylestown, PA",
+    tag: "Porch Restoration · Doylestown, PA",
     initials: "T",
     content:
-      "Two other builders basically said our slope was too much. AVI engineered it properly and built a wraparound deck that's now the best part of the house — the view is unreal and it feels absolutely solid even way up off the ground. True pros.",
+      "Our porch was the worst-looking part of an otherwise beautiful old house. AVI rebuilt the stairs, replaced the railing and finished it in this gorgeous terracotta-and-gray scheme — it completely changed the front of the home. Careful, period-correct work.",
   },
 
   relatedTitle: "Explore the services behind this project",
   related: [
+    { label: "Deck Repair & Restoration", href: "/decks/deck-repair-restoration" },
+    { label: "Deck Staining & Sealing", href: "/decks/deck-staining-sealing" },
     { label: "Custom Deck Building", href: "/decks/custom-deck-building" },
-    { label: "Deck Railing Installation", href: "/decks/deck-railing-installation" },
-    { label: "Composite Decking", href: "/decks/composite-decking" },
     { label: "All Decks & Outdoor Living", href: "/decks" },
   ],
 
-  formTitle: "Got a steep lot and a view to claim?",
+  formTitle: "Want your front porch restored like this?",
   formSubhead:
-    "Tell us a little about your yard and we'll schedule a free, no-pressure on-site visit and an itemized, fixed quote.",
+    "Tell us a little about your porch and we'll schedule a free, no-pressure on-site visit and an itemized, fixed quote.",
 };
 
 /* ----------------------------- Windows & Doors ----------------------------- */
