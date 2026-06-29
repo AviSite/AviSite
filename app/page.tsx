@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ReviewsCarousel from "@/components/ReviewsCarousel";
@@ -146,6 +147,7 @@ function ServiceCard({
   href,
   linkLabel,
   photoLabel,
+  image,
 }: {
   num: string;
   badgeColor: string;
@@ -157,34 +159,49 @@ function ServiceCard({
   href: string;
   linkLabel: string;
   photoLabel: string;
+  image?: string;
 }) {
+  const numBadge = (
+    <span
+      style={{
+        position: "absolute",
+        top: 0,
+        left: 0,
+        zIndex: 2,
+        background: badgeColor,
+        color: "#fff",
+        fontFamily: "var(--font-barlow-condensed),sans-serif",
+        fontWeight: 700,
+        fontSize: "19px",
+        width: "44px",
+        height: "44px",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+      }}
+    >
+      {num}
+    </span>
+  );
   return (
     <article style={{ background: "#f8f9fc", display: "flex", flexDirection: "column" }}>
-      <PhotoPlaceholder
-        bg={STRIPES.card}
-        label={photoLabel}
-        style={{ height: "190px" }}
-      >
-        <span
-          style={{
-            position: "absolute",
-            top: 0,
-            left: 0,
-            background: badgeColor,
-            color: "#fff",
-            fontFamily: "var(--font-barlow-condensed),sans-serif",
-            fontWeight: 700,
-            fontSize: "19px",
-            width: "44px",
-            height: "44px",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-          }}
-        >
-          {num}
-        </span>
-      </PhotoPlaceholder>
+      {image ? (
+        <div style={{ position: "relative", height: "190px", overflow: "hidden" }}>
+          <Image
+            src={image}
+            alt={photoLabel}
+            fill
+            quality={82}
+            sizes="(max-width: 980px) 100vw, 33vw"
+            style={{ objectFit: "cover" }}
+          />
+          {numBadge}
+        </div>
+      ) : (
+        <PhotoPlaceholder bg={STRIPES.card} label={photoLabel} style={{ height: "190px" }}>
+          {numBadge}
+        </PhotoPlaceholder>
+      )}
       <div
         style={{
           padding: "26px 28px 30px",
@@ -478,33 +495,21 @@ export default function HomePage() {
                 background: "#15233a",
               }}
             >
-              <div style={{ position: "absolute", inset: 0, backgroundImage: STRIPES.dark }} />
-              <span
-                className="avi-hero-photolabel"
-                style={{
-                  position: "absolute",
-                  top: "50%",
-                  left: "50%",
-                  transform: "translate(-50%,-50%)",
-                  fontFamily: "var(--font-space-grotesk),monospace",
-                  fontSize: "13px",
-                  letterSpacing: "0.12em",
-                  color: "rgba(255,255,255,0.4)",
-                  textTransform: "uppercase",
-                  border: "1px dashed rgba(255,255,255,0.24)",
-                  padding: "9px 16px",
-                  borderRadius: "4px",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                finished exterior / hero photo
-              </span>
+              <Image
+                src="/main hero.png"
+                alt="finished home exterior — siding, windows and deck"
+                fill
+                priority
+                quality={88}
+                sizes="100vw"
+                style={{ objectFit: "cover" }}
+              />
               <div
                 style={{
                   position: "absolute",
                   inset: 0,
                   background:
-                    "linear-gradient(90deg,rgba(11,18,30,0.92) 0%,rgba(11,18,30,0.78) 38%,rgba(11,18,30,0.18) 72%,rgba(11,18,30,0) 100%)",
+                    "linear-gradient(90deg,rgba(11,18,30,0.95) 0%,rgba(11,18,30,0.85) 38%,rgba(11,18,30,0.50) 72%,rgba(11,18,30,0.34) 100%)",
                 }}
               />
 
@@ -969,6 +974,7 @@ export default function HomePage() {
                 href="/decks"
                 linkLabel="Explore outdoor living"
                 photoLabel="deck & fence photo"
+                image="/deck/deck hero.png"
               />
               <ServiceCard
                 num="02"
@@ -985,6 +991,7 @@ export default function HomePage() {
                 href="/siding"
                 linkLabel="Explore siding"
                 photoLabel="siding photo"
+                image="/siding/siding hero.png"
               />
               <ServiceCard
                 num="03"
@@ -1001,6 +1008,7 @@ export default function HomePage() {
                 href="/windows"
                 linkLabel="Explore windows & doors"
                 photoLabel="windows & doors photo"
+                image="/windows/windows hero.png"
               />
             </div>
           </section>

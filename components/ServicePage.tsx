@@ -156,7 +156,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                 position: "absolute",
                 inset: 0,
                 background:
-                  "linear-gradient(90deg,rgba(11,18,30,0.92) 0%,rgba(11,18,30,0.78) 38%,rgba(11,18,30,0.20) 72%,rgba(11,18,30,0.04) 100%)",
+                  "linear-gradient(90deg,rgba(11,18,30,0.95) 0%,rgba(11,18,30,0.85) 38%,rgba(11,18,30,0.50) 72%,rgba(11,18,30,0.38) 100%)",
               }}
             />
 
@@ -215,7 +215,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
               style={{
                 position: "relative",
                 zIndex: 3,
-                padding: "56px 40px 40px",
+                padding: "88px 40px 40px",
                 maxWidth: "720px",
               }}
             >

@@ -134,7 +134,9 @@
       "Bash(curl -s -o /tmp/win.html -w \"%{http_code}\" http://localhost:3002/windows)",
       "Bash(ls ms.mjs)",
       "Bash(rm -f ms.mjs)",
-      "Bash(ls *.mjs)"
+      "Bash(ls *.mjs)",
+      "Bash(file \"public/siding/4 siding/1.png\")",
+      "Bash(python -c \"from PIL import Image; im=Image.open\\('public/siding/4 siding/1.png'\\); print\\('size', im.size, 'mode', im.mode\\)\")"
     ],
     "additionalDirectories": [
       "c:\\Users\\nikit\\Desktop\\AVI\\app\\fencing",

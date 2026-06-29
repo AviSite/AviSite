@@ -1421,7 +1421,7 @@ export const fullHomeWindowReplacement: ProjectData = {
   galleryIntro:
     "Old units out, new windows set, flashed and trimmed — the same Levittown home through each stage of the replacement.",
   gallery: [
-    { src: "/windows/1 window/1.jpg", label: "after — full-home window replacement", tag: "After", caption: "Crisp new double-hung windows across the whole elevation." },
+    { src: "/windows/1 window/1.png", label: "after — full-home window replacement", tag: "After", caption: "Crisp new double-hung windows across the whole elevation." },
     { src: "/windows/1 window/2.jpg", label: "after — exterior elevation", tag: "After", caption: "Low-E, argon-filled dual-pane units set plumb and clean throughout." },
   ],
 
@@ -1525,8 +1525,7 @@ export const bayWindowCasementInstall: ProjectData = {
   galleryIntro:
     "Old window out, bay framed and supported, casements set and finished — the same Yardley living room through each stage.",
   gallery: [
-    { src: "/windows/2 window/1.jpg", label: "after — bay window & casement install", tag: "After", caption: "A projecting bay flanked by crank-out casements, flooding the room with light." },
-    { src: "/windows/2 window/2.jpg", label: "after — exterior projection", tag: "After", caption: "The bay reading clean and intentional from the curb." },
+    { src: "/windows/2 window/1.png", label: "after — bay window & casement install", tag: "After", caption: "A projecting bay flanked by crank-out casements, flooding the room with light." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1629,7 +1628,7 @@ export const steelEntryDoorSidelights: ProjectData = {
   galleryIntro:
     "Old door out, new frame and sill, steel door and sidelights set — the same Newtown entry through each stage.",
   gallery: [
-    { src: "/windows/3 window/3.jpg", label: "after — steel entry door & sidelights", tag: "After", caption: "A secure insulated steel entry flanked by light-filled glass sidelights — a brighter, more welcoming front." },
+    { src: "/windows/3 window/1.png", label: "after — steel entry door & sidelights", tag: "After", caption: "A secure insulated steel entry flanked by light-filled glass sidelights — a brighter, more welcoming front." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1732,8 +1731,7 @@ export const slidingPatioDoorReplacement: ProjectData = {
   galleryIntro:
     "Old slider out, opening prepped, new insulated door set and trimmed — the same Langhorne back wall through each stage.",
   gallery: [
-    { src: "/windows/4 window/1.jpg", label: "after — sliding patio door replacement", tag: "After", caption: "A smooth-gliding insulated patio door — Low-E tempered glass, sealed and secure." },
-    { src: "/windows/4 window/2.jpg", label: "after — brighter family room", tag: "After", caption: "A clean, bright back wall opening onto the yard." },
+    { src: "/windows/8 windows/1.png", label: "after — sliding patio door replacement", tag: "After", caption: "A smooth-gliding insulated patio door — Low-E tempered glass, sealed and secure." },
   ],
 
   materialsEyebrow: "Materials & scope",

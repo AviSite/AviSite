@@ -129,11 +129,12 @@ export const decks: ServiceData = {
   serviceEyebrow: "Service 01 — Decks",
   heroTitle: "Custom decks built for the way you live outside.",
   heroSubhead:
-    "Composite and hardwood decks engineered for Pennsylvania winters and summer cookouts alike — plus wood, vinyl and aluminum fencing — designed, permitted and built by our own crews across Levittown, Bucks County and South Jersey, railings, gates and lighting included.",
+    "Composite and hardwood decks — plus wood, vinyl and aluminum fencing — designed, permitted and built by our own crews across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Deck Estimate",
   heroCtaSecondary: "See Deck Projects",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "finished deck — hero photo",
+  heroImage: "/deck/deck hero.png",
   heroStat: { num: "300+", numLabel: "decks built", sub: "25-yr", subLabel: "composite warranties" },
 
   projectsEyebrow: "Recent deck projects",
@@ -249,12 +250,12 @@ export const siding: ServiceData = {
   serviceEyebrow: "Service 02 — Siding",
   heroTitle: "Siding that lifts curb appeal and cuts energy bills.",
   heroSubhead:
-    "Vinyl, insulated and fiber-cement siding installed clean and square by our own crews across Levittown, Bucks County, Northeast Philadelphia and South Jersey — fresh curb appeal and lower energy bills, trim and wrap included.",
+    "Vinyl, insulated and fiber-cement siding installed clean and square by our own crews — fresh curb appeal and lower energy bills across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Siding Estimate",
   heroCtaSecondary: "See Siding Projects",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "new siding — hero photo",
-  heroImage: "/siding/4 siding/1.png",
+  heroImage: "/siding/siding hero.png",
   heroStat: { num: "700+", numLabel: "homes sided", sub: "30-yr", subLabel: "siding warranties" },
 
   projectsEyebrow: "Recent siding projects",
@@ -373,6 +374,7 @@ export const windows: ServiceData = {
   heroCtaSecondary: "See Projects",
   heroBadges: ["Energy Efficient", "Written Warranty", "Clean Install"],
   heroPhotoLabel: "window install — hero photo",
+  heroImage: "/windows/windows hero.png",
   heroStat: { num: "1,200+", numLabel: "windows installed", sub: "Low-E", subLabel: "glass options" },
 
   projectsEyebrow: "Recent projects",
@@ -380,10 +382,10 @@ export const windows: ServiceData = {
   projectsIntro: COMMON_PROJECT_INTRO,
   galleryCtaText: "Ready for windows & doors like these?",
   projects: [
-    { location: "Levittown, PA", title: "Full-Home Window Replacement", tags: ["Vinyl", "Double-hung"], slug: "full-home-window-replacement", image: "/windows/1 window/1.jpg" },
-    { location: "Yardley, PA", title: "Bay Window & Casement Install", tags: ["Bay", "Casement"], slug: "bay-window-casement-install", image: "/windows/2 window/1.jpg" },
-    { location: "Newtown, PA", title: "Steel Entry Door & Sidelights", tags: ["Entry door", "Steel"], slug: "steel-entry-door-sidelights", image: "/windows/3 window/3.jpg" },
-    { location: "Langhorne, PA", title: "Sliding Patio Door Replacement", tags: ["Sliding", "Patio"], slug: "sliding-patio-door-replacement", image: "/windows/4 window/1.jpg" },
+    { location: "Levittown, PA", title: "Full-Home Window Replacement", tags: ["Vinyl", "Double-hung"], slug: "full-home-window-replacement", image: "/windows/1 window/1.png" },
+    { location: "Yardley, PA", title: "Bay Window & Casement Install", tags: ["Bay", "Casement"], slug: "bay-window-casement-install", image: "/windows/2 window/1.png" },
+    { location: "Newtown, PA", title: "Steel Entry Door & Sidelights", tags: ["Entry door", "Steel"], slug: "steel-entry-door-sidelights", image: "/windows/3 window/1.png" },
+    { location: "Langhorne, PA", title: "Sliding Patio Door Replacement", tags: ["Sliding", "Patio"], slug: "sliding-patio-door-replacement", image: "/windows/8 windows/1.png" },
     { location: "Bristol, PA", title: "Casement Windows Renovation", tags: ["Casement", "Energy Star"], slug: "casement-windows-renovation", image: "/windows/5 window/1.jpg" },
     { location: "Doylestown, PA", title: "Storm Door Addition", tags: ["Storm door", "Screen"], slug: "storm-door-addition", image: "/windows/6 window/1.jpg" },
   ],

@@ -1,10 +1,18 @@
 import Link from "next/link";
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FaqAccordion from "@/components/FaqAccordion";
-import { STRIPES } from "@/components/PhotoPlaceholder";
 import JsonLd from "@/components/JsonLd";
 import type { SubService } from "@/lib/subservices";
+
+/** Each sub-service falls back to its parent hub's hero photo, so we never need
+ *  a bespoke (and possibly missing) image per SEO page. */
+const HUB_HERO: Record<SubService["hub"], string> = {
+  decks: "/deck/deck hero.png",
+  siding: "/siding/siding hero.png",
+  windows: "/windows/windows hero.png",
+};
 
 const eyebrow: React.CSSProperties = {
   fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -252,7 +260,6 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               background: "#15233a",
               position: "relative",
               overflow: "hidden",
-              backgroundImage: STRIPES.darkHero,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -260,21 +267,24 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               minHeight: "520px",
             }}
           >
-            <span
-              className="avi-hero-photolabel"
+            <Image
+              src={HUB_HERO[d.hub]}
+              alt={d.heroPhotoLabel}
+              fill
+              priority
+              quality={88}
+              sizes="(max-width: 980px) 100vw, 50vw"
+              style={{ objectFit: "cover" }}
+            />
+            {/* darkening overlay so the badge + stat card stay readable */}
+            <div
               style={{
-                fontFamily: "var(--font-space-grotesk),monospace",
-                fontSize: "13px",
-                letterSpacing: "0.1em",
-                color: "rgba(255,255,255,0.5)",
-                textTransform: "uppercase",
-                border: "1px dashed rgba(255,255,255,0.28)",
-                padding: "8px 14px",
-                borderRadius: "3px",
+                position: "absolute",
+                inset: 0,
+                background:
+                  "linear-gradient(180deg,rgba(11,18,30,0.30) 0%,rgba(11,18,30,0.22) 45%,rgba(11,18,30,0.55) 100%)",
               }}
-            >
-              {d.heroPhotoLabel}
-            </span>
+            />
             <div
               style={{
                 position: "absolute",
