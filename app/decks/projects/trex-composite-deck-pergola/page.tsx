@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: trexCompositeDeckPergola.ogTitle,
     description: trexCompositeDeckPergola.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

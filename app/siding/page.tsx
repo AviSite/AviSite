@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: siding.ogTitle,
     description: siding.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

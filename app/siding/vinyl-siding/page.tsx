@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: vinylSiding.ogTitle,
     description: vinylSiding.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

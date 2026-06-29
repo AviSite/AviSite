@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "AVI Exteriors | Decks, Siding, Fencing & Windows",
     description:
       "Exteriors built to outlast the seasons. Decks, fencing, siding and windows across Lower Bucks & South Jersey. Free estimates.",
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: replacementWindows.ogTitle,
     description: replacementWindows.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

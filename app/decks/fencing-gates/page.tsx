@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: fencing.ogTitle,
     description: fencing.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

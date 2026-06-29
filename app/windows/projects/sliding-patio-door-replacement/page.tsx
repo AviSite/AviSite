@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: slidingPatioDoorReplacement.ogTitle,
     description: slidingPatioDoorReplacement.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

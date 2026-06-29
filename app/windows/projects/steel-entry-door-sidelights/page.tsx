@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: steelEntryDoorSidelights.ogTitle,
     description: steelEntryDoorSidelights.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: wraparoundHillsideDeck.ogTitle,
     description: wraparoundHillsideDeck.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

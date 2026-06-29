@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: casementWindowsRenovation.ogTitle,
     description: casementWindowsRenovation.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

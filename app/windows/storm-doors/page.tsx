@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: stormDoors.ogTitle,
     description: stormDoors.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

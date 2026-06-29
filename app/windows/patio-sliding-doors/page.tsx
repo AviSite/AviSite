@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: patioSlidingDoors.ogTitle,
     description: patioSlidingDoors.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

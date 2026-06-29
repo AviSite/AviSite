@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: pergolas.ogTitle,
     description: pergolas.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

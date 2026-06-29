@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: stormDamageSidingReplacement.ogTitle,
     description: stormDamageSidingReplacement.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

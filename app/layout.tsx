@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   icons: { icon: "/logo.png" },
   openGraph: {
     type: "website",
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: twoToneSidingStone.ogTitle,
     description: twoToneSidingStone.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 

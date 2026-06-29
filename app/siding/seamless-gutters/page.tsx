@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: seamlessGutters.ogTitle,
     description: seamlessGutters.ogDescription,
-    images: ["/logo.png"],
+    images: ["/OG-image.png"],
   },
 };
 
