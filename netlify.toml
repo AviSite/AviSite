@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# Official Next.js runtime for Netlify — handles SSR, image optimization,
+# routing and the App Router. Without this a Next app deploys as empty static
+# output and every route 404s.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
