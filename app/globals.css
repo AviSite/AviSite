@@ -670,8 +670,7 @@ body {
     min-height: 0 !important;
   }
   .avi-hero-badges {
-    position: static !important;
-    padding: 30px 36px 0 !important;
+    display: none !important;
   }
   .avi-hero-content {
     padding: 34px 36px 32px !important;

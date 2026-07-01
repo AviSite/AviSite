@@ -131,7 +131,7 @@ export const decks: ServiceData = {
   heroSubhead:
     "Composite and hardwood decks — plus wood, vinyl and aluminum fencing — designed, permitted and built by our own crews across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Deck Estimate",
-  heroCtaSecondary: "Call (215) 555-0142",
+  heroCtaSecondary: "Call (802) 321-3332",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "finished deck — hero photo",
   heroImage: "/deck/deck hero.png",
@@ -252,7 +252,7 @@ export const siding: ServiceData = {
   heroSubhead:
     "Vinyl, insulated and fiber-cement siding installed clean and square by our own crews — fresh curb appeal and lower energy bills across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Siding Estimate",
-  heroCtaSecondary: "Call (215) 555-0142",
+  heroCtaSecondary: "Call (802) 321-3332",
   heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
   heroPhotoLabel: "new siding — hero photo",
   heroImage: "/siding/siding hero.png",
@@ -371,7 +371,7 @@ export const windows: ServiceData = {
   heroSubhead:
     "Energy-efficient vinyl windows and insulated entry doors installed by our own crews across Levittown, Bucks County and South Jersey — properly flashed, sealed and warrantied.",
   heroCtaPrimary: "Get a Free Window Estimate",
-  heroCtaSecondary: "Call (215) 555-0142",
+  heroCtaSecondary: "Call (802) 321-3332",
   heroBadges: ["Energy Efficient", "Written Warranty", "Clean Install"],
   heroPhotoLabel: "window install — hero photo",
   heroImage: "/windows/windows hero.png",

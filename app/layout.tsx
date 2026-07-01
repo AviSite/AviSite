@@ -44,6 +44,10 @@ export const metadata: Metadata = {
     type: "website",
     images: ["/OG-image.png"],
   },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/OG-image.png"],
+  },
 };
 
 export default function RootLayout({
@@ -59,7 +63,7 @@ export default function RootLayout({
       <head>
         {/* US local-business geo signals (from the design helmet) */}
         <meta name="geo.region" content="US-PA" />
-        <meta name="geo.placename" content="Levittown, PA" />
+        <meta name="geo.placename" content="Bucks County & South Jersey" />
         <meta name="geo.position" content="40.1551;-74.8496" />
         <meta name="ICBM" content="40.1551, -74.8496" />
         {/* Arm the soft-entrance animations pre-paint, but only when the

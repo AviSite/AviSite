@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 
 const LAST_UPDATED = "June 24, 2026";
 const COMPANY = "AVI Exteriors LLC";
-const EMAIL = "aviexteriorsllc@gmail.com";
-const PHONE_DISPLAY = "(215) 555-0142";
-const PHONE_HREF = "2155550142";
+const EMAIL = "info@aviexteriors.com";
+const PHONE_DISPLAY = "(802) 321-3332";
+const PHONE_HREF = "8023213332";
 const ADDRESS = "Levittown, PA 19054";
 
 const h2: React.CSSProperties = {

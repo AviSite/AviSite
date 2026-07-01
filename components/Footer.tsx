@@ -65,7 +65,7 @@ export default function Footer() {
           </p>
           <div style={{ marginTop: "18px" }}>
             <a
-              href="tel:2155550142"
+              href="tel:8023213332"
               style={{
                 fontFamily: "var(--font-barlow-condensed),sans-serif",
                 fontWeight: 700,
@@ -74,11 +74,11 @@ export default function Footer() {
                 textDecoration: "none",
               }}
             >
-              (215) 555-0142
+              (802) 321-3332
             </a>
           </div>
           <div style={{ fontSize: "14px", color: "#8ea0b4", marginTop: "4px" }}>
-            aviexteriorsllc@gmail.com
+            info@aviexteriors.com
           </div>
         </div>
 
@@ -157,7 +157,7 @@ export default function Footer() {
         }}
       >
         <span style={{ fontSize: "13px", color: "#74859a" }}>
-          © 2026 AVI Exteriors LLC · PA HIC #PA-148820 · Licensed &amp; Insured
+          © 2026 AVI Exteriors LLC · PA HIC #PA217739 · Licensed &amp; Insured
         </span>
         <div style={{ display: "flex", gap: "24px" }}>
           <Link href="/privacy" style={legalLink}>

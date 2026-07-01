@@ -333,7 +333,7 @@ export default function Navbar({
 
       <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
         <a
-          href="tel:2155550142"
+          href="tel:8023213332"
           className="avi-nav-phone"
           style={{
             display: "flex",
@@ -361,7 +361,7 @@ export default function Navbar({
               fill="#ee6c12"
             />
           </svg>
-          (215) 555-0142
+          (802) 321-3332
         </a>
         <a
           href={contactHref}
@@ -557,7 +557,7 @@ export default function Navbar({
           </Link>
 
           <a
-            href="tel:2155550142"
+            href="tel:8023213332"
             style={{
               fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
@@ -567,7 +567,7 @@ export default function Navbar({
               padding: "16px 4px 6px",
             }}
           >
-            (215) 555-0142
+            (802) 321-3332
           </a>
         </div>
       )}

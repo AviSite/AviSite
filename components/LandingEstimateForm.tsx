@@ -207,7 +207,7 @@ export default function LandingEstimateForm() {
             <span style={{ fontSize: "16px", color: "#cfd8e3" }}>
               Prefer to talk?{" "}
               <a
-                href="tel:2155550142"
+                href="tel:8023213332"
                 style={{
                   color: "#fff",
                   textDecoration: "none",
@@ -215,7 +215,7 @@ export default function LandingEstimateForm() {
                   borderBottom: "1px solid rgba(255,255,255,0.4)",
                 }}
               >
-                (215) 555-0142
+                (802) 321-3332
               </a>
             </span>
           </div>
@@ -293,7 +293,7 @@ export default function LandingEstimateForm() {
                   pattern="[0-9()+\-.\s]{7,}"
                   title="Enter a valid phone number (at least 7 digits)."
                   maxLength={25}
-                  placeholder="(215) 555-0142"
+                  placeholder="(802) 321-3332"
                   style={inputStyle}
                 />
               </div>

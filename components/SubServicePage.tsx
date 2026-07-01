@@ -49,8 +49,8 @@ function subServiceJsonLd(d: SubService) {
         "@id": "https://aviexteriors.com/#business",
         name: "AVI Exteriors LLC",
         image: "https://aviexteriors.com/logo.png",
-        telephone: "+1-215-555-0142",
-        email: "aviexteriorsllc@gmail.com",
+        telephone: "+1-802-321-3332",
+        email: "info@aviexteriors.com",
         priceRange: "$$",
         address: {
           "@type": "PostalAddress",
@@ -720,10 +720,10 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               >
                 {d.faqIntroPrefix} Call us at{" "}
                 <a
-                  href="tel:2155550142"
+                  href="tel:8023213332"
                   style={{ color: "#15497E", fontWeight: 600, textDecoration: "none" }}
                 >
-                  (215) 555-0142
+                  (802) 321-3332
                 </a>{" "}
                 — happy to talk it through.
               </p>
@@ -851,7 +851,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                 Get My Free Estimate
               </Link>
               <a
-                href="tel:2155550142"
+                href="tel:8023213332"
                 style={{
                   border: "2px solid rgba(255,255,255,0.5)",
                   color: "#fff",
@@ -865,11 +865,11 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
                   textDecoration: "none",
                 }}
               >
-                Call (215) 555-0142
+                Call (802) 321-3332
               </a>
             </div>
             <p style={{ fontSize: "15px", color: "#8ea0b4", marginTop: "22px" }}>
-              aviexteriorsllc@gmail.com · Mon–Sat 7am–7pm
+              info@aviexteriors.com · Mon–Sat 8am–6pm
             </p>
           </div>
         </section>

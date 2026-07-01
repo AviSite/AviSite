@@ -97,8 +97,8 @@ export const landingJsonLd = {
       image: "https://aviexteriors.com/logo.png",
       logo: "https://aviexteriors.com/logo.png",
       url: "https://aviexteriors.com/",
-      telephone: "+1-215-555-0142",
-      email: "aviexteriorsllc@gmail.com",
+      telephone: "+1-802-321-3332",
+      email: "info@aviexteriors.com",
       priceRange: "$$",
       foundingDate: "2021",
       address: {
@@ -123,7 +123,7 @@ export const landingJsonLd = {
         "Hamilton, NJ",
         "Willingboro, NJ",
       ],
-      openingHours: "Mo-Sa 07:00-19:00",
+      openingHours: "Mo-Sa 08:00-18:00",
       aggregateRating: {
         "@type": "AggregateRating",
         ratingValue: "4.9",

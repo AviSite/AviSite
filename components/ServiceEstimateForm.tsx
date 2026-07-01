@@ -131,7 +131,7 @@ export default function ServiceEstimateForm({
           }}
         >
           <a
-            href="tel:2155550142"
+            href="tel:8023213332"
             style={{
               fontFamily: "var(--font-barlow-condensed),sans-serif",
               fontWeight: 700,
@@ -140,13 +140,13 @@ export default function ServiceEstimateForm({
               textDecoration: "none",
             }}
           >
-            (215) 555-0142
+            (802) 321-3332
           </a>
           <span style={{ fontSize: "15px", color: "#8ea0b4" }}>
-            aviexteriorsllc@gmail.com
+            info@aviexteriors.com
           </span>
           <span style={{ fontSize: "15px", color: "#8ea0b4" }}>
-            Mon–Sat 7am–7pm
+            Mon–Sat 8am–6pm
           </span>
         </div>
       </div>

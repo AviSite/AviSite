@@ -8,7 +8,7 @@
  */
 export const FORMSPREE_ENDPOINT =
   process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT ||
-  "https://formspree.io/f/xojojlgp";
+  "https://formspree.io/f/mpqgykvb";
 
 export async function submitToFormspree(data: FormData): Promise<void> {
   const res = await fetch(FORMSPREE_ENDPOINT, {

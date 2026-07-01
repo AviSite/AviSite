@@ -491,7 +491,7 @@ export default function HomePage() {
                 overflow: "hidden",
                 minHeight: "620px",
                 display: "flex",
-                alignItems: "flex-end",
+                alignItems: "center",
                 background: "#15233a",
               }}
             >
@@ -581,9 +581,11 @@ export default function HomePage() {
                     lineHeight: 0.92,
                     letterSpacing: "-0.015em",
                     color: "#fff",
+                    width: "min(1040px, 80vw)",
                   }}
                 >
-                  Exteriors built to outlast the seasons.
+                  Decks, siding &amp; windows built to outlast the seasons in
+                  Bucks County &amp; South Jersey.
                 </h1>
                 <p
                   style={{
@@ -844,7 +846,7 @@ export default function HomePage() {
                         letterSpacing: "0.02em",
                       }}
                     >
-                      #PA-148820
+                      #PA217739
                     </div>
                   </div>
                   <a
@@ -1473,7 +1475,7 @@ export default function HomePage() {
                     Levittown, PA
                   </div>
                   <a
-                    href="tel:2155550142"
+                    href="tel:8023213332"
                     style={{
                       display: "inline-block",
                       fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -1484,7 +1486,7 @@ export default function HomePage() {
                       marginTop: "8px",
                     }}
                   >
-                    (215) 555-0142
+                    (802) 321-3332
                   </a>
                   <div
                     style={{
@@ -1601,7 +1603,7 @@ export default function HomePage() {
               <FaqAccordion faqs={landingFaqs} />
               <div className="avi-faq-call">
                 <a
-                  href="tel:2155550142"
+                  href="tel:8023213332"
                   style={{
                     display: "inline-flex",
                     alignItems: "center",
@@ -1618,7 +1620,7 @@ export default function HomePage() {
                     textDecoration: "none",
                   }}
                 >
-                  Call (215) 555-0142
+                  Call (802) 321-3332
                 </a>
               </div>
             </div>

@@ -48,8 +48,8 @@ function serviceJsonLd(d: ServiceData) {
         "@id": "https://aviexteriors.com/#business",
         name: "AVI Exteriors LLC",
         image: "https://aviexteriors.com/logo.png",
-        telephone: "+1-215-555-0142",
-        email: "aviexteriorsllc@gmail.com",
+        telephone: "+1-802-321-3332",
+        email: "info@aviexteriors.com",
         priceRange: "$$",
         address: {
           "@type": "PostalAddress",
@@ -271,7 +271,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   {d.heroCtaPrimary}
                 </a>
                 <a
-                  href="tel:2155550142"
+                  href="tel:8023213332"
                   style={{
                     border: "2px solid rgba(255,255,255,0.55)",
                     color: "#fff",
@@ -1207,7 +1207,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             <FaqAccordion faqs={d.faqs} />
             <div className="avi-faq-call">
               <a
-                href="tel:2155550142"
+                href="tel:8023213332"
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
@@ -1224,7 +1224,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
                   textDecoration: "none",
                 }}
               >
-                Call (215) 555-0142
+                Call (802) 321-3332
               </a>
             </div>
           </div>
