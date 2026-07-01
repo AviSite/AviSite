@@ -41,8 +41,6 @@ next-env.d.ts
 # editor / OS
 .idea/
 *.swp
-
-# NOTE: .claude/ is intentionally NOT ignored — it's committed to sync settings
-# across your two machines. Remove it from the repo before publishing:
-#   git rm -r --cached .claude
-
+.design/
+.claude/
+*.md
