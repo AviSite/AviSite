@@ -496,7 +496,7 @@ export default function HomePage() {
               }}
             >
               <Image
-                src="/main hero.png"
+                src="/main hero.webp"
                 alt="finished home exterior — siding, windows and deck"
                 fill
                 priority
@@ -976,7 +976,7 @@ export default function HomePage() {
                 href="/decks"
                 linkLabel="Explore outdoor living"
                 photoLabel="deck & fence photo"
-                image="/deck/deck hero.png"
+                image="/deck/deck hero.webp"
               />
               <ServiceCard
                 num="02"
@@ -993,7 +993,7 @@ export default function HomePage() {
                 href="/siding"
                 linkLabel="Explore siding"
                 photoLabel="siding photo"
-                image="/siding/siding hero.png"
+                image="/siding/siding hero.webp"
               />
               <ServiceCard
                 num="03"
@@ -1010,7 +1010,7 @@ export default function HomePage() {
                 href="/windows"
                 linkLabel="Explore windows & doors"
                 photoLabel="windows & doors photo"
-                image="/windows/windows hero.png"
+                image="/windows/windows hero.webp"
               />
             </div>
           </section>
@@ -1303,7 +1303,7 @@ export default function HomePage() {
               >
                 <PhotoPlaceholder
                   bg={STRIPES.bento}
-                  src="/deck/4 deck/1.jpg"
+                  src="/deck/4 deck/1.webp"
                   alt="Ipe hardwood deck & glass railing — Langhorne, PA"
                   quality={90}
                   sizes="(max-width: 980px) 100vw, 420px"
@@ -1320,7 +1320,7 @@ export default function HomePage() {
               <Link href="/decks" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
                 <PhotoPlaceholder
                   bg={STRIPES.bento}
-                  src="/deck/5 deck/1.jpg"
+                  src="/deck/5 deck/1.webp"
                   alt="Cedar deck build & seal — Newtown, PA"
                   quality={90}
                   sizes="(max-width: 980px) 100vw, 280px"
@@ -1332,7 +1332,7 @@ export default function HomePage() {
               <Link href="/siding" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
                 <PhotoPlaceholder
                   bg={STRIPES.bento}
-                  src="/siding/4 siding/1.png"
+                  src="/siding/4 siding/1.webp"
                   alt="Two-tone siding & stone accent — Langhorne, PA"
                   quality={90}
                   sizes="(max-width: 980px) 100vw, 280px"
@@ -1344,7 +1344,7 @@ export default function HomePage() {
               <Link href="/windows" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
                 <PhotoPlaceholder
                   bg={STRIPES.bento}
-                  src="/windows/3 window/1.png"
+                  src="/windows/3 window/1.webp"
                   alt="Steel entry door & sidelights — Newtown, PA"
                   quality={90}
                   sizes="(max-width: 980px) 100vw, 280px"
@@ -1356,7 +1356,7 @@ export default function HomePage() {
               <Link href="/siding" className="avi-bento-tile" style={{ display: "block", position: "relative", height: "100%" }}>
                 <PhotoPlaceholder
                   bg={STRIPES.bento}
-                  src="/siding/7 siding/1.png"
+                  src="/siding/7 siding/1.webp"
                   alt="Insulated siding & trim — Newtown, PA"
                   quality={90}
                   sizes="(max-width: 980px) 100vw, 280px"

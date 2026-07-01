@@ -9,9 +9,9 @@ import type { SubService } from "@/lib/subservices";
 /** Each sub-service falls back to its parent hub's hero photo, so we never need
  *  a bespoke (and possibly missing) image per SEO page. */
 const HUB_HERO: Record<SubService["hub"], string> = {
-  decks: "/deck/deck hero.png",
-  siding: "/siding/siding hero.png",
-  windows: "/windows/windows hero.png",
+  decks: "/deck/deck hero.webp",
+  siding: "/siding/siding hero.webp",
+  windows: "/windows/windows hero.webp",
 };
 
 const eyebrow: React.CSSProperties = {

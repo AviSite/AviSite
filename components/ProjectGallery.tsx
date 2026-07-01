@@ -8,7 +8,7 @@ export interface GalleryImage {
   label: string;
   tag: string;
   caption: string;
-  /** Real photo source (e.g. "/siding/1 siding/2.jpg"). Falls back to the striped placeholder when unset. */
+  /** Real photo source (e.g. "/siding/1 siding/2.webp"). Falls back to the striped placeholder when unset. */
   src?: string;
 }
 

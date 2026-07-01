@@ -39,7 +39,6 @@ export const metadata: Metadata = {
   description:
     "AVI Exteriors LLC builds custom decks, fencing, energy-smart siding and replacement windows & doors for homeowners across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, written warranty. Free estimates.",
   robots: { index: true, follow: true },
-  icons: { icon: "/logo.png" },
   openGraph: {
     type: "website",
     images: ["/OG-image.png"],

@@ -148,10 +148,10 @@ export const fullHomeVinylReSide: ProjectData = {
   galleryIntro:
     "Tear-off, house wrap, new vinyl and finished trim — the same Levittown home through each stage of the re-side.",
   gallery: [
-    { src: "/siding/1 siding/1.png", label: "after — full-home vinyl re-side", tag: "After", caption: "New CertainTeed double-4 vinyl in Granite Gray with crisp white trim." },
-    { src: "/siding/1 siding/2.jpg", label: "after — front elevation", tag: "After", caption: "Clean, square lines down every run — no waves, no gaps." },
-    { src: "/siding/1 siding/3.jpg", label: "detail — window trim & wrap", tag: "Detail", caption: "Custom-bent aluminum trim wrapped tight around every window." },
-    { src: "/siding/1 siding/4.jpg", label: "detail — seamless gutters", tag: "Detail", caption: "Color-matched seamless K-style gutters and downspouts." },
+    { src: "/siding/1 siding/1.webp", label: "after — full-home vinyl re-side", tag: "After", caption: "New CertainTeed double-4 vinyl in Granite Gray with crisp white trim." },
+    { src: "/siding/1 siding/2.webp", label: "after — front elevation", tag: "After", caption: "Clean, square lines down every run — no waves, no gaps." },
+    { src: "/siding/1 siding/3.webp", label: "detail — window trim & wrap", tag: "Detail", caption: "Custom-bent aluminum trim wrapped tight around every window." },
+    { src: "/siding/1 siding/4.webp", label: "detail — seamless gutters", tag: "Detail", caption: "Color-matched seamless K-style gutters and downspouts." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -254,9 +254,9 @@ export const jamesHardieFiberCementRefresh: ProjectData = {
   galleryIntro:
     "Tear-off, dry-in, new HardiePlank and finished trim — the same Yardley colonial through each stage of the refresh.",
   gallery: [
-    { src: "/siding/2 siding/1.png", label: "after — James Hardie fiber-cement refresh", tag: "After", caption: "James Hardie HardiePlank in Arctic White with crisp charcoal trim accents." },
-    { src: "/siding/2 siding/2.jpg", label: "after — side elevation", tag: "After", caption: "Consistent reveal down every course — straight, square and built to last." },
-    { src: "/siding/2 siding/3.jpg", label: "detail — Cedarmill texture & trim", tag: "Detail", caption: "Color-through Cedarmill boards with crisp custom trim — the warmth of wood with none of the upkeep." },
+    { src: "/siding/2 siding/1.webp", label: "after — James Hardie fiber-cement refresh", tag: "After", caption: "James Hardie HardiePlank in Arctic White with crisp charcoal trim accents." },
+    { src: "/siding/2 siding/2.webp", label: "after — side elevation", tag: "After", caption: "Consistent reveal down every course — straight, square and built to last." },
+    { src: "/siding/2 siding/3.webp", label: "detail — Cedarmill texture & trim", tag: "Detail", caption: "Color-through Cedarmill boards with crisp custom trim — the warmth of wood with none of the upkeep." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -358,10 +358,10 @@ export const insulatedSidingTrim: ProjectData = {
   galleryIntro:
     "Tear-off, house wrap, insulated panels and new trim — the same Newtown two-story through each stage of the re-side.",
   gallery: [
-    { src: "/siding/7 siding/1.png", label: "after — insulated siding & trim", tag: "After", caption: "Insulated double-4 vinyl with crisp white trim — flat, dent-resistant courses down every run." },
-    { src: "/siding/7 siding/2.jpg", label: "after — side elevation", tag: "After", caption: "Straight, even courses wrapping the home — no waves, no gaps." },
-    { src: "/siding/7 siding/3.jpg", label: "detail — trim & corners", tag: "Detail", caption: "Custom-bent trim wrapping every window and corner clean." },
-    { src: "/siding/7 siding/4.jpg", label: "after — full elevation", tag: "After", caption: "A warmer, quieter, low-maintenance exterior front to back." },
+    { src: "/siding/7 siding/1.webp", label: "after — insulated siding & trim", tag: "After", caption: "Insulated double-4 vinyl with crisp white trim — flat, dent-resistant courses down every run." },
+    { src: "/siding/7 siding/2.webp", label: "after — side elevation", tag: "After", caption: "Straight, even courses wrapping the home — no waves, no gaps." },
+    { src: "/siding/7 siding/3.webp", label: "detail — trim & corners", tag: "Detail", caption: "Custom-bent trim wrapping every window and corner clean." },
+    { src: "/siding/7 siding/4.webp", label: "after — full elevation", tag: "After", caption: "A warmer, quieter, low-maintenance exterior front to back." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -463,8 +463,8 @@ export const twoToneSidingStone: ProjectData = {
   galleryIntro:
     "One flat color to a two-tone body with a stone accent — the same Langhorne ranch through each stage.",
   gallery: [
-    { src: "/siding/4 siding/1.png", label: "after — two-tone siding & stone accent", tag: "After", caption: "Pewter body, Linen gables and a gray stone wainscot anchoring the entry." },
-    { src: "/siding/4 siding/2.jpg", label: "detail — stone & trim", tag: "Detail", caption: "Stone meeting crisp custom trim — clean lines, proper flashing, a stronger entry." },
+    { src: "/siding/4 siding/1.webp", label: "after — two-tone siding & stone accent", tag: "After", caption: "Pewter body, Linen gables and a gray stone wainscot anchoring the entry." },
+    { src: "/siding/4 siding/2.webp", label: "detail — stone & trim", tag: "Detail", caption: "Stone meeting crisp custom trim — clean lines, proper flashing, a stronger entry." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -566,8 +566,8 @@ export const sidingSeamlessGutters: ProjectData = {
   galleryIntro:
     "New vinyl and on-site-formed seamless gutters — the same Bristol home through each stage.",
   gallery: [
-    { src: "/siding/6 siding/1.jpg", label: "after — siding & seamless gutters", tag: "After", caption: "New double-4 vinyl with color-matched seamless gutters and crisp trim." },
-    { src: "/siding/6 siding/2.jpg", label: "after — finished elevation", tag: "After", caption: "Clean, square courses with a capped eave line — no joints, no sag." },
+    { src: "/siding/6 siding/1.webp", label: "after — siding & seamless gutters", tag: "After", caption: "New double-4 vinyl with color-matched seamless gutters and crisp trim." },
+    { src: "/siding/6 siding/2.webp", label: "after — finished elevation", tag: "After", caption: "Clean, square courses with a capped eave line — no joints, no sag." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -670,8 +670,8 @@ export const stormDamageSidingReplacement: ProjectData = {
   galleryIntro:
     "Storm damage, same-day securing and a color-matched repair — the same Doylestown home through each stage.",
   gallery: [
-    { src: "/siding/10 siding/1.png", label: "after — storm-damage siding replacement", tag: "After", caption: "New double-4 vinyl matched to the existing color and profile — repaired courses blended into one continuous, weather-tight wall." },
-    { src: "/siding/10 siding/2.jpg", label: "after — finished elevation", tag: "After", caption: "Clean, square courses down every run — back to weather-tight with no visible patch." },
+    { src: "/siding/10 siding/1.webp", label: "after — storm-damage siding replacement", tag: "After", caption: "New double-4 vinyl matched to the existing color and profile — repaired courses blended into one continuous, weather-tight wall." },
+    { src: "/siding/10 siding/2.webp", label: "after — finished elevation", tag: "After", caption: "Clean, square courses down every run — back to weather-tight with no visible patch." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -776,7 +776,7 @@ export const trexCompositeDeckPergola: ProjectData = {
   galleryIntro:
     "Gray composite boards, white vinyl railing and a clean step down to the yard — the finished Levittown deck.",
   gallery: [
-    { src: "/deck/1 deck/1.png", label: "after — gray composite deck & vinyl railing", tag: "After", caption: "Low-sheen gray composite picture-framed with a contrasting border, wrapped in crisp white vinyl railing against a new privacy fence." },
+    { src: "/deck/1 deck/1.webp", label: "after — gray composite deck & vinyl railing", tag: "After", caption: "Low-sheen gray composite picture-framed with a contrasting border, wrapped in crisp white vinyl railing against a new privacy fence." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -878,8 +878,8 @@ export const twoTierBackyardDeck: ProjectData = {
   galleryIntro:
     "The fresh code-built frame and the finished warm composite platform with wraparound steps — the same Yardley sunroom deck through the build.",
   gallery: [
-    { src: "/deck/2 deck/1.jpg", label: "after — composite platform deck & steps", tag: "After", caption: "Warm wood-tone composite, picture-framed, with wide steps wrapping the front corner onto the paver patio." },
-    { src: "/deck/2 deck/2.jpg", label: "during — code-built platform frame", tag: "During", caption: "Frost-depth footings and a level, properly spanned frame going in before the composite boards." },
+    { src: "/deck/2 deck/1.webp", label: "after — composite platform deck & steps", tag: "After", caption: "Warm wood-tone composite, picture-framed, with wide steps wrapping the front corner onto the paver patio." },
+    { src: "/deck/2 deck/2.webp", label: "during — code-built platform frame", tag: "During", caption: "Frost-depth footings and a level, properly spanned frame going in before the composite boards." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -981,10 +981,10 @@ export const cedarDeckCafeLighting: ProjectData = {
   galleryIntro:
     "Weathered gray cedar pulled back to a rich, sealed tone — the same Newtown deck and staircase, before and after.",
   gallery: [
-    { src: "/deck/5 deck/1.jpg", label: "after — sealed cedar deck", tag: "After", caption: "Cedar sealed to a deep, rich tone with the grain glowing through, framed by crisp white railing." },
-    { src: "/deck/5 deck/3.jpg", label: "after — sealed cedar staircase", tag: "After", caption: "The staircase refinished to match — warm, rich treads down to the yard." },
-    { src: "/deck/5 deck/2.jpg", label: "before — weathered gray deck", tag: "Before", caption: "Flat, weathered gray cedar that had lost its warmth and grain." },
-    { src: "/deck/5 deck/4.jpg", label: "before — weathered staircase", tag: "Before", caption: "The dull, gray staircase before sanding, cleaning and sealing." },
+    { src: "/deck/5 deck/1.webp", label: "after — sealed cedar deck", tag: "After", caption: "Cedar sealed to a deep, rich tone with the grain glowing through, framed by crisp white railing." },
+    { src: "/deck/5 deck/3.webp", label: "after — sealed cedar staircase", tag: "After", caption: "The staircase refinished to match — warm, rich treads down to the yard." },
+    { src: "/deck/5 deck/2.webp", label: "before — weathered gray deck", tag: "Before", caption: "Flat, weathered gray cedar that had lost its warmth and grain." },
+    { src: "/deck/5 deck/4.webp", label: "before — weathered staircase", tag: "Before", caption: "The dull, gray staircase before sanding, cleaning and sealing." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1086,9 +1086,9 @@ export const poolsideDeckResurface: ProjectData = {
   galleryIntro:
     "Rich ipe hardwood and frameless glass railing along an elevated, wooded run — the finished Langhorne deck.",
   gallery: [
-    { src: "/deck/4 deck/1.jpg", label: "after — ipe hardwood deck & glass railing", tag: "After", caption: "Rich ipe running the length of the black contemporary home, with frameless glass railing keeping the wooded views open." },
-    { src: "/deck/4 deck/2.jpg", label: "after — elevated hardwood run", tag: "After", caption: "The elevated deck stretching along the back of the house, glass railing on slim black posts." },
-    { src: "/deck/4 deck/3.jpg", label: "detail — sealed ipe & glass", tag: "Detail", caption: "Dense, sealed ipe boards laid tight against frameless glass — deep tone, clean modern line." },
+    { src: "/deck/4 deck/1.webp", label: "after — ipe hardwood deck & glass railing", tag: "After", caption: "Rich ipe running the length of the black contemporary home, with frameless glass railing keeping the wooded views open." },
+    { src: "/deck/4 deck/2.webp", label: "after — elevated hardwood run", tag: "After", caption: "The elevated deck stretching along the back of the house, glass railing on slim black posts." },
+    { src: "/deck/4 deck/3.webp", label: "detail — sealed ipe & glass", tag: "Detail", caption: "Dense, sealed ipe boards laid tight against frameless glass — deep tone, clean modern line." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1190,8 +1190,8 @@ export const coveredPorchDeckCombo: ProjectData = {
   galleryIntro:
     "The open wood deck and the covered porch roof beside it — one connected pressure-treated structure in Bristol.",
   gallery: [
-    { src: "/deck/3 deck/2.jpg", label: "after — covered porch roof", tag: "After", caption: "A structural shed roof on posts and beams covering one section of the deck — a rain-tight, shaded porch over a sturdy wood railing." },
-    { src: "/deck/3 deck/1.jpg", label: "after — open wood deck", tag: "After", caption: "The adjoining open section in fresh pressure-treated wood, with a matching railing, off the back of the house." },
+    { src: "/deck/3 deck/2.webp", label: "after — covered porch roof", tag: "After", caption: "A structural shed roof on posts and beams covering one section of the deck — a rain-tight, shaded porch over a sturdy wood railing." },
+    { src: "/deck/3 deck/1.webp", label: "after — open wood deck", tag: "After", caption: "The adjoining open section in fresh pressure-treated wood, with a matching railing, off the back of the house." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1293,10 +1293,10 @@ export const wraparoundHillsideDeck: ProjectData = {
   galleryIntro:
     "Worn gray treads taped and rebuilt, then finished in a warm two-tone — the same Doylestown porch and staircase, before and after.",
   gallery: [
-    { src: "/deck/6 deck/1.jpg", label: "after — restored front staircase", tag: "After", caption: "Rebuilt treads in a warm terracotta finish against gray risers, with fresh wood-and-gray railing framing the entry." },
-    { src: "/deck/6 deck/2.jpg", label: "after — restored porch floor", tag: "After", caption: "The porch floor sealed and finished in a rich terracotta tone, crisp against the original trim." },
-    { src: "/deck/6 deck/4.jpg", label: "during — fresh railing & raw treads", tag: "During", caption: "New wood posts and railing fitted, treads rebuilt and ready for finish." },
-    { src: "/deck/6 deck/3.jpg", label: "before — taped, weathered staircase", tag: "Before", caption: "Worn, gray treads taped off for prep before rebuilding and refinishing." },
+    { src: "/deck/6 deck/1.webp", label: "after — restored front staircase", tag: "After", caption: "Rebuilt treads in a warm terracotta finish against gray risers, with fresh wood-and-gray railing framing the entry." },
+    { src: "/deck/6 deck/2.webp", label: "after — restored porch floor", tag: "After", caption: "The porch floor sealed and finished in a rich terracotta tone, crisp against the original trim." },
+    { src: "/deck/6 deck/4.webp", label: "during — fresh railing & raw treads", tag: "During", caption: "New wood posts and railing fitted, treads rebuilt and ready for finish." },
+    { src: "/deck/6 deck/3.webp", label: "before — taped, weathered staircase", tag: "Before", caption: "Worn, gray treads taped off for prep before rebuilding and refinishing." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1401,8 +1401,8 @@ export const fullHomeWindowReplacement: ProjectData = {
   galleryIntro:
     "Old units out, new windows set, flashed and trimmed — the same Levittown home through each stage of the replacement.",
   gallery: [
-    { src: "/windows/1 window/1.png", label: "after — full-home window replacement", tag: "After", caption: "Crisp new double-hung windows across the whole elevation." },
-    { src: "/windows/1 window/2.jpg", label: "after — exterior elevation", tag: "After", caption: "Low-E, argon-filled dual-pane units set plumb and clean throughout." },
+    { src: "/windows/1 window/1.webp", label: "after — full-home window replacement", tag: "After", caption: "Crisp new double-hung windows across the whole elevation." },
+    { src: "/windows/1 window/2.webp", label: "after — exterior elevation", tag: "After", caption: "Low-E, argon-filled dual-pane units set plumb and clean throughout." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1505,7 +1505,7 @@ export const bayWindowCasementInstall: ProjectData = {
   galleryIntro:
     "Old window out, bay framed and supported, casements set and finished — the same Yardley living room through each stage.",
   gallery: [
-    { src: "/windows/2 window/1.png", label: "after — bay window & casement install", tag: "After", caption: "A projecting bay flanked by crank-out casements, flooding the room with light." },
+    { src: "/windows/2 window/1.webp", label: "after — bay window & casement install", tag: "After", caption: "A projecting bay flanked by crank-out casements, flooding the room with light." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1608,7 +1608,7 @@ export const steelEntryDoorSidelights: ProjectData = {
   galleryIntro:
     "Old door out, new frame and sill, steel door and sidelights set — the same Newtown entry through each stage.",
   gallery: [
-    { src: "/windows/3 window/1.png", label: "after — steel entry door & sidelights", tag: "After", caption: "A secure insulated steel entry flanked by light-filled glass sidelights — a brighter, more welcoming front." },
+    { src: "/windows/3 window/1.webp", label: "after — steel entry door & sidelights", tag: "After", caption: "A secure insulated steel entry flanked by light-filled glass sidelights — a brighter, more welcoming front." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1711,7 +1711,7 @@ export const slidingPatioDoorReplacement: ProjectData = {
   galleryIntro:
     "Old slider out, opening prepped, new insulated door set and trimmed — the same Langhorne back wall through each stage.",
   gallery: [
-    { src: "/windows/8 windows/1.png", label: "after — sliding patio door replacement", tag: "After", caption: "A smooth-gliding insulated patio door — Low-E tempered glass, sealed and secure." },
+    { src: "/windows/8 windows/1.webp", label: "after — sliding patio door replacement", tag: "After", caption: "A smooth-gliding insulated patio door — Low-E tempered glass, sealed and secure." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1814,8 +1814,8 @@ export const casementWindowsRenovation: ProjectData = {
   galleryIntro:
     "Old sashes out, casements set, flashed and trimmed — the same Bristol home through each stage of the renovation.",
   gallery: [
-    { src: "/windows/5 window/1.jpg", label: "after — casement windows renovation", tag: "After", caption: "Crank-out casements with slim frames and Low-E glass — full airflow, a clean view." },
-    { src: "/windows/5 window/2.jpg", label: "after — clear, slim-frame view", tag: "After", caption: "Sashes compressing tight to the frame for a draft-free, efficient close." },
+    { src: "/windows/5 window/1.webp", label: "after — casement windows renovation", tag: "After", caption: "Crank-out casements with slim frames and Low-E glass — full airflow, a clean view." },
+    { src: "/windows/5 window/2.webp", label: "after — clear, slim-frame view", tag: "After", caption: "Sashes compressing tight to the frame for a draft-free, efficient close." },
   ],
 
   materialsEyebrow: "Materials & scope",
@@ -1917,7 +1917,7 @@ export const stormDoorAddition: ProjectData = {
   galleryIntro:
     "Measured, fitted and hung with closer and lock set — the same Doylestown entry through each stage of the addition.",
   gallery: [
-    { src: "/windows/6 window/1.jpg", label: "after — storm door addition", tag: "After", caption: "A full-view storm door with an interchangeable screen — a protected, flexible entry that still looks intentional." },
+    { src: "/windows/6 window/1.webp", label: "after — storm door addition", tag: "After", caption: "A full-view storm door with an interchangeable screen — a protected, flexible entry that still looks intentional." },
   ],
 
   materialsEyebrow: "Materials & scope",
