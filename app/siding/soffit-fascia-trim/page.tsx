@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: soffitFasciaTrim.ogTitle,
     description: soffitFasciaTrim.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

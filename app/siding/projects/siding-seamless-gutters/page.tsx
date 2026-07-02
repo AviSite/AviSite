@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: sidingSeamlessGutters.ogTitle,
     description: sidingSeamlessGutters.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

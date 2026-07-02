@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: poolsideDeckResurface.ogTitle,
     description: poolsideDeckResurface.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

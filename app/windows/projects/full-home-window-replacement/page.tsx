@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: fullHomeWindowReplacement.ogTitle,
     description: fullHomeWindowReplacement.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

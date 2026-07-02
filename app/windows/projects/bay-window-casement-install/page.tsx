@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: bayWindowCasementInstall.ogTitle,
     description: bayWindowCasementInstall.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

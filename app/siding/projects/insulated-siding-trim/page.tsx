@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: insulatedSidingTrim.ogTitle,
     description: insulatedSidingTrim.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

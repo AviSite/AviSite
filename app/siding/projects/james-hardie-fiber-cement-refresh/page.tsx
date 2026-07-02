@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: jamesHardieFiberCementRefresh.ogTitle,
     description: jamesHardieFiberCementRefresh.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

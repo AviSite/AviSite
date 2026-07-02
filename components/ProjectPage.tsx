@@ -102,6 +102,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
       >
         <Navbar activeNav={d.activeNav} variant="service" />
 
+        <main>
         {/* breadcrumb */}
         <nav
           className="avi-pad"
@@ -745,6 +746,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
             </p>
           </div>
         </section>
+        </main>
 
         <Footer />
       </div>

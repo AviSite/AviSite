@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: bayBowWindows.ogTitle,
     description: bayBowWindows.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

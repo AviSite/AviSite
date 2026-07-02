@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "website",
     title: deckRailing.ogTitle,
     description: deckRailing.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

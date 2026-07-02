@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     type: "article",
     title: cedarDeckCafeLighting.ogTitle,
     description: cedarDeckCafeLighting.ogDescription,
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

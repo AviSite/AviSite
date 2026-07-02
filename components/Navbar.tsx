@@ -86,10 +86,19 @@ export default function Navbar({
   /** Accepted for call-site compatibility; nav anchors are page-local. */
   variant?: "landing" | "service";
 }) {
-  // Every page (landing + service) has its own #estimate section, so Contact /
-  // the CTA stay local anchors.
-  const contactHref = "#estimate";
   const pathname = usePathname();
+
+  // Landing, hub and sub-service pages render their own #estimate form, so the
+  // CTA stays a local anchor there. Project pages don't have one — send those
+  // to their hub's form; anything else (privacy, 404) goes to the landing form.
+  const projectHub = pathname.match(/^\/(decks|siding|windows)\/projects\//)?.[1];
+  const hasLocalForm =
+    pathname === "/" || /^\/(decks|siding|windows)(\/[\w-]+)?\/?$/.test(pathname);
+  const contactHref = projectHub
+    ? `/${projectHub}#estimate`
+    : hasLocalForm
+      ? "#estimate"
+      : "/#estimate";
 
   const [openHub, setOpenHub] = useState<HubKey | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);

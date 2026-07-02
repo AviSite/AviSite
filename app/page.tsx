@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     title: "AVI Exteriors | Decks, Siding, Fencing & Windows",
     description:
       "Exteriors built to outlast the seasons. Decks, fencing, siding and windows across Lower Bucks & South Jersey. Free estimates.",
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 
@@ -474,6 +474,7 @@ export default function HomePage() {
         >
           <Navbar activeNav="home" variant="landing" />
 
+          <main>
           {/* hero */}
           <section
             className="avi-pad"
@@ -1635,6 +1636,7 @@ export default function HomePage() {
           >
             <LandingEstimateForm />
           </section>
+          </main>
 
           <Footer />
         </div>

@@ -118,6 +118,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
       >
         <Navbar activeNav={d.activeNav} variant="service" />
 
+        <main>
         {/* hero (landing-style boxed hero with a background photo) */}
         <section
           className="avi-pad"
@@ -1246,6 +1247,7 @@ export default function ServicePage({ data: d }: { data: ServiceData }) {
             />
           </div>
         </section>
+        </main>
 
         <Footer />
       </div>

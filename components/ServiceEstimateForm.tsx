@@ -191,8 +191,9 @@ export default function ServiceEstimateForm({
         ) : (
           <>
             <div style={field}>
-              <label style={labelStyle}>Full name</label>
+              <label htmlFor="sest-name" style={labelStyle}>Full name</label>
               <input
+                id="sest-name"
                 className="avi-input"
                 type="text"
                 name="name"
@@ -205,8 +206,9 @@ export default function ServiceEstimateForm({
               />
             </div>
             <div style={field}>
-              <label style={labelStyle}>Phone</label>
+              <label htmlFor="sest-phone" style={labelStyle}>Phone</label>
               <input
+                id="sest-phone"
                 className="avi-input"
                 type="tel"
                 name="phone"
@@ -221,8 +223,9 @@ export default function ServiceEstimateForm({
               />
             </div>
             <div style={field}>
-              <label style={labelStyle}>Email</label>
+              <label htmlFor="sest-email" style={labelStyle}>Email</label>
               <input
+                id="sest-email"
                 className="avi-input"
                 type="email"
                 name="email"
@@ -234,8 +237,9 @@ export default function ServiceEstimateForm({
               />
             </div>
             <div style={field}>
-              <label style={labelStyle}>{selectLabel}</label>
+              <label htmlFor="sest-project-type" style={labelStyle}>{selectLabel}</label>
               <select
+                id="sest-project-type"
                 className="avi-input"
                 name="projectType"
                 required
@@ -247,8 +251,9 @@ export default function ServiceEstimateForm({
               </select>
             </div>
             <div style={{ ...field, gridColumn: "1 / -1" }}>
-              <label style={labelStyle}>Project address</label>
+              <label htmlFor="sest-address" style={labelStyle}>Project address</label>
               <input
+                id="sest-address"
                 className="avi-input"
                 type="text"
                 name="address"
@@ -259,8 +264,9 @@ export default function ServiceEstimateForm({
               />
             </div>
             <div style={{ ...field, gridColumn: "1 / -1" }}>
-              <label style={labelStyle}>Tell us about your project</label>
+              <label htmlFor="sest-details" style={labelStyle}>Tell us about your project</label>
               <textarea
+                id="sest-details"
                 className="avi-textarea"
                 name="details"
                 rows={3}

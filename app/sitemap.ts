@@ -1,30 +1,16 @@
 import type { MetadataRoute } from "next";
 import { allProjects } from "@/lib/projects";
+import { allSubServices } from "@/lib/subservices";
 
 const BASE = "https://aviexteriors.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const hubs = ["", "/decks", "/siding", "/windows"];
-  const subServices = [
-    "/decks/composite-decking",
-    "/decks/custom-deck-building",
-    "/decks/deck-repair-restoration",
-    "/decks/deck-staining-sealing",
-    "/decks/deck-railing-installation",
-    "/decks/pergolas-covered-decks",
-    "/decks/fencing-gates",
-    "/siding/vinyl-siding",
-    "/siding/insulated-siding",
-    "/siding/fiber-cement-siding",
-    "/siding/soffit-fascia-trim",
-    "/siding/seamless-gutters",
-    "/siding/siding-repair-replacement",
-    "/windows/replacement-windows",
-    "/windows/bay-bow-windows",
-    "/windows/entry-doors",
-    "/windows/patio-sliding-doors",
-    "/windows/storm-doors",
-  ];
+  // Derived from the same data as the nav/mega-menu, so a new sub-service page
+  // lands in the sitemap automatically instead of a hand-maintained list.
+  const subServices = Object.values(allSubServices).map(
+    (s) => `/${s.hub}/${s.slug}`,
+  );
   const projects = Object.values(allProjects).map(
     (p) => `/${p.hub}/projects/${p.slug}`,
   );

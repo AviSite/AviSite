@@ -109,6 +109,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
       >
         <Navbar activeNav={d.activeNav} variant="service" />
 
+        <main>
         {/* hero */}
         <section
           className="avi-hero-split"
@@ -873,6 +874,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
             </p>
           </div>
         </section>
+        </main>
 
         <Footer />
       </div>

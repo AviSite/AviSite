@@ -41,11 +41,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/OG-image.png"],
+    images: ["/OG-image.jpg"],
   },
 };
 

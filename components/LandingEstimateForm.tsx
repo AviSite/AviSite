@@ -268,8 +268,9 @@ export default function LandingEstimateForm() {
               }}
             >
               <div style={fieldWrap}>
-                <label style={labelStyle}>Full name</label>
+                <label htmlFor="lest-name" style={labelStyle}>Full name</label>
                 <input
+                  id="lest-name"
                   className="avi-input"
                   type="text"
                   name="name"
@@ -282,8 +283,9 @@ export default function LandingEstimateForm() {
                 />
               </div>
               <div style={fieldWrap}>
-                <label style={labelStyle}>Phone</label>
+                <label htmlFor="lest-phone" style={labelStyle}>Phone</label>
                 <input
+                  id="lest-phone"
                   className="avi-input"
                   type="tel"
                   name="phone"
@@ -298,8 +300,9 @@ export default function LandingEstimateForm() {
                 />
               </div>
               <div style={fieldWrap}>
-                <label style={labelStyle}>Email</label>
+                <label htmlFor="lest-email" style={labelStyle}>Email</label>
                 <input
+                  id="lest-email"
                   className="avi-input"
                   type="email"
                   name="email"
@@ -311,8 +314,9 @@ export default function LandingEstimateForm() {
                 />
               </div>
               <div style={fieldWrap}>
-                <label style={labelStyle}>Address / Zip</label>
+                <label htmlFor="lest-address" style={labelStyle}>Address / Zip</label>
                 <input
+                  id="lest-address"
                   className="avi-input"
                   type="text"
                   name="address"
@@ -332,14 +336,20 @@ export default function LandingEstimateForm() {
                 marginTop: "22px",
               }}
             >
-              <label style={labelStyle}>Service needed</label>
-              <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+              {/* Not a real <label> — it names the button group, not a form control. */}
+              <span id="lest-service-label" style={labelStyle}>Service needed</span>
+              <div
+                role="group"
+                aria-labelledby="lest-service-label"
+                style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}
+              >
                 {SERVICES.map((s) => {
                   const on = service === s;
                   return (
                     <button
                       key={s}
                       type="button"
+                      aria-pressed={on}
                       onClick={() => setService(s)}
                       style={{
                         fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -372,8 +382,9 @@ export default function LandingEstimateForm() {
                 marginTop: "22px",
               }}
             >
-              <label style={labelStyle}>Project details</label>
+              <label htmlFor="lest-details" style={labelStyle}>Project details</label>
               <textarea
+                id="lest-details"
                 className="avi-textarea"
                 name="details"
                 rows={3}

@@ -151,6 +151,7 @@ export default function PrivacyPolicyPage() {
       <div style={{ background: "#ffffff", color: "#15233a" }}>
         <Navbar />
 
+        <main>
         {/* header */}
         <section
           className="avi-pad"
@@ -275,6 +276,7 @@ export default function PrivacyPolicyPage() {
             </div>
           </div>
         </section>
+        </main>
 
         <Footer />
       </div>

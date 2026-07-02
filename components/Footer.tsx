@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 const heading: React.CSSProperties = {
   fontFamily: "var(--font-barlow-condensed),sans-serif",
@@ -24,6 +27,20 @@ const legalLink: React.CSSProperties = {
 };
 
 export default function Footer() {
+  const pathname = usePathname();
+
+  // Same rule as the Navbar: pages without their own #estimate form (project
+  // pages, privacy) send the CTA to the hub's / landing form instead of a dead
+  // local anchor.
+  const projectHub = pathname.match(/^\/(decks|siding|windows)\/projects\//)?.[1];
+  const hasLocalForm =
+    pathname === "/" || /^\/(decks|siding|windows)(\/[\w-]+)?\/?$/.test(pathname);
+  const contactHref = projectHub
+    ? `/${projectHub}#estimate`
+    : hasLocalForm
+      ? "#estimate"
+      : "/#estimate";
+
   return (
     <footer
       className="avi-pad"
@@ -96,7 +113,7 @@ export default function Footer() {
             <Link href="/windows" style={colLink}>
               Windows &amp; Doors
             </Link>
-            <a href="#estimate" style={colLink}>
+            <a href={contactHref} style={colLink}>
               Free Estimate
             </a>
           </div>
@@ -136,10 +153,7 @@ export default function Footer() {
             <Link href="/#reviews" style={colLink}>
               Reviews
             </Link>
-            <Link href="/#faq" style={colLink}>
-              Financing
-            </Link>
-            <a href="#estimate" style={colLink}>
+            <a href={contactHref} style={colLink}>
               Contact
             </a>
           </div>
