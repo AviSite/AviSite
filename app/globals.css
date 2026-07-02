@@ -523,6 +523,11 @@ html {
     left: -4px !important;
     width: calc(100% + 64px) !important;
     height: calc(100% + 175px) !important;
+    /* Nudge the map content larger on phones without bumping the whole zoom
+       level (z is integer-only). Scaling from center keeps it aligned; the
+       oversized iframe above leaves enough bleed so edges don't show. */
+    transform: scale(1.50);
+    transform-origin: center;
   }
 }
 

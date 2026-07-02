@@ -78,7 +78,9 @@ export default function ProjectGallery({
               alt=""
               fill
               quality={30}
-              sizes="(max-width: 980px) 100vw, 1400px"
+              // Blurred by 28px anyway — a small variant looks identical and is
+              // a fraction of the download of the old full-width request.
+              sizes="400px"
               style={{
                 objectFit: "cover",
                 filter: "blur(28px) saturate(1.1)",
@@ -156,6 +158,32 @@ export default function ProjectGallery({
               </svg>
             </button>
           </>
+        )}
+
+        {/* Hidden preload of the neighboring slides so swiping shows them
+            instantly instead of waiting on the network. Same sizes/quality as
+            the visible slide -> same optimized URL -> warm browser cache.
+            loading="eager" is required: lazy images inside display:none never
+            fire. */}
+        {multiple && (
+          <div style={{ display: "none" }} aria-hidden>
+            {[(index + 1) % slides.length, (index - 1 + slides.length) % slides.length]
+              .filter((i, pos, arr) => i !== index && arr.indexOf(i) === pos)
+              .map((i) =>
+                slides[i].src ? (
+                  <Image
+                    key={slides[i].src}
+                    src={slides[i].src!}
+                    alt=""
+                    width={1400}
+                    height={900}
+                    quality={90}
+                    sizes="(max-width: 980px) 100vw, 1400px"
+                    loading="eager"
+                  />
+                ) : null
+              )}
+          </div>
         )}
       </div>
 
