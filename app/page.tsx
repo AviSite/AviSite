@@ -184,7 +184,17 @@ function ServiceCard({
     </span>
   );
   return (
-    <article style={{ background: "#f8f9fc", display: "flex", flexDirection: "column" }}>
+    <Link
+      href={href}
+      className="avi-service-card"
+      style={{
+        background: "#f8f9fc",
+        display: "flex",
+        flexDirection: "column",
+        textDecoration: "none",
+        color: "inherit",
+      }}
+    >
       {image ? (
         <div style={{ position: "relative", height: "190px", overflow: "hidden" }}>
           <Image
@@ -249,8 +259,8 @@ function ServiceCard({
             </Bullet>
           ))}
         </ul>
-        <Link
-          href={href}
+        <span
+          className="avi-service-card-link"
           style={{
             marginTop: "22px",
             display: "inline-flex",
@@ -266,9 +276,9 @@ function ServiceCard({
           }}
         >
           {linkLabel} →
-        </Link>
+        </span>
       </div>
-    </article>
+    </Link>
   );
 }
 

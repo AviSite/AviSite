@@ -365,7 +365,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
         </section>
 
         {/* overview prose */}
-        <section className="avi-pad" style={{ padding: "78px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}>
+        <section className="avi-pad" style={{ padding: "78px 56px", background: "#ffffff" }}>
           <div
             className="avi-grid-2-uneven"
             data-reveal-group
@@ -373,16 +373,134 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
               display: "grid",
               gridTemplateColumns: "0.85fr 1.15fr",
               gap: "56px",
-              alignItems: "start",
+              alignItems: "stretch",
             }}
           >
-            <div>
-              <span style={eyebrow}>{d.overviewEyebrow}</span>
-              <h2 className="avi-h2" style={{ ...h2Base, maxWidth: "420px" }}>
-                {d.overviewTitle}
-              </h2>
+            {/* anchor card — dark, mirrors the landing "Why AVI" block */}
+            <div
+              style={{
+                position: "relative",
+                background: "#15233a",
+                borderRadius: "12px",
+                padding: "44px 40px",
+                overflow: "hidden",
+              }}
+            >
+              <div
+                style={{
+                  position: "absolute",
+                  inset: 0,
+                  backgroundImage:
+                    "linear-gradient(rgba(125,150,190,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(125,150,190,0.06) 1px,transparent 1px)",
+                  backgroundSize: "42px 42px",
+                }}
+              />
+              <div
+                style={{
+                  position: "absolute",
+                  left: 0,
+                  top: 0,
+                  bottom: 0,
+                  width: "5px",
+                  background: "#EE6C12",
+                }}
+              />
+              <div style={{ position: "relative", zIndex: 2 }}>
+                <div
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "10px",
+                    marginBottom: "18px",
+                  }}
+                >
+                  <span style={{ width: "28px", height: "3px", background: "#EE6C12" }} />
+                  <span
+                    style={{
+                      fontFamily: "var(--font-space-grotesk),monospace",
+                      fontWeight: 500,
+                      fontSize: "13px",
+                      letterSpacing: "0.16em",
+                      textTransform: "uppercase",
+                      color: "#EE6C12",
+                    }}
+                  >
+                    {d.overviewEyebrow}
+                  </span>
+                </div>
+                <h2
+                  className="avi-h2"
+                  style={{
+                    fontFamily: "var(--font-barlow-condensed),sans-serif",
+                    fontWeight: 700,
+                    fontSize: "42px",
+                    lineHeight: 0.98,
+                    color: "#fff",
+                    maxWidth: "420px",
+                  }}
+                >
+                  {d.overviewTitle}
+                </h2>
+                <ul
+                  style={{
+                    listStyle: "none",
+                    margin: "30px 0 0",
+                    padding: 0,
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "14px",
+                  }}
+                >
+                  {d.heroBadges.map((b, i) => (
+                    <li
+                      key={b}
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "12px",
+                        paddingBottom: i === d.heroBadges.length - 1 ? 0 : "14px",
+                        borderBottom:
+                          i === d.heroBadges.length - 1
+                            ? undefined
+                            : "1px solid rgba(255,255,255,0.1)",
+                        fontFamily: "var(--font-barlow-condensed),sans-serif",
+                        fontWeight: 600,
+                        fontSize: "18px",
+                        color: "#fff",
+                      }}
+                    >
+                      <span
+                        style={{
+                          flex: "none",
+                          width: "24px",
+                          height: "24px",
+                          borderRadius: "50%",
+                          background: "#EE6C12",
+                          color: "#fff",
+                          fontSize: "12px",
+                          fontWeight: 700,
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                        }}
+                      >
+                        ✓
+                      </span>
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
+            <div
+              className="avi-overview-prose"
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                gap: "18px",
+              }}
+            >
               {d.overviewParagraphs.map((p, i) => (
                 <p
                   key={i}
@@ -402,7 +520,7 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
         {/* what's included */}
         <section
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "74px 56px", background: "#ffffff" }}
         >
           <div
             data-reveal
@@ -546,13 +664,12 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
 
         {/* process */}
         <section
-          className="avi-pad"
+          className="avi-pad avi-process-section"
           style={{
             position: "relative",
             padding: "84px 56px",
             background: "#15233a",
             overflow: "hidden",
-            borderTop: "1px solid #e0e4ea",
           }}
         >
           <div
@@ -694,10 +811,10 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
         {/* faq */}
         <section
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "74px 56px", background: "#ffffff" }}
         >
           <div
-            className="avi-grid-2-uneven"
+            className="avi-grid-2-uneven avi-sub-faq-grid"
             data-reveal-group
             style={{
               display: "grid",
@@ -734,15 +851,23 @@ export default function SubServicePage({ data: d }: { data: SubService }) {
         </section>
 
         {/* related services */}
-        <section className="avi-pad" style={{ padding: "60px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}>
+        <section className="avi-pad" style={{ padding: "60px 56px", background: "#ffffff" }}>
           <h2
             className="avi-h2"
             data-reveal
-            style={{ ...h2Base, fontSize: "34px", marginTop: 0, marginBottom: "24px" }}
+            style={{ ...h2Base, fontSize: "34px", marginTop: 0, marginBottom: "24px", textAlign: "center" }}
           >
             {d.relatedTitle}
           </h2>
-          <div data-reveal-group style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
+          <div
+            data-reveal-group
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: "12px",
+              justifyContent: "center",
+            }}
+          >
             {d.related.map((r) => (
               <Link
                 key={r.label}

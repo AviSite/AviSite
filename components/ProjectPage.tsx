@@ -301,7 +301,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
         {/* story + facts sidebar */}
         <section
           className="avi-pad"
-          style={{ padding: "78px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "78px 56px", background: "#ffffff" }}
         >
           <div
             className="avi-grid-2-uneven"
@@ -424,7 +424,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
         {/* materials & scope */}
         <section
           className="avi-pad"
-          style={{ padding: "74px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "74px 56px", background: "#ffffff" }}
         >
           <div
             data-reveal
@@ -520,7 +520,7 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
         {/* service-area SEO prose + testimonial */}
         <section
           className="avi-pad"
-          style={{ padding: "78px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "78px 56px", background: "#ffffff" }}
         >
           <div
             className="avi-grid-2-uneven"
@@ -614,16 +614,24 @@ export default function ProjectPage({ data: d }: { data: ProjectData }) {
         {/* related services */}
         <section
           className="avi-pad"
-          style={{ padding: "60px 56px", background: "#ffffff", borderTop: "1px solid #e0e4ea" }}
+          style={{ padding: "60px 56px", background: "#ffffff" }}
         >
           <h2
             className="avi-h2"
             data-reveal
-            style={{ ...h2Base, fontSize: "34px", marginTop: 0, marginBottom: "24px" }}
+            style={{ ...h2Base, fontSize: "34px", marginTop: 0, marginBottom: "24px", textAlign: "center" }}
           >
             {d.relatedTitle}
           </h2>
-          <div data-reveal-group style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
+          <div
+            data-reveal-group
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: "12px",
+              justifyContent: "center",
+            }}
+          >
             {d.related.map((r) => (
               <Link
                 key={r.label}

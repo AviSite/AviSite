@@ -236,6 +236,21 @@ a {
   border-color: #cdd5e0;
 }
 
+/* Service hub cards — whole card is one link. Cards sit in a tight grid
+   (1px gaps, shared border) so we shift the surface instead of lifting. */
+.avi-service-card {
+  transition: background 0.18s ease;
+}
+.avi-service-card:hover {
+  background: #eef1f7;
+}
+.avi-service-card .avi-service-card-link {
+  transition: gap 0.18s ease;
+}
+.avi-service-card:hover .avi-service-card-link {
+  gap: 12px;
+}
+
 /* =====================================================================
    Soft entrance animations
    Reveal-on-scroll is gated behind `html.avi-anim`, which is added by a
@@ -310,6 +325,11 @@ html {
   .avi-grid-2,
   .avi-grid-2-uneven {
     grid-template-columns: 1fr !important;
+  }
+  /* sub-service FAQ: once stacked, the 54px column gap becomes a big row gap
+     between the intro and the first question — tighten it to a normal stack gap */
+  .avi-sub-faq-grid {
+    row-gap: 28px !important;
   }
   /* reviews block: when stacked → heading/subhead, then testimonial card,
      then rating / dot-nav / CTA */
@@ -707,6 +727,12 @@ body {
     padding-left: 50px !important;
     padding-right: 50px !important;
   }
+  /* overview prose sits below the dark anchor card once stacked; inset its text
+     so it lines up with the card's inner padding instead of hugging the edge */
+  .avi-overview-prose {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
   .avi-grid-4,
   .avi-projects-3,
   .avi-bento {
@@ -738,6 +764,10 @@ body {
   .avi-stats-section {
     padding-left: 44px !important;
     padding-right: 44px !important;
+  }
+  .avi-overview-prose {
+    padding-left: 24px;
+    padding-right: 24px;
   }
   .avi-hero-h1 {
     font-size: 44px !important;
