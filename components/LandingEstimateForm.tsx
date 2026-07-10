@@ -295,7 +295,7 @@ export default function LandingEstimateForm() {
                   pattern="[0-9()+\-.\s]{7,}"
                   title="Enter a valid phone number (at least 7 digits)."
                   maxLength={25}
-                  placeholder="(802) 321-3332"
+                  placeholder="(215) 555-0100"
                   style={inputStyle}
                 />
               </div>

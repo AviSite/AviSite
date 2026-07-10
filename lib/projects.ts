@@ -141,7 +141,7 @@ export const fullHomeVinylReSide: ProjectData = {
     "We stripped the home to the sheathing, replaced the two soft sections of plywood, then wrapped the whole house in fresh weather-resistant barrier and taped every seam. New CertainTeed Monogram double-4 Dutch-lap vinyl went up clean and square in Granite Gray, with foam backerboard behind it for a flatter face and a little extra insulation. We custom-bent fresh aluminum trim around every window and door, wrapped the fascia, installed ventilated soffit, and finished with color-matched seamless K-style gutters and downspouts.",
   resultTitle: "The result",
   resultBody:
-    "A 1950s rancher that now reads as a fully refreshed, low-maintenance home — no painting, no rot, color guaranteed for 30 years. The homeowners reported a noticeably quieter, less drafty interior, and the property was left spotless: landscaping protected throughout, every nail and offcut hauled away the same day.",
+    "A 1950s rancher that now reads as a fully refreshed, low-maintenance home — no painting, no rot, and color-through panels built to hold up for decades. The homeowners reported a noticeably quieter, less drafty interior, and the property was left spotless: landscaping protected throughout, every nail and offcut hauled away the same day.",
 
   galleryEyebrow: "Before / after",
   galleryTitle: "See the transformation.",
@@ -159,7 +159,7 @@ export const fullHomeVinylReSide: ProjectData = {
   materialsIntro:
     "Premium, color-through products installed over a properly prepped wall — the part you don't see is what makes the part you do see last.",
   materials: [
-    { title: "CertainTeed Monogram vinyl", body: "Double-4 Dutch-lap panels in Granite Gray — thick, rigid and color-through, backed by a lifetime-limited manufacturer warranty against fading and cracking." },
+    { title: "CertainTeed Monogram vinyl", body: "Double-4 Dutch-lap panels in Granite Gray — thick, rigid and color-through, backed by a long manufacturer warranty against fading and cracking." },
     { title: "House wrap + foam backer", body: "Full weather-resistant barrier with taped seams, plus contoured foam backerboard for a flatter face, quieter walls and a small R-value bump." },
     { title: "Custom-bent aluminum trim", body: "Fresh fascia capping, J-channel and window wraps bent on-site to match — factory colors that hold for decades and seal out moisture." },
     { title: "Seamless K-style gutters", body: "On-site formed seamless gutters with matching downspouts and proper slope — fewer seams, fewer leaks, color-matched to the new trim." },
@@ -168,7 +168,7 @@ export const fullHomeVinylReSide: ProjectData = {
   areaTitle: "Vinyl siding replacement in Levittown & Lower Bucks County",
   areaParagraphs: [
     "Levittown's mid-century Bucks County homes were built fast and similar, which means a lot of them are hitting the same wall at the same time: original or first-replacement siding that's now brittle, faded and letting drafts in. A full-home vinyl re-side is one of the highest-return exterior upgrades you can make here — it resets curb appeal, cuts drafts and ends the painting and patching cycle for good.",
-    "AVI Exteriors is based in Levittown and re-sides homes across Lower Bucks County and South Jersey — Bristol, Fairless Hills, Yardley, Newtown, Langhorne, Bensalem and beyond. Every job is run by our own crews, with permits handled, landscaping protected and a written workmanship warranty on top of the manufacturer coverage. If your home looks like the one in this story, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and re-sides homes across Lower Bucks County and South Jersey — Bristol, Fairless Hills, Yardley, Newtown, Langhorne, Bensalem and beyond. Every job is run by our own crews, with permits handled, landscaping protected and careful, quality workmanship on top of the manufacturer coverage. If your home looks like the one in this story, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -247,7 +247,7 @@ export const jamesHardieFiberCementRefresh: ProjectData = {
     "We removed the old wood siding and damaged trim, inspected and dried in the sheathing, and wrapped the home in a fresh weather-resistant barrier with proper flashing at every window and door. We then installed James Hardie HardiePlank lap siding in a Cedarmill texture, set to a consistent reveal with blind-nailed courses for a clean face. Custom-bent aluminum trim wrapped the windows, rakes and fascia, with charcoal accents to frame the Arctic White boards.",
   resultTitle: "The result",
   resultBody:
-    "A classic colonial that now carries a maintenance-free, fire-resistant exterior with the warmth of real wood lap — color baked through the board, backed by a 15-year finish warranty and 30-year substrate warranty. No more scraping, no more repainting, and a noticeably crisper, more current look from the curb.",
+    "A classic colonial that now carries a maintenance-free, fire-resistant exterior with the warmth of real wood lap — color baked through the board, with the manufacturer's own finish and substrate coverage. No more scraping, no more repainting, and a noticeably crisper, more current look from the curb.",
 
   galleryEyebrow: "Before / after",
   galleryTitle: "See the transformation.",
@@ -272,8 +272,8 @@ export const jamesHardieFiberCementRefresh: ProjectData = {
 
   areaTitle: "Fiber-cement siding in Yardley & Lower Bucks County",
   areaParagraphs: [
-    "Yardley's older colonials and farmhouses were largely built with painted wood siding — beautiful, but a standing commitment to scraping and repainting every few years. James Hardie fiber-cement gives you that same classic lap look permanently: color-through boards that resist fire, rot, impact and pests, with a finish warrantied for 15 years. For a lot of Bucks County homeowners it's the last siding they'll ever buy.",
-    "AVI Exteriors is based in Levittown and installs James Hardie and other fiber-cement products across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, Morrisville and beyond. Every job is run by our own crews, with permits handled, landscaping protected and a written workmanship warranty on top of the manufacturer coverage. If your painted siding is due, we'd be glad to take a look and give you an honest, fixed quote.",
+    "Yardley's older colonials and farmhouses were largely built with painted wood siding — beautiful, but a standing commitment to scraping and repainting every few years. James Hardie fiber-cement gives you that same classic lap look permanently: color-through boards that resist fire, rot, impact and pests, with a durable factory finish. For a lot of Bucks County homeowners it's the last siding they'll ever buy.",
+    "AVI Exteriors is based in Levittown and installs James Hardie and other fiber-cement products across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, Morrisville and beyond. Every job is run by our own crews, with permits handled, landscaping protected and careful, quality workmanship on top of the manufacturer coverage. If your painted siding is due, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -369,7 +369,7 @@ export const insulatedSidingTrim: ProjectData = {
   materialsIntro:
     "Insulated, color-through panels installed over a properly prepped wall — comfort and curb appeal in one upgrade.",
   materials: [
-    { title: "Foam-backed insulated vinyl", body: "Double-4 panels with contoured EPS foam backing adding roughly R-4 — color-through, dent-resistant and backed by a lifetime-limited manufacturer warranty." },
+    { title: "Foam-backed insulated vinyl", body: "Double-4 panels with contoured EPS foam backing adding roughly R-4 — color-through, dent-resistant and backed by a long manufacturer warranty." },
     { title: "House wrap barrier", body: "Full weather-resistant barrier with taped seams behind the foam for a complete, drainable wall assembly." },
     { title: "Custom-bent aluminum trim", body: "Fresh fascia capping, J-channel and window wraps bent on-site in white — factory colors that hold for decades and seal out moisture." },
     { title: "Ventilated soffit & fascia", body: "Matching ventilated soffit and capped fascia to keep the eaves breathing and protected from moisture and pests." },
@@ -378,7 +378,7 @@ export const insulatedSidingTrim: ProjectData = {
   areaTitle: "Insulated siding in Newtown & Lower Bucks County",
   areaParagraphs: [
     "A lot of Newtown and Bucks County homes from the '60s and '70s were sided in thin builder-grade vinyl over uninsulated walls — fine for looks at first, but cold, noisy and prone to denting over time. Foam-backed insulated siding is one of the few exterior upgrades that improves comfort and curb appeal at once: it adds continuous R-value, quiets the home and lays a flatter, more durable face that resists impacts and warping.",
-    "AVI Exteriors is based in Levittown and installs insulated siding across Lower Bucks County and South Jersey — Newtown, Yardley, Langhorne, Richboro, Wrightstown and beyond. Every job is run by our own crews, with permits handled, landscaping protected and a written workmanship warranty on top of the manufacturer coverage. If your walls feel cold or your siding's seen better days, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and installs insulated siding across Lower Bucks County and South Jersey — Newtown, Yardley, Langhorne, Richboro, Wrightstown and beyond. Every job is run by our own crews, with permits handled, landscaping protected and careful, quality workmanship on top of the manufacturer coverage. If your walls feel cold or your siding's seen better days, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -456,7 +456,7 @@ export const twoToneSidingStone: ProjectData = {
     "We planned a two-tone scheme — a deeper Pewter on the main body with lighter Linen on the gables to add height and contrast — then re-sided the whole home in double-4 vinyl over fresh house wrap. To anchor the entry, we installed a manufactured stone veneer wainscot across the front, set on a proper moisture barrier and metal lath with weep detailing. Custom-bent trim framed the windows, columns and rooflines to tie the two colors and the stone together.",
   resultTitle: "The result",
   resultBody:
-    "A ranch that now looks designed rather than builder-default — depth from the two-tone body, a stronger, more welcoming entry from the stone, and crisp trim lines holding it all together. Low-maintenance, color-through and warrantied, with curb appeal that punches well above what the project cost.",
+    "A ranch that now looks designed rather than builder-default — depth from the two-tone body, a stronger, more welcoming entry from the stone, and crisp trim lines holding it all together. Low-maintenance and color-through, with curb appeal that punches well above what the project cost.",
 
   galleryEyebrow: "Before / after",
   galleryTitle: "See the transformation.",
@@ -472,7 +472,7 @@ export const twoToneSidingStone: ProjectData = {
   materialsIntro:
     "Color-through siding and real manufactured stone over properly detailed walls — designed curb appeal built to last.",
   materials: [
-    { title: "Two-tone double-4 vinyl", body: "Color-through vinyl in two complementary colors — Pewter body, Linen gables — backed by a lifetime-limited manufacturer warranty against fading and cracking." },
+    { title: "Two-tone double-4 vinyl", body: "Color-through vinyl in two complementary colors — Pewter body, Linen gables — backed by a long manufacturer warranty against fading and cracking." },
     { title: "Manufactured stone veneer", body: "Lightweight molded stone set on a moisture barrier and metal lath with weep screed and flashing — the look of natural stone with a reliable, drainable detail." },
     { title: "House wrap barrier", body: "Full weather-resistant barrier with taped seams behind both siding and stone for a complete, drainable wall assembly." },
     { title: "Custom-bent aluminum trim", body: "Window wraps, column trim and rooflines bent on-site to frame both colors and the stone, sealing out moisture at every transition." },
@@ -480,8 +480,8 @@ export const twoToneSidingStone: ProjectData = {
 
   areaTitle: "Two-tone siding & stone accents in Langhorne & Lower Bucks County",
   areaParagraphs: [
-    "A lot of Bucks County ranches and split-levels share the same problem: a flat front and a single dated color with nothing to anchor the entry. A two-tone siding scheme plus a manufactured stone accent is one of the highest-impact, best-value ways to fix that — it adds depth, contrast and a designed focal point without touching the home's structure, and it's all low-maintenance and warrantied.",
-    "AVI Exteriors is based in Levittown and designs and installs two-tone siding and stone accents across Lower Bucks County and South Jersey — Langhorne, Newtown, Levittown, Feasterville, Richboro and beyond. Every job is run by our own crews, with permits handled, landscaping protected and a written workmanship warranty on top of the manufacturer coverage. If your home's front is falling flat, we'd be glad to take a look and give you an honest, fixed quote.",
+    "A lot of Bucks County ranches and split-levels share the same problem: a flat front and a single dated color with nothing to anchor the entry. A two-tone siding scheme plus a manufactured stone accent is one of the highest-impact, best-value ways to fix that — it adds depth, contrast and a designed focal point without touching the home's structure, and it's all low-maintenance.",
+    "AVI Exteriors is based in Levittown and designs and installs two-tone siding and stone accents across Lower Bucks County and South Jersey — Langhorne, Newtown, Levittown, Feasterville, Richboro and beyond. Every job is run by our own crews, with permits handled, landscaping protected and careful, quality workmanship on top of the manufacturer coverage. If your home's front is falling flat, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -559,7 +559,7 @@ export const sidingSeamlessGutters: ProjectData = {
     "We re-sided the home in double-4 Dutch-lap vinyl over fresh house wrap, then formed new 5-inch seamless K-style gutters on-site — a single continuous run per side with no leak-prone joints. We set proper slope to the downspouts, added new color-matched downspouts routed away from the foundation, and capped the fascia so the whole eave line reads clean. Custom trim tied the gutters, siding and downspouts to one color story.",
   resultTitle: "The result",
   resultBody:
-    "A watertight, finished exterior where the siding and the water management actually work together — no more leaking joints, no overflow staining the new walls, and water carried cleanly away from the foundation. Low-maintenance, color-matched and warrantied, done in a single three-day pass.",
+    "A watertight, finished exterior where the siding and the water management actually work together — no more leaking joints, no overflow staining the new walls, and water carried cleanly away from the foundation. Low-maintenance and color-matched, done in a single three-day pass.",
 
   galleryEyebrow: "Before / after",
   galleryTitle: "See the transformation.",
@@ -575,7 +575,7 @@ export const sidingSeamlessGutters: ProjectData = {
   materialsIntro:
     "Color-through siding and on-site-formed seamless gutters — the exterior and its water management finished as one system.",
   materials: [
-    { title: "Double-4 vinyl siding", body: "Color-through Dutch-lap vinyl in Clay — durable, low-maintenance and backed by a lifetime-limited manufacturer warranty against fading and cracking." },
+    { title: "Double-4 vinyl siding", body: "Color-through Dutch-lap vinyl in Clay — durable, low-maintenance and backed by a long manufacturer warranty against fading and cracking." },
     { title: "Seamless K-style gutters", body: "5-inch aluminum gutters formed on-site into single continuous runs — no sectional joints to leak, sized and sloped to actually carry PA downpours." },
     { title: "Color-matched downspouts", body: "New downspouts matched to the gutters and trim, routed and extended to move water well away from the foundation." },
     { title: "House wrap + custom trim", body: "Full weather-resistant barrier behind the siding plus custom-bent aluminum fascia capping and window wraps that tie the whole exterior together." },
@@ -584,7 +584,7 @@ export const sidingSeamlessGutters: ProjectData = {
   areaTitle: "Siding & seamless gutters in Bristol & Lower Bucks County",
   areaParagraphs: [
     "Re-siding a home is the right time to deal with the gutters — new siding stained by overflow from old leaking sectional gutters is a common, avoidable mistake. Doing both together means one crew, one trip and a system where the water management protects the new exterior from day one. Seamless gutters formed on-site have no joints down the run, so there's far less to leak or clog over the years.",
-    "AVI Exteriors is based in Levittown and installs siding and seamless gutters across Lower Bucks County and South Jersey — Bristol, Croydon, Levittown, Bensalem, Fairless Hills and beyond. Every job is run by our own crews, with permits handled, landscaping protected and a written workmanship warranty on top of the manufacturer coverage. If your siding and gutters are both due, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and installs siding and seamless gutters across Lower Bucks County and South Jersey — Bristol, Croydon, Levittown, Bensalem, Fairless Hills and beyond. Every job is run by our own crews, with permits handled, landscaping protected and careful, quality workmanship on top of the manufacturer coverage. If your siding and gutters are both due, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -688,7 +688,7 @@ export const stormDamageSidingReplacement: ProjectData = {
   areaTitle: "Storm-damage siding repair in Doylestown & Lower Bucks County",
   areaParagraphs: [
     "Bucks County summer storms and winter wind events regularly tear or crack siding — and the real damage is often what the wind drives behind it. The priority is securing the wall fast to stop water intrusion, then documenting the damage properly so the insurance claim is accurate and smooth. A good repair matches the existing siding closely and fixes the weather barrier underneath, not just the visible panels.",
-    "AVI Exteriors is based in Levittown and handles storm-damage siding repair across Lower Bucks County and South Jersey — Doylestown, New Britain, Chalfont, Warrington, Buckingham and beyond. We secure quickly, document for your insurer, and run every repair with our own crews and a written workmanship warranty. If a storm hit your siding, we'd be glad to take a look and help you through the claim.",
+    "AVI Exteriors is based in Levittown and handles storm-damage siding repair across Lower Bucks County and South Jersey — Doylestown, New Britain, Chalfont, Warrington, Buckingham and beyond. We secure quickly, document for your insurer, and run every repair with our own crews and careful, quality workmanship. If a storm hit your siding, we'd be glad to take a look and help you through the claim.",
   ],
 
   testimonial: {
@@ -793,7 +793,7 @@ export const trexCompositeDeckPergola: ProjectData = {
   areaTitle: "Composite decks in Levittown & Lower Bucks County",
   areaParagraphs: [
     "Levittown's flat lots are made for outdoor living, but a plain wood deck means years of sanding and staining to keep it from graying and splintering. A capped composite deck ends that cycle entirely — it holds its color, resists scratches and stains, and stays splinter-free for bare feet. Paired with low-maintenance vinyl railing, it's an outdoor floor you clean with a hose, not a sander.",
-    "AVI Exteriors is based in Levittown and builds composite decks across Lower Bucks County and South Jersey — Levittown, Fairless Hills, Bristol, Bensalem, Langhorne and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your backyard's sitting empty, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and builds composite decks across Lower Bucks County and South Jersey — Levittown, Fairless Hills, Bristol, Bensalem, Langhorne and beyond. Every deck is engineered to code, permitted and built by our own crews, with careful, quality workmanship on top of the manufacturer coverage. If your backyard's sitting empty, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -896,7 +896,7 @@ export const twoTierBackyardDeck: ProjectData = {
   areaTitle: "Composite platform decks in Yardley & Lower Bucks County",
   areaParagraphs: [
     "Not every deck needs to be tall or tiered — a lot of Yardley and Bucks County homes just need a clean, low platform that ties a sunroom or back door to the patio and yard. Built low and picture-framed in capped composite, it reads as a finished outdoor floor rather than a raised structure, and it skips the gray-and-splinter cycle of a wood deck entirely.",
-    "AVI Exteriors is based in Levittown and builds composite and platform decks across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, New Hope and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your back door opens onto nothing comfortable, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and builds composite and platform decks across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, New Hope and beyond. Every deck is engineered to code, permitted and built by our own crews, with careful, quality workmanship on top of the manufacturer coverage. If your back door opens onto nothing comfortable, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1001,7 +1001,7 @@ export const cedarDeckCafeLighting: ProjectData = {
   areaTitle: "Cedar decks & deck sealing in Newtown & Lower Bucks County",
   areaParagraphs: [
     "Plenty of Newtown and Bucks County homeowners still want a real wood deck — and cedar delivers a warmth, grain and softness underfoot that composite just imitates. The trade-off is upkeep: left alone, cedar goes gray and flat. The fix isn't replacement, it's proper prep and a penetrating seal that pulls the wood back to a rich tone and protects it through the freeze-thaw seasons.",
-    "AVI Exteriors is based in Levittown and builds, stains and seals cedar and hardwood decks across Lower Bucks County and South Jersey — Newtown, Yardley, Washington Crossing, Richboro, New Hope and beyond. Every job is run by our own crews with a written workmanship warranty. If your cedar's gone gray, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and builds, stains and seals cedar and hardwood decks across Lower Bucks County and South Jersey — Newtown, Yardley, Washington Crossing, Richboro, New Hope and beyond. Every job is run by our own crews with careful, quality workmanship. If your cedar's gone gray, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1105,7 +1105,7 @@ export const poolsideDeckResurface: ProjectData = {
   areaTitle: "Ipe & hardwood decks in Langhorne & Lower Bucks County",
   areaParagraphs: [
     "For a modern home, the deck material does a lot of the design work — and ipe is about as good as it gets: a dense tropical hardwood that's harder and longer-lived than most decking, with a deep grain that pairs perfectly with black cladding and glass. Frameless glass railing finishes the look, holding the line on safety while keeping wooded or open views completely clear.",
-    "AVI Exteriors is based in Levittown and builds hardwood and contemporary decks across Lower Bucks County and South Jersey — Langhorne, Newtown, Yardley, Bensalem, Feasterville and beyond. Every deck is engineered to code, permitted and built by our own crews, with a written workmanship warranty. If you want a premium hardwood deck and a view-first railing, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and builds hardwood and contemporary decks across Lower Bucks County and South Jersey — Langhorne, Newtown, Yardley, Bensalem, Feasterville and beyond. Every deck is engineered to code, permitted and built by our own crews, with careful, quality workmanship. If you want a premium hardwood deck and a view-first railing, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1208,7 +1208,7 @@ export const coveredPorchDeckCombo: ProjectData = {
   areaTitle: "Covered porches & decks in Bristol & Lower Bucks County",
   areaParagraphs: [
     "A pure open deck looks great but lives and dies by the weather — too hot at noon, off-limits in a Bucks County summer storm. Putting a structural roof over one section gives you the best of both: a covered, shaded zone you can count on rain or shine, plus open space for sun and crowds. Built as a real structure on proper footings, a porch roof is permanent, permitted and good for the life of the house — not a season or two like an awning.",
-    "AVI Exteriors is based in Levittown and builds covered porches and decks across Lower Bucks County and South Jersey — Bristol, Levittown, Croydon, Bensalem, Langhorne and beyond. Every structure is engineered to code, permitted and built by our own crews, with a written workmanship warranty. If you want outdoor living that isn't at the mercy of the forecast, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and builds covered porches and decks across Lower Bucks County and South Jersey — Bristol, Levittown, Croydon, Bensalem, Langhorne and beyond. Every structure is engineered to code, permitted and built by our own crews, with careful, quality workmanship. If you want outdoor living that isn't at the mercy of the forecast, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1313,7 +1313,7 @@ export const wraparoundHillsideDeck: ProjectData = {
   areaTitle: "Front porch & staircase restoration in Doylestown & Lower Bucks County",
   areaParagraphs: [
     "Doylestown is full of older Victorians and craftsman homes whose front porches do most of the curb-appeal work — and are usually the first thing to weather. Restoring a porch properly means more than a coat of paint: it's rebuilding worn treads and soft framing, refitting railing to suit the period, then finishing with a sealed, weather-ready paint and stain scheme that holds up to foot traffic and seasons.",
-    "AVI Exteriors is based in Levittown and restores porches, stairs and decks across Lower Bucks County and South Jersey — Doylestown, New Hope, Buckingham, Newtown, Yardley and beyond. Every job is run by our own crews with a written workmanship warranty. If your front porch has gone gray and tired, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and restores porches, stairs and decks across Lower Bucks County and South Jersey — Doylestown, New Hope, Buckingham, Newtown, Yardley and beyond. Every job is run by our own crews with careful, quality workmanship. If your front porch has gone gray and tired, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1419,7 +1419,7 @@ export const fullHomeWindowReplacement: ProjectData = {
   areaTitle: "Window replacement in Levittown & Lower Bucks County",
   areaParagraphs: [
     "Levittown's mid-century homes are full of original or first-generation single-pane windows that have long since given up — drafty, hard to operate and a steady drain on heating and cooling bills. A full-home replacement with Energy Star double-hung vinyl is one of the most immediately noticeable upgrades you can make: warmer rooms, far less street noise and a real dent in your energy costs, with windows that tilt in to clean and never need painting.",
-    "AVI Exteriors is based in Levittown and replaces windows across Lower Bucks County and South Jersey — Levittown, Fairless Hills, Bristol, Bensalem, Langhorne and beyond. Every install is handled by our own crews with precise measuring, proper flashing and a clean finish, backed by a written workmanship warranty on top of the manufacturer coverage. If your windows are drafty or painted shut, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and replaces windows across Lower Bucks County and South Jersey — Levittown, Fairless Hills, Bristol, Bensalem, Langhorne and beyond. Every install is handled by our own crews with precise measuring, proper flashing and a clean finish, backed by careful, quality workmanship on top of the manufacturer coverage. If your windows are drafty or painted shut, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1522,7 +1522,7 @@ export const bayWindowCasementInstall: ProjectData = {
   areaTitle: "Bay & casement windows in Yardley & Lower Bucks County",
   areaParagraphs: [
     "Swapping a flat window for a projecting bay is one of the highest-impact changes you can make to a room — it pulls in light from three sides, adds real architectural depth and, with a seat board, builds in a window nook you'll actually use. Pairing it with crank-out casements solves the other half: genuine, controllable ventilation that flat or fixed windows can't give you. Both seal tight and run on efficient Low-E glass.",
-    "AVI Exteriors is based in Levittown and installs bay, bow and casement windows across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, Morrisville and beyond. Every install includes proper structural support, flashing and a clean finish, backed by our own crews and a written workmanship warranty. If a room feels flat and dim, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and installs bay, bow and casement windows across Lower Bucks County and South Jersey — Yardley, Newtown, Washington Crossing, Langhorne, Morrisville and beyond. Every install includes proper structural support, flashing and a clean finish, handled by our own crews with careful, quality workmanship. If a room feels flat and dim, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1625,7 +1625,7 @@ export const steelEntryDoorSidelights: ProjectData = {
   areaTitle: "Entry doors in Newtown & Lower Bucks County",
   areaParagraphs: [
     "An old wood entry door is often the single drafty, insecure weak point on an otherwise solid home — warped, hard to lock and leaking heat right at the foyer. An insulated steel entry door fixes all of that at once: it resists warping and forced entry, seals tight and cuts drafts, and adding glass sidelights turns a dark entry into a bright, welcoming one. It's also one of the best curb-appeal-per-dollar upgrades you can make.",
-    "AVI Exteriors is based in Levittown and installs entry, storm and patio doors across Lower Bucks County and South Jersey — Newtown, Yardley, Langhorne, Richboro, Washington Crossing and beyond. Every door is set in a properly sealed, secure frame by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your front door is drafty or dated, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and installs entry, storm and patio doors across Lower Bucks County and South Jersey — Newtown, Yardley, Langhorne, Richboro, Washington Crossing and beyond. Every door is set in a properly sealed, secure frame by our own crews, with careful, quality workmanship on top of the manufacturer coverage. If your front door is drafty or dated, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1728,7 +1728,7 @@ export const slidingPatioDoorReplacement: ProjectData = {
   areaTitle: "Patio door replacement in Langhorne & Lower Bucks County",
   areaParagraphs: [
     "An old aluminum patio slider is one of the most-used and most-neglected doors in the house — and when it starts sticking, fogging and leaking drafts, it's both a daily annoyance and an energy and security weak point. A new insulated sliding door fixes all of it: smooth one-hand operation on a fresh track, a tight seal against drafts, Low-E glass that cuts UV fade, and a lock that actually catches.",
-    "AVI Exteriors is based in Levittown and replaces patio, sliding, entry and storm doors across Lower Bucks County and South Jersey — Langhorne, Levittown, Newtown, Feasterville, Bensalem and beyond. Every door is set square, sealed and flashed by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your patio door sticks or leaks, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and replaces patio, sliding, entry and storm doors across Lower Bucks County and South Jersey — Langhorne, Levittown, Newtown, Feasterville, Bensalem and beyond. Every door is set square, sealed and flashed by our own crews, with careful, quality workmanship on top of the manufacturer coverage. If your patio door sticks or leaks, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1832,7 +1832,7 @@ export const casementWindowsRenovation: ProjectData = {
   areaTitle: "Casement windows in Bristol & Lower Bucks County",
   areaParagraphs: [
     "When older windows get stiff to open and leaky around the sashes, casements are an upgrade worth considering over a like-for-like swap. Because they crank outward and the sash compresses against the frame, casements open fully for a strong cross-breeze and seal tighter than double-hungs when closed — a real win for both ventilation and efficiency. Their slim frames also give you a cleaner, clearer view out.",
-    "AVI Exteriors is based in Levittown and installs casement, double-hung, bay and bow windows across Lower Bucks County and South Jersey — Bristol, Croydon, Levittown, Bensalem, Fairless Hills and beyond. Every window is measured, set square, flashed and finished clean by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If your windows are stiff or drafty, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and installs casement, double-hung, bay and bow windows across Lower Bucks County and South Jersey — Bristol, Croydon, Levittown, Bensalem, Fairless Hills and beyond. Every window is measured, set square, flashed and finished clean by our own crews, with careful, quality workmanship on top of the manufacturer coverage. If your windows are stiff or drafty, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {
@@ -1934,7 +1934,7 @@ export const stormDoorAddition: ProjectData = {
   areaTitle: "Storm doors in Doylestown & Lower Bucks County",
   areaParagraphs: [
     "A storm door is a small addition that pulls real weight: it shields your entry door from wind-driven rain and sun, adds an insulating air gap against winter drafts, and — with an interchangeable screen — lets you open the house up for a breeze on nice days without leaving the main door wide open. A full-view model does all that while keeping a good-looking front door on display rather than covering it up.",
-    "AVI Exteriors is based in Levittown and installs storm, entry, patio and sliding doors across Lower Bucks County and South Jersey — Doylestown, New Britain, Chalfont, Warrington, Newtown and beyond. Every door is fitted square, sealed and dialed in by our own crews, with a written workmanship warranty on top of the manufacturer coverage. If you want to protect your entry and add airflow, we'd be glad to take a look and give you an honest, fixed quote.",
+    "AVI Exteriors is based in Levittown and installs storm, entry, patio and sliding doors across Lower Bucks County and South Jersey — Doylestown, New Britain, Chalfont, Warrington, Newtown and beyond. Every door is fitted square, sealed and dialed in by our own crews, with careful, quality workmanship on top of the manufacturer coverage. If you want to protect your entry and add airflow, we'd be glad to take a look and give you an honest, fixed quote.",
   ],
 
   testimonial: {

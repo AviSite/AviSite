@@ -81,7 +81,7 @@ export const deckRepair: SubService = {
   seoTitle:
     "Deck Repair & Restoration in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Deck repair and restoration across Levittown, Bucks County & South Jersey — structural joist and post repair, board replacement, re-decking, sanding, re-staining and composite overlays. Licensed, insured, written warranty. Free deck inspections.",
+    "Deck repair and restoration across Levittown, Bucks County & South Jersey — structural joist and post repair, board replacement, re-decking, sanding, re-staining and composite overlays. Licensed, insured, quality workmanship. Free deck inspections.",
   seoKeywords:
     "deck repair Levittown PA, deck restoration Bucks County, deck board replacement, rotted deck joist repair, deck re-staining Philadelphia, deck resurfacing South Jersey, fix wobbly deck, deck inspection Levittown",
   canonical: "https://aviexteriors.com/decks/deck-repair-restoration",
@@ -101,7 +101,7 @@ export const deckRepair: SubService = {
   heroSubhead:
     "Loose boards, soft spots, wobbly railings or grey, weathered wood — our in-house crews inspect, repair and restore aging decks across Levittown, Bucks County and South Jersey to safe, code-compliant, like-new condition, often for a fraction of a full rebuild.",
   heroPhotoLabel: "restored deck — before / after",
-  heroBadges: ["Free Deck Inspection", "Licensed & Insured", "Written Warranty"],
+  heroBadges: ["Free Deck Inspection", "Licensed & Insured", "Quality Workmanship"],
   heroStat: { num: "300+", numLabel: "decks serviced", sub: "Same", subLabel: "in-house crew" },
 
   overviewEyebrow: "Repair or restore?",
@@ -149,7 +149,7 @@ export const deckRepair: SubService = {
     { title: "Honest, fixed quote", body: "An itemized plan — repair, restore or rebuild — with a clear, no-surprises price." },
     { title: "Repair & rebuild", body: "Structural fixes first, then boards, railings and stairs brought back to code." },
     { title: "Sand, stain & seal", body: "Surfaces sanded, cleaned and refinished or overlaid for a lasting, like-new look." },
-    { title: "Final safety walkthrough", body: "We walk the finished deck with you and hand over your written warranty." },
+    { title: "Final safety walkthrough", body: "We walk the finished deck with you and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Deck Repair FAQ",
@@ -235,7 +235,7 @@ export const compositeDecking: SubService = {
     { title: "Design & fixed quote", body: "A clear layout and an itemized, no-surprises price with your chosen composite line." },
     { title: "Permits & framing", body: "We pull township permits, set footings and build code-compliant framing." },
     { title: "Decking & railings", body: "Boards laid with hidden fasteners, borders and matching railings installed clean." },
-    { title: "Final walkthrough", body: "We walk the finished deck together and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished deck together and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Composite Decking FAQ",
@@ -270,7 +270,7 @@ export const customDeckBuilding: SubService = {
   seoTitle:
     "Custom Deck Building in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Custom deck builder serving Levittown, Bucks County & South Jersey — design, township permits and construction in pressure-treated lumber, cedar, Trex, TimberTech and AZEK by our own crews. Licensed, insured, written warranty. Free design consultations.",
+    "Custom deck builder serving Levittown, Bucks County & South Jersey — design, township permits and construction in pressure-treated lumber, cedar, Trex, TimberTech and AZEK by our own crews. Licensed, insured, quality workmanship. Free design consultations.",
   seoKeywords:
     "custom deck builder Levittown PA, custom deck design Bucks County, new deck construction Philadelphia, deck contractor South Jersey, sloped yard deck builder, built-in deck features",
   canonical: "https://aviexteriors.com/decks/custom-deck-building",
@@ -290,7 +290,7 @@ export const customDeckBuilding: SubService = {
   heroSubhead:
     "From the first sketch to the final railing, we design, permit and build custom decks for the way you actually use your yard — in pressure-treated lumber, cedar, Trex, TimberTech or AZEK, by the same in-house crew across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "custom deck — design to build",
-  heroBadges: ["Free Design Consult", "Permits Handled", "Written Warranty"],
+  heroBadges: ["Free Design Consult", "Permits Handled", "Quality Workmanship"],
   heroStat: { num: "Free", numLabel: "design & quote", sub: "Permits", subLabel: "handled" },
 
   overviewEyebrow: "Designed for you",
@@ -320,7 +320,7 @@ export const customDeckBuilding: SubService = {
     { title: "Design & fixed quote", body: "A custom layout, material options and an itemized, no-surprises price." },
     { title: "Permits & prep", body: "We pull township permits and prep the site before the build." },
     { title: "Build by our crew", body: "Footings, framing, decking, stairs and features installed clean and tidy." },
-    { title: "Final walkthrough", body: "We walk the finished deck together and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished deck together and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Custom Deck FAQ",
@@ -468,7 +468,7 @@ export const deckRailing: SubService = {
   overviewParagraphs: [
     "Railings are the first thing people touch and the part building inspectors look at hardest. They have to meet code for height, baluster spacing and load — and they're also the single biggest style statement on the deck. We install systems that nail both: solid and code-compliant, with the sightlines and finish you actually want.",
     "Whether you're replacing a tired wood railing, opening up a view with cable or glass, or finishing a new build, we measure and build on-site so everything lines up to your deck's real-world dimensions — no gaps, no lean, no wobble. Posts are anchored properly, runs are level, and gates and stair railings tie in cleanly.",
-    "From low-maintenance aluminum and composite to nearly invisible stainless cable and frameless glass, we match the railing to your deck, your view and your budget across Lower Bucks and South Jersey — and back the workmanship in writing.",
+    "From low-maintenance aluminum and composite to nearly invisible stainless cable and frameless glass, we match the railing to your deck, your view and your budget across Lower Bucks and South Jersey — with careful, quality workmanship throughout.",
   ],
 
   includesEyebrow: "What we install",
@@ -490,7 +490,7 @@ export const deckRailing: SubService = {
     { title: "Fixed quote", body: "An itemized price for your chosen system — no surprises." },
     { title: "On-site measure", body: "We measure to your deck's real dimensions so every run lines up." },
     { title: "Build & install", body: "Posts anchored, runs leveled and infill installed plumb and to code." },
-    { title: "Final walkthrough", body: "We check every section and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We check every section and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Deck Railing FAQ",
@@ -525,7 +525,7 @@ export const pergolas: SubService = {
   seoTitle:
     "Pergolas & Covered Decks in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Pergolas and covered decks across Levittown, Bucks County & South Jersey — cedar, aluminum and louvered-roof shade structures with optional canopies, fans and lighting. Licensed, insured, written warranty. Free estimates.",
+    "Pergolas and covered decks across Levittown, Bucks County & South Jersey — cedar, aluminum and louvered-roof shade structures with optional canopies, fans and lighting. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "pergola builder Levittown PA, covered deck Bucks County, louvered pergola Philadelphia, patio cover South Jersey, outdoor shade structure, aluminum pergola, cedar pergola",
   canonical: "https://aviexteriors.com/decks/pergolas-covered-decks",
@@ -545,7 +545,7 @@ export const pergolas: SubService = {
   heroSubhead:
     "Cedar, aluminum and louvered-roof shade structures engineered for the Pennsylvania climate — with optional retractable canopies, ceiling fans and café lighting to keep your deck usable from early spring through late fall. Built by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "pergola — finished structure",
-  heroBadges: ["3-Season Living", "Custom Engineered", "Written Warranty"],
+  heroBadges: ["3-Season Living", "Custom Engineered", "Quality Workmanship"],
   heroStat: { num: "3-season", numLabel: "outdoor living", sub: "Custom", subLabel: "engineered" },
 
   overviewEyebrow: "Shade & shelter",
@@ -553,7 +553,7 @@ export const pergolas: SubService = {
   overviewParagraphs: [
     "A bare deck bakes in July and sits empty in a passing shower. A pergola or covered deck fixes both — adding shade, structure and a sense of room that makes the space feel finished and doubles how often you use it. For Bucks County and South Jersey homeowners, it's the upgrade that turns a deck into an outdoor living room.",
     "We build freestanding and attached structures in cedar, aluminum and vinyl, sized and engineered for our snow and wind loads — not flat-pack kits that sag in a season. Want adjustable sun? A motorized louvered roof opens for light and closes against rain. Want full cover? We build roofed decks that tie into your home's roofline and keep you dry through the whole season.",
-    "Because we build the deck and the structure together, everything is integrated: posts anchored into proper footings, wiring run for ceiling fans and café lighting, and optional retractable canopies or privacy screens worked into the design from the start — all backed by a written workmanship warranty.",
+    "Because we build the deck and the structure together, everything is integrated: posts anchored into proper footings, wiring run for ceiling fans and café lighting, and optional retractable canopies or privacy screens worked into the design from the start — all finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we build",
@@ -575,7 +575,7 @@ export const pergolas: SubService = {
     { title: "Design & fixed quote", body: "A structure designed to your deck and our loads, with an itemized price." },
     { title: "Permits & footings", body: "We pull permits and set footings sized to carry the structure safely." },
     { title: "Build & integrate", body: "Frame, roof or louvers installed, with wiring for fans and lighting run in." },
-    { title: "Final walkthrough", body: "We demo any motorized features and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo any motorized features and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Pergola FAQ",
@@ -610,7 +610,7 @@ export const fencing: SubService = {
   seoTitle:
     "Fence Installation & Gates in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Fence contractor serving Levittown, Bucks County & South Jersey — vinyl, wood privacy, aluminum and chain-link fencing plus custom gates, posts set plumb in concrete. Licensed, insured, written warranty. Free fence estimates.",
+    "Fence contractor serving Levittown, Bucks County & South Jersey — vinyl, wood privacy, aluminum and chain-link fencing plus custom gates, posts set plumb in concrete. Licensed, insured, quality workmanship. Free fence estimates.",
   seoKeywords:
     "fence contractor Levittown PA, vinyl fence Bucks County, wood privacy fence Philadelphia, aluminum fence South Jersey, chain link fence installation, custom gates, fence company near me",
   canonical: "https://aviexteriors.com/decks/fencing-gates",
@@ -630,7 +630,7 @@ export const fencing: SubService = {
   heroSubhead:
     "Vinyl, wood privacy, aluminum and chain-link fencing plus custom swing and slide gates — posts set plumb in concrete, gates hung to swing true. Privacy, security and curb appeal, installed by the same in-house crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "new fence — finished install",
-  heroBadges: ["Posts Set in Concrete", "Licensed & Insured", "Written Warranty"],
+  heroBadges: ["Posts Set in Concrete", "Licensed & Insured", "Quality Workmanship"],
   heroStat: { num: "Free", numLabel: "fence estimate", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Privacy & curb appeal",
@@ -638,7 +638,7 @@ export const fencing: SubService = {
   overviewParagraphs: [
     "A good fence defines your yard, keeps kids and pets safe, blocks wind and prying eyes, and lifts the whole look of the property. A bad one leans, gaps and sags within a year. The difference is almost always in the groundwork — post depth, concrete and spacing — which is exactly where our in-house crews don't cut corners.",
     "We install vinyl, wood, aluminum and chain-link fencing across Lower Bucks and South Jersey, setting every post plumb in concrete below frost depth so the line stays straight through freeze-thaw seasons. Gates are a craft of their own: we hang custom swing and slide gates that latch cleanly and keep swinging true years later, not dragging by spring.",
-    "Before we dig, we help you handle property lines and locate utilities, and we build to your township's height and setback rules. The result is a fence that's private, secure and square — installed by the same crew that builds our decks, and backed by a written workmanship warranty.",
+    "Before we dig, we help you handle property lines and locate utilities, and we build to your township's height and setback rules. The result is a fence that's private, secure and square — installed by the same crew that builds our decks, and finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -660,7 +660,7 @@ export const fencing: SubService = {
     { title: "Fixed quote", body: "An itemized price for your chosen material and gates — no surprises." },
     { title: "Layout & permits", body: "We confirm lines, locate utilities and handle township permits and setbacks." },
     { title: "Set & build", body: "Posts set plumb in concrete, panels squared and gates hung to swing true." },
-    { title: "Final walkthrough", body: "We check the line and every gate and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We check the line and every gate and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Fencing FAQ",
@@ -699,7 +699,7 @@ export const vinylSiding: SubService = {
   seoTitle:
     "Vinyl Siding Installation in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Vinyl siding installation and replacement across Levittown, Bucks County & South Jersey — durable, low-maintenance panels in dozens of colors and profiles, installed clean and square by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Vinyl siding installation and replacement across Levittown, Bucks County & South Jersey — durable, low-maintenance panels in dozens of colors and profiles, installed clean and square by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "vinyl siding Levittown PA, vinyl siding installation Bucks County, vinyl siding replacement Philadelphia, low-maintenance siding South Jersey, vinyl siding contractor near me, double-4 Dutch lap siding",
   canonical: "https://aviexteriors.com/siding/vinyl-siding",
@@ -719,7 +719,7 @@ export const vinylSiding: SubService = {
   heroSubhead:
     "Durable, low-maintenance vinyl panels in dozens of colors and profiles — installed clean, square and fully wrapped by our own crews across Levittown, Bucks County and South Jersey. No painting, no rot, just fresh curb appeal that lasts.",
   heroPhotoLabel: "vinyl siding — finished install",
-  heroBadges: ["Low-Maintenance", "Licensed & Insured", "Written Warranty"],
+  heroBadges: ["Low-Maintenance", "Licensed & Insured", "Quality Workmanship"],
   heroStat: { num: "40+", numLabel: "colors & profiles", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why vinyl",
@@ -727,7 +727,7 @@ export const vinylSiding: SubService = {
   overviewParagraphs: [
     "Vinyl is the workhorse of residential siding across Lower Bucks and South Jersey — and for good reason. It costs less than fiber-cement or insulated panels, never needs painting, won't rot or attract pests, and holds its color through Pennsylvania's hot summers and freeze-thaw winters. A quick rinse once a year is the entire maintenance routine.",
     "Modern vinyl is a long way from the thin, brittle panels of decades past. Today's thicker profiles lock together for a straight, solid wall, resist wind and impact, and come in dozens of factory colors and grain textures — from classic double-4 and Dutch lap to cedar-look shake accents for gables and entryways. The color runs all the way through, so scratches don't show the way they do on painted surfaces.",
-    "What separates a siding job that looks great for decades from one that buckles and gaps is the install. Our in-house crews hang panels with the right room to expand and contract, flash windows and doors properly, and finish the trim, J-channel and house wrap so water stays out and the lines stay clean. We back the workmanship in writing on top of the manufacturer's panel warranty.",
+    "What separates a siding job that looks great for decades from one that buckles and gaps is the install. Our in-house crews hang panels with the right room to expand and contract, flash windows and doors properly, and finish the trim, J-channel and house wrap so water stays out and the lines stay clean — careful, quality workmanship on top of the manufacturer's panel warranty.",
   ],
 
   includesEyebrow: "What we install",
@@ -749,7 +749,7 @@ export const vinylSiding: SubService = {
     { title: "Fixed quote", body: "An itemized, no-surprises price for your chosen panel and trim." },
     { title: "Tear-off & prep", body: "Old siding removed, sheathing inspected and house wrap applied." },
     { title: "Install by our crew", body: "Panels hung square with proper expansion, trim and corners finished clean." },
-    { title: "Final walkthrough", body: "We walk the finished exterior together and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished exterior together and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Vinyl Siding FAQ",
@@ -785,7 +785,7 @@ export const insulatedSiding: SubService = {
   seoTitle:
     "Insulated Siding Installation in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Insulated vinyl siding across Levittown, Bucks County & South Jersey — foam-backed panels that add wall insulation, dampen noise and resist dents, installed by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Insulated vinyl siding across Levittown, Bucks County & South Jersey — foam-backed panels that add wall insulation, dampen noise and resist dents, installed by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "insulated siding Levittown PA, insulated vinyl siding Bucks County, energy efficient siding Philadelphia, foam backed siding South Jersey, insulated siding contractor",
   canonical: "https://aviexteriors.com/siding/insulated-siding",
@@ -805,7 +805,7 @@ export const insulatedSiding: SubService = {
   heroSubhead:
     "Foam-contoured vinyl panels that add a continuous layer of insulation to your walls, dampen outside noise and resist dents — installed clean and square by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "insulated siding — finished install",
-  heroBadges: ["Energy Efficient", "Dent Resistant", "Written Warranty"],
+  heroBadges: ["Energy Efficient", "Dent Resistant", "Quality Workmanship"],
   heroStat: { num: "Up to R-4", numLabel: "added insulation", sub: "Quieter", subLabel: "& solid" },
 
   overviewEyebrow: "Why insulated",
@@ -813,7 +813,7 @@ export const insulatedSiding: SubService = {
   overviewParagraphs: [
     "Insulated siding is vinyl with a contoured foam backing permanently fused to the panel. That foam fills the gap between the siding and the wall, adding a continuous layer of insulation that ordinary siding leaves out — which means fewer drafts, more even indoor temperatures and a noticeable difference on older Levittown and Bucks County homes that were built with little wall insulation.",
     "The foam does more than save energy. It backs the panel so the siding feels solid, lies flatter against the wall and resists the dents and flex that thinner vinyl can show after a stray ball or hailstorm. It also dampens outside noise — traffic, mowers, neighbors — for a quieter house.",
-    "Like all our siding, the payoff is in the install. Our in-house crews wrap the home, flash the openings and hang the insulated panels with proper expansion so the wall stays straight and sealed. You get the energy and comfort benefits with the same near-zero maintenance as standard vinyl, backed by a written workmanship warranty.",
+    "Like all our siding, the payoff is in the install. Our in-house crews wrap the home, flash the openings and hang the insulated panels with proper expansion so the wall stays straight and sealed. You get the energy and comfort benefits with the same near-zero maintenance as standard vinyl, finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -835,7 +835,7 @@ export const insulatedSiding: SubService = {
     { title: "Fixed quote", body: "An itemized, no-surprises price for your chosen insulated siding." },
     { title: "Tear-off & wrap", body: "Old siding removed, sheathing checked and a fresh moisture barrier applied." },
     { title: "Install by our crew", body: "Insulated panels hung square with proper expansion and finished trim." },
-    { title: "Final walkthrough", body: "We walk the finished exterior and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished exterior and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Insulated Siding FAQ",
@@ -870,7 +870,7 @@ export const fiberCementSiding: SubService = {
   seoTitle:
     "Fiber-Cement Siding in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Fiber-cement siding installation across Levittown, Bucks County & South Jersey — durable, fire-resistant boards (including James Hardie products) with the look of wood and none of the rot. Installed by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Fiber-cement siding installation across Levittown, Bucks County & South Jersey — durable, fire-resistant boards (including James Hardie products) with the look of wood and none of the rot. Installed by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "fiber cement siding Levittown PA, James Hardie siding Bucks County, HardiePlank installer Philadelphia, fiber cement siding South Jersey, durable siding contractor",
   canonical: "https://aviexteriors.com/siding/fiber-cement-siding",
@@ -890,7 +890,7 @@ export const fiberCementSiding: SubService = {
   heroSubhead:
     "Dense, durable fiber-cement boards — including James Hardie products — that resist fire, impact and pests while holding their color for decades. Installed clean and square by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "fiber-cement siding — finished install",
-  heroBadges: ["Fire-Resistant", "Licensed & Insured", "Written Warranty"],
+  heroBadges: ["Fire-Resistant", "Licensed & Insured", "Quality Workmanship"],
   heroStat: { num: "30-yr", numLabel: "material warranties", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why fiber-cement",
@@ -898,7 +898,7 @@ export const fiberCementSiding: SubService = {
   overviewParagraphs: [
     "Fiber-cement is a blend of cement, sand and cellulose fiber engineered into thick, dense boards that look like painted wood but behave nothing like it. It doesn't rot, won't feed termites, and is highly resistant to fire and impact — a premium, long-lived exterior for homeowners across Bucks County and South Jersey who want the classic look without the upkeep of real wood.",
     "Brands like James Hardie offer fiber-cement in lap, shingle and panel profiles with deep, baked-in color that holds for decades and stands up to our freeze-thaw swings without cracking or fading the way painted wood does. It's heavier and more exacting to install than vinyl, which is exactly why the crew matters.",
-    "Our in-house crews handle fiber-cement the way it's meant to be done — correct fastening, gapping and flashing, proper clearances at the ground and roofline, and clean trim details around every opening. The result is a solid, sealed, high-end exterior backed by the manufacturer's material warranty and our written workmanship warranty.",
+    "Our in-house crews handle fiber-cement the way it's meant to be done — correct fastening, gapping and flashing, proper clearances at the ground and roofline, and clean trim details around every opening. The result is a solid, sealed, high-end exterior backed by the manufacturer's material warranty and our careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -910,7 +910,7 @@ export const fiberCementSiding: SubService = {
     { title: "Shingle & shake panels", body: "Fiber-cement shingle and shake panels for gables, dormers and full walls — texture and character without the rot or pests of real cedar." },
     { title: "Baked-in color finishes", body: "Factory-applied color that runs deep and holds through PA sun and freeze-thaw, so there's no repainting on a wood-siding schedule." },
     { title: "Trim & accents", body: "Matching fiber-cement and composite trim around windows, doors, corners and bands for a crisp, finished look." },
-    { title: "Proper flashing & clearance", body: "Correct flashing, gapping and ground and roofline clearances — the details that keep moisture out and the boards performing as warrantied." },
+    { title: "Proper flashing & clearance", body: "Correct flashing, gapping and ground and roofline clearances — the details that keep moisture out and the boards performing as intended." },
     { title: "Tear-off & disposal", body: "Old siding removed, sheathing inspected and all debris hauled away for a clean job site." },
   ],
 
@@ -920,7 +920,7 @@ export const fiberCementSiding: SubService = {
     { title: "Fixed quote", body: "An itemized, no-surprises price for your chosen boards and trim." },
     { title: "Tear-off & prep", body: "Old siding removed, sheathing checked and house wrap applied." },
     { title: "Install by our crew", body: "Boards fastened, gapped and flashed correctly with clean trim detail." },
-    { title: "Final walkthrough", body: "We walk the finished exterior and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished exterior and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Fiber-Cement FAQ",
@@ -956,7 +956,7 @@ export const soffitFasciaTrim: SubService = {
   seoTitle:
     "Soffit, Fascia & Trim in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Soffit, fascia and exterior trim across Levittown, Bucks County & South Jersey — ventilated soffit, aluminum-wrapped fascia and color-matched trim that protect your eaves from moisture, rot and pests. Licensed, insured, written warranty. Free estimates.",
+    "Soffit, fascia and exterior trim across Levittown, Bucks County & South Jersey — ventilated soffit, aluminum-wrapped fascia and color-matched trim that protect your eaves from moisture, rot and pests. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "soffit and fascia Levittown PA, fascia replacement Bucks County, aluminum fascia wrap Philadelphia, vinyl soffit South Jersey, exterior trim contractor, rotted fascia repair",
   canonical: "https://aviexteriors.com/siding/soffit-fascia-trim",
@@ -976,7 +976,7 @@ export const soffitFasciaTrim: SubService = {
   heroSubhead:
     "Ventilated soffit, aluminum-wrapped fascia and color-matched trim — the details that keep moisture, rot and pests out of your eaves and tie the whole exterior together. Installed by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "soffit & fascia — finished install",
-  heroBadges: ["Ventilated Soffit", "Rot Protection", "Written Warranty"],
+  heroBadges: ["Ventilated Soffit", "Rot Protection", "Quality Workmanship"],
   heroStat: { num: "Maint.", numLabel: "free finish", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "The finishing details",
@@ -984,7 +984,7 @@ export const soffitFasciaTrim: SubService = {
   overviewParagraphs: [
     "Soffit and fascia live under the roofline, where most people never look — until water gets in. The fascia is the board your gutters hang from; the soffit is the underside of the overhang. Together they seal the gap between your roof and walls, and when they rot or sag, moisture and pests follow them straight into the attic and eaves.",
     "We replace and cap these with low-maintenance materials: ventilated vinyl or aluminum soffit panels that let the attic breathe, and custom-bent aluminum capping that wraps wood fascia so it never needs painting and won't rot again. Proper soffit ventilation also helps your attic shed heat and moisture, which protects the roof above and the insulation below.",
-    "Done as part of a siding project or on their own, these details are what make an exterior look truly finished — crisp, color-matched lines around the eaves with no exposed, peeling wood. Our in-house crews handle any rot repair first, then wrap and trim it clean, backed by a written workmanship warranty.",
+    "Done as part of a siding project or on their own, these details are what make an exterior look truly finished — crisp, color-matched lines around the eaves with no exposed, peeling wood. Our in-house crews handle any rot repair first, then wrap and trim it clean, finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -1006,7 +1006,7 @@ export const soffitFasciaTrim: SubService = {
     { title: "Fixed quote", body: "An itemized, no-surprises price for the repair and finish materials." },
     { title: "Repair & replace", body: "Rotted wood removed and replaced, the surface made sound and straight." },
     { title: "Wrap & ventilate", body: "Soffit and fascia capped and vented, trim finished color-matched and clean." },
-    { title: "Final walkthrough", body: "We walk the finished eaves and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished eaves and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Soffit & Fascia FAQ",
@@ -1041,7 +1041,7 @@ export const seamlessGutters: SubService = {
   seoTitle:
     "Seamless Gutters in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Seamless aluminum gutters across Levittown, Bucks County & South Jersey — formed on-site for a leak-resistant fit, with matching downspouts, proper slope and optional guards. Licensed, insured, written warranty. Free estimates.",
+    "Seamless aluminum gutters across Levittown, Bucks County & South Jersey — formed on-site for a leak-resistant fit, with matching downspouts, proper slope and optional guards. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "seamless gutters Levittown PA, gutter installation Bucks County, aluminum gutters Philadelphia, gutter replacement South Jersey, gutter guards, downspout installation",
   canonical: "https://aviexteriors.com/siding/seamless-gutters",
@@ -1061,7 +1061,7 @@ export const seamlessGutters: SubService = {
   heroSubhead:
     "K-style aluminum gutters formed on-site to your home's exact runs — fewer seams, fewer leaks, with matching downspouts, correct slope and optional guards. Installed by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "seamless gutters — finished install",
-  heroBadges: ["Formed On-Site", "Leak-Resistant", "Written Warranty"],
+  heroBadges: ["Formed On-Site", "Leak-Resistant", "Quality Workmanship"],
   heroStat: { num: "Seamless", numLabel: "single runs", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why seamless",
@@ -1069,7 +1069,7 @@ export const seamlessGutters: SubService = {
   overviewParagraphs: [
     "Sectional gutters from a store are joined every few feet, and every joint is a future leak. Seamless gutters are formed from a single coil of aluminum on-site, cut to the exact length of each run, so the only seams are at the corners and downspouts. That alone eliminates the most common cause of gutter failure and the water damage that follows.",
     "Gutters that don't work right are more than a nuisance — overflowing or leaking water rots fascia, soaks foundations and finds its way into basements. We size the gutters and downspouts to your roof's runoff, set the correct slope so water actually drains, and place downspouts to carry it well away from the house.",
-    "We form and hang seamless K-style aluminum gutters in colors matched to your trim, with the option to add guards that keep leaves and debris out so you're not up a ladder every fall. It's a natural pairing with siding, soffit and fascia work, and it's all backed by our written workmanship warranty.",
+    "We form and hang seamless K-style aluminum gutters in colors matched to your trim, with the option to add guards that keep leaves and debris out so you're not up a ladder every fall. It's a natural pairing with siding, soffit and fascia work, and it's all finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -1091,7 +1091,7 @@ export const seamlessGutters: SubService = {
     { title: "Fixed quote", body: "An itemized, no-surprises price for gutters, downspouts and any guards." },
     { title: "Form on-site", body: "We roll the seamless gutters to your exact runs from a continuous coil." },
     { title: "Hang & slope", body: "Gutters hung with correct pitch, downspouts placed to drain away from the house." },
-    { title: "Final walkthrough", body: "We check the flow and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We check the flow and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Seamless Gutters FAQ",
@@ -1126,7 +1126,7 @@ export const sidingRepair: SubService = {
   seoTitle:
     "Siding Repair & Replacement in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Siding repair and replacement across Levittown, Bucks County & South Jersey — storm, impact and moisture damage fixed, panels color-matched, or a full re-side by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Siding repair and replacement across Levittown, Bucks County & South Jersey — storm, impact and moisture damage fixed, panels color-matched, or a full re-side by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "siding repair Levittown PA, siding replacement Bucks County, storm damage siding Philadelphia, siding panel replacement South Jersey, fix damaged siding, vinyl siding repair",
   canonical: "https://aviexteriors.com/siding/siding-repair-replacement",
@@ -1154,7 +1154,7 @@ export const sidingRepair: SubService = {
   overviewParagraphs: [
     "A few cracked or blown-off panels after a storm, a section dented by a ladder, or moisture creeping in behind loose siding — these don't always mean re-siding the whole house. Often the right fix is targeted: replace the damaged panels, reseal the openings and get the wall watertight again before the damage spreads to the sheathing underneath.",
     "The catch with repairs is matching. Siding fades over the years, and discontinued colors and profiles can be hard to source. We do our best to color-match existing panels and blend repairs so they disappear into the wall — and we'll tell you honestly when a wall has faded or aged to the point that a full replacement is the smarter, better-looking call.",
-    "Whether it's a single elevation or the whole home, our in-house crews handle storm, impact and moisture damage, check the sheathing and wrap behind the siding while it's open, and back the work in writing. If you're filing an insurance claim for storm damage, we can document the damage to support it.",
+    "Whether it's a single elevation or the whole home, our in-house crews handle storm, impact and moisture damage, check the sheathing and wrap behind the siding while it's open, with careful, quality workmanship throughout. If you're filing an insurance claim for storm damage, we can document the damage to support it.",
   ],
 
   includesEyebrow: "What we do",
@@ -1176,7 +1176,7 @@ export const sidingRepair: SubService = {
     { title: "Honest quote", body: "An itemized plan — repair or replace — with a clear, no-surprises price." },
     { title: "Repair & reseal", body: "Damaged panels replaced, openings flashed and the wall made watertight." },
     { title: "Match & blend", body: "Replacements color-matched and blended into the existing wall as closely as possible." },
-    { title: "Final walkthrough", body: "We walk the finished work and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished work and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Siding Repair FAQ",
@@ -1215,7 +1215,7 @@ export const replacementWindows: SubService = {
   seoTitle:
     "Replacement Windows in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Energy-efficient replacement windows across Levittown, Bucks County & South Jersey — vinyl double-hung, casement, awning and slider windows installed, flashed and sealed by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Energy-efficient replacement windows across Levittown, Bucks County & South Jersey — vinyl double-hung, casement, awning and slider windows installed, flashed and sealed by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "replacement windows Levittown PA, window replacement Bucks County, vinyl windows Philadelphia, double-hung windows South Jersey, energy efficient windows, casement windows installer",
   canonical: "https://aviexteriors.com/windows/replacement-windows",
@@ -1235,7 +1235,7 @@ export const replacementWindows: SubService = {
   heroSubhead:
     "Energy-efficient vinyl windows — double-hung, casement, awning and slider styles — measured, flashed and sealed by our own crews across Levittown, Bucks County and South Jersey. Warmer rooms, lower bills, less outside noise.",
   heroPhotoLabel: "replacement windows — finished install",
-  heroBadges: ["Energy Efficient", "Written Warranty", "Clean Install"],
+  heroBadges: ["Energy Efficient", "Quality Workmanship", "Clean Install"],
   heroStat: { num: "1,200+", numLabel: "windows installed", sub: "Low-E", subLabel: "glass options" },
 
   overviewEyebrow: "Why replace",
@@ -1243,7 +1243,7 @@ export const replacementWindows: SubService = {
   overviewParagraphs: [
     "Single-pane and worn-out windows leak air around the sash and conduct heat straight through the glass — which is why drafty rooms and high winter bills so often trace back to them. Modern replacement windows use insulated double-pane glass, Low-E coatings and tight weatherstripping to keep conditioned air inside, so rooms hold their temperature and the furnace runs less.",
     "We install energy-efficient vinyl windows in every common style — double-hung with tilt-in sashes for easy cleaning, crank-out casements and awnings that seal tight, and smooth-gliding sliders — sized to your existing openings. Vinyl frames never need painting, won't rot or corrode, and come in finishes that suit any home across Bucks County and South Jersey.",
-    "A window only performs as well as its install. Our in-house crews measure every opening precisely, set the window plumb and level, then flash, insulate and seal it against air and water — the steps that separate a window that lasts decades from one that leaks in a year. It's all backed by manufacturer glass and frame warranties plus our written workmanship warranty.",
+    "A window only performs as well as its install. Our in-house crews measure every opening precisely, set the window plumb and level, then flash, insulate and seal it against air and water — the steps that separate a window that lasts decades from one that leaks in a year. It's all backed by manufacturer glass and frame warranties plus our careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -1265,7 +1265,7 @@ export const replacementWindows: SubService = {
     { title: "Precise measurements", body: "We measure every opening to the fraction so each window arrives ready to fit." },
     { title: "Fixed quote", body: "An itemized price with product specs — no surprises when the order arrives." },
     { title: "Clean install", body: "Drop cloths in, old windows out, new ones shimmed, flashed and sealed." },
-    { title: "Final walkthrough", body: "We demo operation, check every seal and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo operation, check every seal and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Replacement Windows FAQ",
@@ -1277,7 +1277,7 @@ export const replacementWindows: SubService = {
     { q: "How much does window replacement cost?", a: "It depends on the number of windows, styles and glass package. After a free on-site visit you get an itemized, fixed quote with no surprises — and we offer financing options." },
     { q: "How long does the installation take?", a: "Most full-home replacements are done in one to two days. A few windows often finish in a single morning with minimal disruption." },
     { q: "Do I have to replace every window at once?", a: "No. Many homeowners start with the worst rooms — the draftiest or most weathered — and do the rest in phases. We'll quote it whichever way you prefer." },
-    { q: "What warranty comes with new windows?", a: "Our workmanship is guaranteed in writing, and the windows carry manufacturer warranties on frames and glass — we'll walk you through the specific coverage before you sign." },
+    { q: "What coverage comes with new windows?", a: "We stand behind our workmanship with careful, code-correct installation, and the windows carry manufacturer warranties on frames and glass — we'll walk you through the specific coverage before you sign." },
   ],
 
   relatedTitle: "Explore more windows & doors",
@@ -1301,7 +1301,7 @@ export const bayBowWindows: SubService = {
   seoTitle:
     "Bay & Bow Windows in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Bay and bow window installation across Levittown, Bucks County & South Jersey — projecting windows that add light, space and architectural character, framed and insulated by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Bay and bow window installation across Levittown, Bucks County & South Jersey — projecting windows that add light, space and architectural character, framed and insulated by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "bay windows Levittown PA, bow windows Bucks County, bay window installation Philadelphia, garden window South Jersey, window replacement, projecting windows",
   canonical: "https://aviexteriors.com/windows/bay-bow-windows",
@@ -1321,7 +1321,7 @@ export const bayBowWindows: SubService = {
   heroSubhead:
     "Projecting bay and bow windows that open up a room, pull in daylight from three angles and add real architectural interest — framed, insulated and trimmed to match your home by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "bay window — finished install",
-  heroBadges: ["Custom Framed", "Energy Efficient", "Written Warranty"],
+  heroBadges: ["Custom Framed", "Energy Efficient", "Quality Workmanship"],
   heroStat: { num: "3-angle", numLabel: "light & views", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why bay & bow",
@@ -1329,7 +1329,7 @@ export const bayBowWindows: SubService = {
   overviewParagraphs: [
     "Bay and bow windows do something a flat window can't: they project out from the wall, drawing in light and views from multiple angles and creating a pocket of space inside — a window seat, a reading nook, a sunlit spot for plants. They're the upgrade that changes how a whole room feels, and they add real curb appeal and resale value from the outside.",
     "A bay window is typically three windows angled out, often with a fixed picture window flanked by operable double-hungs or casements; a bow window curves more gently across four or more units for a softer, rounded projection. We'll help you choose the configuration, glass and operability that fit the room and the wall.",
-    "These windows live or die on the install, because they carry their own small roof and structure. Our in-house crews build and insulate the seat and head, flash and roof the projection so it sheds water, and trim it into your siding cleanly — so it's solid, watertight and energy-efficient, backed by our written workmanship warranty.",
+    "These windows live or die on the install, because they carry their own small roof and structure. Our in-house crews build and insulate the seat and head, flash and roof the projection so it sheds water, and trim it into your siding cleanly — so it's solid, watertight and energy-efficient, finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -1351,7 +1351,7 @@ export const bayBowWindows: SubService = {
     { title: "Precise measurements", body: "We measure the opening and plan the framing, seat and roof of the projection." },
     { title: "Fixed quote", body: "An itemized price with your chosen units and glass — no surprises." },
     { title: "Build & install", body: "We frame, insulate, roof, flash and trim the window in clean and watertight." },
-    { title: "Final walkthrough", body: "We demo operation, check every seal and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo operation, check every seal and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Bay & Bow FAQ",
@@ -1386,7 +1386,7 @@ export const entryDoors: SubService = {
   seoTitle:
     "Entry Door Installation in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Entry door installation across Levittown, Bucks County & South Jersey — steel, fiberglass and composite front doors with sidelights and secure locking, installed level and sealed by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Entry door installation across Levittown, Bucks County & South Jersey — steel, fiberglass and composite front doors with sidelights and secure locking, installed level and sealed by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "entry door installation Levittown PA, front door replacement Bucks County, fiberglass entry door Philadelphia, steel door South Jersey, exterior door installer, door with sidelights",
   canonical: "https://aviexteriors.com/windows/entry-doors",
@@ -1406,7 +1406,7 @@ export const entryDoors: SubService = {
   heroSubhead:
     "Steel, fiberglass and composite front doors with insulated cores, secure locking and matching sidelights — installed level, plumb and sealed against the weather by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "entry door — finished install",
-  heroBadges: ["Insulated Core", "Secure Locking", "Written Warranty"],
+  heroBadges: ["Insulated Core", "Secure Locking", "Quality Workmanship"],
   heroStat: { num: "Energy", numLabel: "efficient cores", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why replace",
@@ -1414,7 +1414,7 @@ export const entryDoors: SubService = {
   overviewParagraphs: [
     "The front door is the first thing visitors see and one of the biggest single statements your home's exterior makes — but an old, drafty door is also a security weak point and an energy leak. A new insulated entry door upgrades all three at once: curb appeal, comfort and the confidence of solid, modern locking.",
     "We install steel, fiberglass and composite doors, each with a foam-insulated core that stops the drafts a hollow or worn door lets through. Steel is tough and budget-friendly; fiberglass resists dents and can mimic real wood grain; composite blends strength and looks. Add sidelights, a transom or decorative glass and the whole entry changes character.",
-    "A door that sticks, drafts or doesn't latch right is almost always an install problem, not a door problem. Our in-house crews set every door level and plumb in a properly prepped opening, adjust the strike and multipoint hardware, and seal and weatherstrip it tight — so it swings true, locks solid and keeps the weather out, backed by our written workmanship warranty.",
+    "A door that sticks, drafts or doesn't latch right is almost always an install problem, not a door problem. Our in-house crews set every door level and plumb in a properly prepped opening, adjust the strike and multipoint hardware, and seal and weatherstrip it tight — so it swings true, locks solid and keeps the weather out, finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -1436,7 +1436,7 @@ export const entryDoors: SubService = {
     { title: "Precise measurements", body: "We measure the opening so the new door and frame fit correctly." },
     { title: "Fixed quote", body: "An itemized price for your chosen door and hardware — no surprises." },
     { title: "Clean install", body: "Old door out, new one set level and plumb, sealed, weatherstripped and adjusted." },
-    { title: "Final walkthrough", body: "We demo operation and locking and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo operation and locking and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Entry Doors FAQ",
@@ -1471,7 +1471,7 @@ export const patioSlidingDoors: SubService = {
   seoTitle:
     "Patio & Sliding Doors in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Patio and sliding door installation across Levittown, Bucks County & South Jersey — energy-efficient sliding and French patio doors with Low-E glass and secure locking, installed and sealed by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Patio and sliding door installation across Levittown, Bucks County & South Jersey — energy-efficient sliding and French patio doors with Low-E glass and secure locking, installed and sealed by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "patio doors Levittown PA, sliding glass door Bucks County, French doors Philadelphia, patio door replacement South Jersey, sliding patio door installer, energy efficient patio door",
   canonical: "https://aviexteriors.com/windows/patio-sliding-doors",
@@ -1491,7 +1491,7 @@ export const patioSlidingDoors: SubService = {
   heroSubhead:
     "Energy-efficient sliding and French patio doors with Low-E insulated glass, smooth hardware and secure locking — sized, flashed and sealed by our own crews across Levittown, Bucks County and South Jersey to stop the drafts old patio doors let in.",
   heroPhotoLabel: "patio door — finished install",
-  heroBadges: ["Low-E Glass", "Smooth & Secure", "Written Warranty"],
+  heroBadges: ["Low-E Glass", "Smooth & Secure", "Quality Workmanship"],
   heroStat: { num: "Low-E", numLabel: "insulated glass", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why replace",
@@ -1499,7 +1499,7 @@ export const patioSlidingDoors: SubService = {
   overviewParagraphs: [
     "A patio door is a wall of glass that slides or swings — which makes it one of the best features in a house and, when it's old, one of the worst air leaks. Worn rollers, failed seals and single-pane glass turn an old patio door into a draft you feel across the whole family room every winter. A new one fixes the comfort and the curb-to-yard connection at the same time.",
     "We install sliding patio doors with smooth-gliding, low-maintenance hardware and French patio doors that swing for a more classic look — both with Low-E insulated glass that cuts heat transfer and UV. Vinyl and aluminum frames hold up to weather without warping, and modern multipoint locking makes a big glass door genuinely secure.",
-    "Patio doors are large and heavy, so the install is everything: the opening has to be square, the door set plumb, and the sill flashed so water drains out, not in. Our in-house crews size, set and seal the door correctly — no sticking, no drafts, no leaks — and back the work in writing.",
+    "Patio doors are large and heavy, so the install is everything: the opening has to be square, the door set plumb, and the sill flashed so water drains out, not in. Our in-house crews size, set and seal the door correctly — no sticking, no drafts, no leaks — with careful, quality workmanship throughout.",
   ],
 
   includesEyebrow: "What we install",
@@ -1521,7 +1521,7 @@ export const patioSlidingDoors: SubService = {
     { title: "Precise measurements", body: "We measure the opening so the new door fits square and seals correctly." },
     { title: "Fixed quote", body: "An itemized price for your chosen door and glass — no surprises." },
     { title: "Clean install", body: "Old door out, new one set plumb, flashed at the sill and sealed tight." },
-    { title: "Final walkthrough", body: "We demo operation and locking and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo operation and locking and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Patio Doors FAQ",
@@ -1556,7 +1556,7 @@ export const stormDoors: SubService = {
   seoTitle:
     "Storm Door Installation in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Storm door installation across Levittown, Bucks County & South Jersey — full-view, ventilating and retractable-screen storm doors that add insulation and protect your entry. Installed by our own crews. Licensed, insured, written warranty. Free estimates.",
+    "Storm door installation across Levittown, Bucks County & South Jersey — full-view, ventilating and retractable-screen storm doors that add insulation and protect your entry. Installed by our own crews. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "storm door installation Levittown PA, storm door Bucks County, screen door Philadelphia, full view storm door South Jersey, retractable screen door, storm door installer",
   canonical: "https://aviexteriors.com/windows/storm-doors",
@@ -1576,7 +1576,7 @@ export const stormDoors: SubService = {
   heroSubhead:
     "Full-view, ventilating and retractable-screen storm doors in aluminum and steel — a fast, affordable upgrade that adds a layer of insulation, protects your entry door and lets you open up for fresh air. Installed by our own crews across Levittown, Bucks County and South Jersey.",
   heroPhotoLabel: "storm door — finished install",
-  heroBadges: ["Added Insulation", "Fresh-Air Ventilation", "Written Warranty"],
+  heroBadges: ["Added Insulation", "Fresh-Air Ventilation", "Quality Workmanship"],
   heroStat: { num: "Fast", numLabel: "1-day upgrade", sub: "In-house", subLabel: "crews" },
 
   overviewEyebrow: "Why a storm door",
@@ -1584,7 +1584,7 @@ export const stormDoors: SubService = {
   overviewParagraphs: [
     "A storm door is one of the highest-value, lowest-cost exterior upgrades there is. It adds an insulating air gap in front of your entry door to cut drafts in winter, swaps to a screen so you can pull in a breeze in summer, and shields your expensive entry door from sun, rain and wear — all for a fraction of the cost of a new front door.",
     "We install full-view doors that show off the entry door behind them, ventilating doors with sliding or retractable screens for airflow, and heavier-duty models for high-traffic entries. Aluminum and steel frames in a range of finishes match the door and trim, with self-closers, secure latches and pet-friendly options available.",
-    "The fit is what makes a storm door feel solid instead of flimsy. Our in-house crews size the door to the opening, hang it square so it closes flush and latches cleanly, and adjust the closer so it doesn't slam or drift — a small job done right, backed by our written workmanship warranty.",
+    "The fit is what makes a storm door feel solid instead of flimsy. Our in-house crews size the door to the opening, hang it square so it closes flush and latches cleanly, and adjust the closer so it doesn't slam or drift — a small job done right, finished with careful, quality workmanship.",
   ],
 
   includesEyebrow: "What we install",
@@ -1606,7 +1606,7 @@ export const stormDoors: SubService = {
     { title: "Precise measurements", body: "We measure the opening so the storm door fits square and closes flush." },
     { title: "Fixed quote", body: "An itemized price for your chosen door and hardware — no surprises." },
     { title: "Clean install", body: "Door hung square, closer and latch adjusted, sealed to the opening." },
-    { title: "Final walkthrough", body: "We demo operation and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo operation and make sure the finished work meets your expectations." },
   ],
 
   faqEyebrow: "Storm Doors FAQ",

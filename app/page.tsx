@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title:
     "Decks, Siding, Fencing & Windows | AVI Exteriors — Levittown & Bucks County, PA",
   description:
-    "AVI Exteriors LLC builds custom decks, fencing, energy-smart siding and replacement windows & doors for homeowners across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, written warranty. Free estimates.",
+    "AVI Exteriors LLC builds custom decks, fencing, energy-smart siding and replacement windows & doors for homeowners across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, quality workmanship. Free estimates.",
   keywords:
     "exterior contractor Levittown PA, deck builder Bucks County, fence installer, siding South Jersey, replacement windows, AVI Exteriors",
   alternates: { canonical: "https://aviexteriors.com/" },
@@ -803,7 +803,7 @@ export default function HomePage() {
                       maxWidth: "420px",
                     }}
                   >
-                    Built by our crew. Backed in writing.
+                    Built by our crew. Done right.
                   </h2>
                   <p
                     style={{
@@ -896,8 +896,8 @@ export default function HomePage() {
                 />
                 <BenefitCard
                   num="02"
-                  title="Workmanship Warranty"
-                  body="We stand behind the quality of our work, alongside the manufacturer coverage on the products we install."
+                  title="Quality Workmanship"
+                  body="Careful, code-correct work by our own crews, alongside the manufacturer coverage on the products we install."
                 />
                 <BenefitCard
                   num="03"
@@ -1011,7 +1011,7 @@ export default function HomePage() {
                 badgeColor="#EE6C12"
                 borderTop="#15497E"
                 title="Windows & Doors"
-                desc="Energy-efficient vinyl windows and insulated entry doors — properly flashed, sealed and warrantied for decades."
+                desc="Energy-efficient vinyl windows and insulated entry doors — properly flashed, sealed and built to last for decades."
                 bulletColor="#15497E"
                 bullets={[
                   "Energy Star certified vinyl windows",
@@ -1147,8 +1147,8 @@ export default function HomePage() {
                 <ProcessStep
                   num="04"
                   highlight
-                  title="Walkthrough & Warranty"
-                  body="Final inspection together, site left spotless, plus our workmanship warranty standing behind the quality of the job."
+                  title="Walkthrough & Wrap-Up"
+                  body="Final inspection together, site left spotless, and careful, quality workmanship throughout the job."
                 />
               </div>
             </div>

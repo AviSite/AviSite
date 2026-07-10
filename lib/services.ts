@@ -113,7 +113,7 @@ export const decks: ServiceData = {
   seoTitle:
     "Decks, Fencing & Outdoor Living in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Composite and hardwood decks, pergolas, railings, deck lighting — plus wood, vinyl, aluminum and chain-link fencing and gates — built by our own crews across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, written warranty. Free estimates.",
+    "Composite and hardwood decks, pergolas, railings, deck lighting — plus wood, vinyl, aluminum and chain-link fencing and gates — built by our own crews across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, quality workmanship. Free estimates.",
   seoKeywords:
     "deck builder Levittown PA, composite deck Bucks County, Trex deck contractor, pergola builder Philadelphia, custom deck South Jersey, fence contractor Levittown PA, vinyl fence Bucks County, wood privacy fence, aluminum fence",
   canonical: "https://aviexteriors.com/decks",
@@ -132,7 +132,7 @@ export const decks: ServiceData = {
     "Composite and hardwood decks — plus wood, vinyl and aluminum fencing — designed, permitted and built by our own crews across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Deck Estimate",
   heroCtaSecondary: "Call (802) 321-3332",
-  heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
+  heroBadges: ["Licensed & Insured", "Quality Workmanship", "Permits Handled"],
   heroPhotoLabel: "finished deck — hero photo",
   heroImage: "/deck/deck hero.webp",
   heroStat: { num: "300+", numLabel: "decks built", sub: "25-yr", subLabel: "composite warranties" },
@@ -151,12 +151,12 @@ export const decks: ServiceData = {
   ],
 
   whyEyebrow: "Why AVI for your deck",
-  whyTitle: "Built by our crew, backed in writing.",
+  whyTitle: "Built by our own crew, done right.",
   whyNote:
     "Every deck we build is designed, permitted and installed by the same in-house team — no middlemen, no guesswork.",
   whyCards: [
     { title: "In-house crews", body: "No subcontractor guesswork. The crew that quotes your deck is the crew that builds it." },
-    { title: "Written warranty", body: "Workmanship guaranteed in writing, on top of manufacturer material warranties up to 25 years." },
+    { title: "Quality workmanship", body: "Careful, code-correct building by our own crews, on top of manufacturer material warranties up to 25 years." },
     { title: "Permits handled", body: "We pull township permits and schedule inspections so your build stays fully code-compliant." },
     { title: "Premium materials", body: "Trex, TimberTech and kiln-dried hardwoods only — sourced to last decades, not seasons." },
   ],
@@ -181,7 +181,7 @@ export const decks: ServiceData = {
     { title: "Design & fixed quote", body: "A clear design and an itemized, no-surprises price." },
     { title: "Permits & prep", body: "We handle township permits and prep the site before the build." },
     { title: "Build by our crew", body: "Most decks go up in days, kept clean and tidy as we work." },
-    { title: "Final walkthrough", body: "We walk the finished deck together and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished deck together and make sure it meets your expectations." },
   ],
 
   stats: [
@@ -210,7 +210,7 @@ export const decks: ServiceData = {
     { q: "How much does a new deck cost?", a: "It depends on size, materials and features like railings or lighting. After a free on-site visit you get an itemized, fixed quote with no surprises — and we offer financing options." },
     { q: "How long does a deck build take?", a: "Most standard decks are built in a few days once permits are approved. Larger multi-level or covered builds take longer — we give you a firm schedule before we start." },
     { q: "Do you handle permits and inspections?", a: "Yes. We pull the township permits, schedule inspections and make sure everything is built to code — it's all included in your project." },
-    { q: "What warranty do you offer?", a: "Our workmanship is guaranteed in writing, and composite materials carry manufacturer warranties up to 25 years against fading and staining." },
+    { q: "What coverage do you offer?", a: "We stand behind our workmanship with careful, code-correct building, and composite materials carry manufacturer warranties up to 25 years against fading and staining." },
   ],
 
   formTitle: "Get your free deck estimate.",
@@ -234,7 +234,7 @@ export const siding: ServiceData = {
   activeNav: "exteriors",
   seoTitle: "Siding & Exteriors in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Vinyl, insulated and James Hardie fiber-cement siding installed clean and square by our own crews across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, written warranty. Free siding estimates.",
+    "Vinyl, insulated and James Hardie fiber-cement siding installed clean and square by our own crews across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, quality workmanship. Free siding estimates.",
   seoKeywords:
     "siding contractor Levittown PA, vinyl siding Bucks County, James Hardie installer, insulated siding Philadelphia, fiber cement siding South Jersey",
   canonical: "https://aviexteriors.com/siding",
@@ -253,7 +253,7 @@ export const siding: ServiceData = {
     "Vinyl, insulated and fiber-cement siding installed clean and square by our own crews — fresh curb appeal and lower energy bills across Bucks County and South Jersey.",
   heroCtaPrimary: "Get a Free Siding Estimate",
   heroCtaSecondary: "Call (802) 321-3332",
-  heroBadges: ["Licensed & Insured", "Written Warranty", "Permits Handled"],
+  heroBadges: ["Licensed & Insured", "Quality Workmanship", "Permits Handled"],
   heroPhotoLabel: "new siding — hero photo",
   heroImage: "/siding/siding hero.webp",
   heroStat: { num: "700+", numLabel: "homes sided", sub: "30-yr", subLabel: "siding warranties" },
@@ -273,12 +273,12 @@ export const siding: ServiceData = {
   ],
 
   whyEyebrow: "Why AVI for your siding",
-  whyTitle: "Installed clean and square, backed in writing.",
+  whyTitle: "Installed clean and square, done right.",
   whyNote:
     "Premium materials, in-house install, zero subcontractors — your home's exterior is in the right hands.",
   whyCards: [
     { title: "In-house crews", body: "No subcontractor guesswork. The crew that quotes your siding is the crew that installs it." },
-    { title: "Written warranty", body: "Workmanship guaranteed in writing, on top of manufacturer material warranties up to 30 years." },
+    { title: "Quality workmanship", body: "Careful, code-correct installation by our own crews, on top of manufacturer material warranties up to 30 years." },
     { title: "Clean job site", body: "We protect landscaping, manage tear-off and dispose of old siding so your property stays clean." },
     { title: "Premium products", body: "CertainTeed, Mastic and James Hardie products only — engineered to hold color for decades." },
   ],
@@ -302,7 +302,7 @@ export const siding: ServiceData = {
     { title: "Design & fixed quote", body: "Color and profile choices with an itemized, no-surprises price." },
     { title: "Permits & prep", body: "We protect landscaping and remove the old siding cleanly." },
     { title: "Build by our crew", body: "Most homes are re-sided in a few days, kept tidy as we work." },
-    { title: "Final walkthrough", body: "We walk the finished exterior together and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We walk the finished exterior together and make sure it meets your expectations." },
   ],
 
   stats: [
@@ -331,7 +331,7 @@ export const siding: ServiceData = {
     { q: "How much does new siding cost?", a: "It depends on home size, material choice and any repairs to the walls beneath. After a free on-site visit you get an itemized, fixed quote with no surprises — and we offer financing options." },
     { q: "How long does a siding job take?", a: "Most homes are re-sided in a few days depending on size and trim detail. We give you a firm schedule before we start." },
     { q: "Will new siding lower my energy bills?", a: "Insulated siding adds a continuous layer of insulation that reduces drafts and can noticeably lower heating and cooling costs, especially on older homes." },
-    { q: "What warranty do you offer?", a: "Our workmanship is guaranteed in writing, and siding materials carry manufacturer warranties up to 30 years against fading and defects." },
+    { q: "What coverage do you offer?", a: "We stand behind our workmanship with careful, code-correct installation, and siding materials carry manufacturer warranties up to 30 years against fading and defects." },
   ],
 
   formTitle: "Get your free siding estimate.",
@@ -353,7 +353,7 @@ export const windows: ServiceData = {
   activeNav: "exteriors",
   seoTitle: "Windows & Doors in Levittown & Bucks County, PA | AVI Exteriors",
   seoDescription:
-    "Energy-efficient vinyl windows and insulated entry doors installed by our own crews across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, written warranty.",
+    "Energy-efficient vinyl windows and insulated entry doors installed by our own crews across Levittown, Bucks County, Philadelphia & South Jersey. Licensed, insured, quality workmanship.",
   seoKeywords:
     "window replacement Levittown PA, entry door installer Bucks County, vinyl windows Philadelphia, Energy Star windows South Jersey",
   canonical: "https://aviexteriors.com/windows",
@@ -369,10 +369,10 @@ export const windows: ServiceData = {
   serviceEyebrow: "Service 03 — Windows & Doors",
   heroTitle: "New windows and doors that cut drafts, lower bills and last decades.",
   heroSubhead:
-    "Energy-efficient vinyl windows and insulated entry doors installed by our own crews across Levittown, Bucks County and South Jersey — properly flashed, sealed and warrantied.",
+    "Energy-efficient vinyl windows and insulated entry doors installed by our own crews across Levittown, Bucks County and South Jersey — properly flashed, sealed and finished.",
   heroCtaPrimary: "Get a Free Window Estimate",
   heroCtaSecondary: "Call (802) 321-3332",
-  heroBadges: ["Energy Efficient", "Written Warranty", "Clean Install"],
+  heroBadges: ["Energy Efficient", "Quality Workmanship", "Clean Install"],
   heroPhotoLabel: "window install — hero photo",
   heroImage: "/windows/windows hero.webp",
   heroStat: { num: "1,200+", numLabel: "windows installed", sub: "Low-E", subLabel: "glass options" },
@@ -391,12 +391,12 @@ export const windows: ServiceData = {
   ],
 
   whyEyebrow: "Why AVI for your windows",
-  whyTitle: "Properly flashed, sealed and backed in writing.",
+  whyTitle: "Properly flashed, sealed and finished right.",
   whyNote:
     "Every window and door we install is measured, flashed and finished by the same in-house team — no subcontractors.",
   whyCards: [
     { title: "In-house crews", body: "No subcontractor guesswork. The crew that quotes your windows is the crew that installs them." },
-    { title: "Written warranty", body: "Workmanship guaranteed in writing, plus manufacturer warranties up to lifetime on frames and glass." },
+    { title: "Quality workmanship", body: "Careful, code-correct installation by our own crews, with manufacturer coverage on frames and glass." },
     { title: "Energy efficient", body: "Low-E insulated glass packages that reduce heat transfer and help lower heating and cooling costs through every PA season." },
     { title: "Clean install", body: "We protect floors, furniture and trim — every install is done with drop cloths in and clean on exit." },
   ],
@@ -419,7 +419,7 @@ export const windows: ServiceData = {
     { title: "Fixed quote", body: "An itemized price with product specs — no surprises when the order arrives." },
     { title: "Precise measurements", body: "We measure every opening to the fraction so windows arrive ready to fit." },
     { title: "Clean install", body: "Drop cloths in, old windows out, new ones shimmed, flashed and caulked — same day." },
-    { title: "Final walkthrough", body: "We demo operation, check every seal and hand over your written warranty." },
+    { title: "Final walkthrough", body: "We demo operation, check every seal and make sure the install meets your expectations." },
   ],
 
   stats: [
@@ -448,7 +448,7 @@ export const windows: ServiceData = {
     { q: "How much does window replacement cost?", a: "It depends on window count, style and glass package. After a free on-site visit you get an itemized, fixed quote with no surprises — and we offer financing options." },
     { q: "How long does window installation take?", a: "Most full-home replacements are done in one to two days. Individual windows or doors often finish in a single morning with no disruption to your schedule." },
     { q: "Will new windows lower my energy bills?", a: "Yes — energy-efficient windows with Low-E insulated glass reduce heat transfer significantly. Most homeowners in Lower Bucks County see a noticeable reduction in heating and cooling costs within the first winter." },
-    { q: "What warranty comes with new windows?", a: "Our workmanship is guaranteed in writing. Windows carry manufacturer warranties up to lifetime on frames and glass packages — we'll walk you through the specific coverage before you sign." },
+    { q: "What coverage comes with new windows?", a: "We stand behind our workmanship with careful, code-correct installation. Windows also carry manufacturer coverage on frames and glass packages — we'll walk you through the specifics before you sign." },
   ],
 
   formTitle: "Get your free window & door estimate.",

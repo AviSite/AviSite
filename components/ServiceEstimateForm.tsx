@@ -218,7 +218,7 @@ export default function ServiceEstimateForm({
                 pattern="[0-9()+\-.\s]{7,}"
                 title="Enter a valid phone number (at least 7 digits)."
                 maxLength={25}
-                placeholder="(215) 000-0000"
+                placeholder="(215) 555-0100"
                 style={inputStyle}
               />
             </div>
