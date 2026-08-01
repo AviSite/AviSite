@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const projects = Object.values(allProjects).map(
     (p) => `/${p.hub}/projects/${p.slug}`,
   );
-  const legal = ["/privacy"];
+  const legal = ["/privacy", "/terms"];
   const now = new Date();
   return [...hubs, ...subServices, ...projects, ...legal].map((path) => ({
     url: `${BASE}${path}`,

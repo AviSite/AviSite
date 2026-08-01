@@ -177,6 +177,9 @@ export default function Footer() {
           <Link href="/privacy" style={legalLink}>
             Privacy Policy
           </Link>
+          <Link href="/terms" style={legalLink}>
+            Terms of Service
+          </Link>
         </div>
       </div>
     </footer>

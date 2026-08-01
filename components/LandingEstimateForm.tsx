@@ -443,6 +443,13 @@ export default function LandingEstimateForm() {
                   style={{ color: "#EE6C12", textDecoration: "none" }}
                 >
                   Privacy Policy
+                </a>{" "}
+                and{" "}
+                <a
+                  href="/terms"
+                  style={{ color: "#EE6C12", textDecoration: "none" }}
+                >
+                  Terms of Service
                 </a>
                 . We never share your information.
               </span>

@@ -334,6 +334,10 @@ export default function ServiceEstimateForm({
               estimate. See our{" "}
               <a href="/privacy" style={{ color: "#EE6C12", textDecoration: "none" }}>
                 Privacy Policy
+              </a>{" "}
+              and{" "}
+              <a href="/terms" style={{ color: "#EE6C12", textDecoration: "none" }}>
+                Terms of Service
               </a>
               .
             </p>
